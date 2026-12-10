@@ -1,0 +1,61 @@
+{
+  "seed": 42,
+  "ratios": {
+    "train": 0.7,
+    "validation": 0.15,
+    "test": 0.15
+  },
+  "class_counts": {
+    "virat_kohli": {
+      "train": 11,
+      "validation": 2,
+      "test": 2
+    },
+    "rohit_sharma": {
+      "train": 11,
+      "validation": 3,
+      "test": 3
+    },
+    "jasprit_bumrah": {
+      "train": 11,
+      "validation": 3,
+      "test": 3
+    },
+    "shubman_gill": {
+      "train": 11,
+      "validation": 2,
+      "test": 2
+    },
+    "hardik_pandya": {
+      "train": 11,
+      "validation": 3,
+      "test": 3
+    }
+  },
+  "unknown_counts": {
+    "calibration": 80,
+    "test": 81
+  },
+  "unknown_identity_folders": {
+    "calibration": [
+      "Ajinkya Rahane",
+      "Gautam Gambhir",
+      "Ravindra Jadeja",
+      "Shikhar Dhawan",
+      "Suryakumar Yadav"
+    ],
+    "test": [
+      "Dinesh Karthik",
+      "Ishan Kishan",
+      "KL Rahul",
+      "Rishabh Pant",
+      "Suresh Raina"
+    ]
+  },
+  "known_near_duplicate_groups": 0,
+  "known_near_duplicate_images": 0,
+  "known_cross_split_near_duplicate_groups": 0,
+  "unknown_near_duplicate_groups": 3,
+  "unknown_near_duplicate_images": 6,
+  "cross_partition_near_duplicate_groups": 0
+}

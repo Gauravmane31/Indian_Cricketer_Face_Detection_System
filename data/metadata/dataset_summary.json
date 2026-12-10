@@ -1,0 +1,24 @@
+{
+  "raw_images_per_class": {
+    "virat_kohli": 25,
+    "rohit_sharma": 25,
+    "jasprit_bumrah": 25,
+    "shubman_gill": 25,
+    "hardik_pandya": 25,
+    "unknown": 250
+  },
+  "processed_images_per_class": {
+    "virat_kohli": 15,
+    "rohit_sharma": 17,
+    "jasprit_bumrah": 17,
+    "shubman_gill": 15,
+    "hardik_pandya": 17,
+    "unknown": 161
+  },
+  "valid_images": 242,
+  "invalid_images": 0,
+  "no_face_images": 51,
+  "multiple_face_images": 82,
+  "low_quality_images": 0,
+  "duplicate_images": 0
+}
