@@ -10,11 +10,91 @@ from src.config import (
     MODEL_PATH,
     MODEL_SELECTION_PATH,
     PLAYER_NAMES,
+    SEVERE_BLUR_LAPLACIAN_THRESHOLD,
     THRESHOLD_PATH,
+    UNCERTAIN_MARGIN_THRESHOLD,
+    UNCERTAIN_SCORE_BAND,
 )
 from src.embedding_svm import SVM_MODEL_PATH, load_svm_predictor
 from src.face_detector import FaceDetector
 from src.preprocessing import crop_face, load_image, preprocess_face
+
+
+def classify_scores(
+    probabilities: np.ndarray,
+    threshold: float,
+    quality_warnings: list[str] | None = None,
+    blur_laplacian_variance: float | None = None,
+    margin_threshold: float = UNCERTAIN_MARGIN_THRESHOLD,
+    score_band: float = UNCERTAIN_SCORE_BAND,
+) -> dict:
+    """Shared open-set decision logic for CLI and API inference.
+
+    Returns one of three explicit states:
+    - "unknown": top score is below the validation-calibrated rejection threshold.
+    - "uncertain": top score passes the threshold but has a narrow top-1/top-2 margin,
+      falls inside the borderline band above the threshold, or suffers severe blur.
+    - "accepted": top score passes the threshold and uncertainty checks.
+    """
+    probs = np.asarray(probabilities, dtype=float)
+    if probs.shape != (len(CLASS_NAMES),):
+        raise ValueError(f"Expected {len(CLASS_NAMES)} class scores, got {probs.size}.")
+    if not np.all(np.isfinite(probs)) or np.any(probs < 0):
+        raise ValueError("Model returned invalid class probabilities.")
+
+    order = np.argsort(probs)[::-1]
+    top1_idx = int(order[0])
+    top2_idx = int(order[1]) if len(order) > 1 else top1_idx
+    top1_score = float(probs[top1_idx])
+    top2_score = float(probs[top2_idx]) if len(order) > 1 else 0.0
+    score_margin = float(top1_score - top2_score)
+
+    rejected = top1_score < threshold
+    uncertainty_reasons: list[str] = []
+    if not rejected:
+        if score_margin < margin_threshold:
+            uncertainty_reasons.append(
+                f"Narrow margin ({score_margin:.3f}) between top two candidate classes."
+            )
+        if top1_score < threshold + score_band:
+            uncertainty_reasons.append(
+                f"Decision score ({top1_score:.3f}) is close to the rejection threshold ({threshold:.3f})."
+            )
+        if (
+            blur_laplacian_variance is not None
+            and blur_laplacian_variance < SEVERE_BLUR_LAPLACIAN_THRESHOLD
+        ):
+            uncertainty_reasons.append(
+                "Severe blur detected in face crop; prediction reliability is degraded."
+            )
+
+    uncertain = (not rejected) and bool(uncertainty_reasons)
+    if rejected:
+        decision_state = "unknown"
+        predicted_class = "unknown"
+        predicted_player = "Unknown Player"
+    elif uncertain:
+        decision_state = "uncertain"
+        predicted_class = CLASS_NAMES[top1_idx]
+        predicted_player = PLAYER_NAMES[predicted_class]
+    else:
+        decision_state = "accepted"
+        predicted_class = CLASS_NAMES[top1_idx]
+        predicted_player = PLAYER_NAMES[predicted_class]
+
+    return {
+        "decision_state": decision_state,
+        "predicted_class": predicted_class,
+        "predicted_player": predicted_player,
+        "rejected": rejected,
+        "uncertain": uncertain,
+        "uncertainty_reasons": uncertainty_reasons,
+        "decision_score": top1_score,
+        "score_margin": score_margin,
+        "top_index": top1_idx,
+        "order": [int(idx) for idx in order],
+        "quality_warnings": list(quality_warnings or []),
+    }
 
 
 def _load_model():
@@ -85,6 +165,11 @@ def _face_quality(image, box: tuple[int, int, int, int]) -> dict:
         warnings.append("Face crop has extreme brightness or darkness.")
     if contrast < 15:
         warnings.append("Face crop has low contrast.")
+    if x <= 1 or y <= 1 or (x + width) >= image_width - 1 or (y + height) >= image_height - 1:
+        warnings.append("Face bounding box touches the image border and may be clipped.")
+    aspect_ratio = width / max(1, height)
+    if aspect_ratio < 0.65 or aspect_ratio > 1.55:
+        warnings.append("Unusual face aspect ratio; head pose or crop may be suboptimal.")
     return {
         "face_width": int(width),
         "face_height": int(height),
@@ -96,20 +181,31 @@ def _face_quality(image, box: tuple[int, int, int, int]) -> dict:
     }
 
 
-def predict_image(source, model=None, detector: FaceDetector | None = None) -> dict:
+def predict_image(
+    source,
+    model=None,
+    detector: FaceDetector | None = None,
+    allow_multiple_faces: bool = False,
+) -> dict:
     result = {
         "status": "error",
         "predicted_player": None,
+        "decision_state": "error",
         "confidence": None,
+        "score_margin": None,
         "probabilities": {PLAYER_NAMES[name]: 0.0 for name in CLASS_NAMES},
         "class_scores": {PLAYER_NAMES[name]: 0.0 for name in CLASS_NAMES},
         "rejected": False,
+        "uncertain": False,
+        "uncertainty_reasons": [],
         "unknown_rejection_status": "not_evaluated",
         "low_confidence": False,
         "prediction_warning": None,
         "score_semantics": None,
         "face_crop": None,
         "face_quality": None,
+        "detected_faces": 0,
+        "faces": [],
         "timings_ms": {
             "image_decode": None,
             "face_detection": None,
@@ -140,18 +236,24 @@ def predict_image(source, model=None, detector: FaceDetector | None = None) -> d
     result["timings_ms"]["face_detection"] = (
         time.perf_counter() - detection_started
     ) * 1000
+    result["detected_faces"] = len(faces)
     if len(faces) == 0:
         result["error"] = "No face was detected."
         result["timings_ms"]["total"] = (time.perf_counter() - total_started) * 1000
         return result
-    if len(faces) > 1:
+    if len(faces) > 1 and not allow_multiple_faces:
         result["error"] = f"Expected one face, but detected {len(faces)}."
         result["timings_ms"]["total"] = (time.perf_counter() - total_started) * 1000
         return result
 
     try:
-        face_quality = _face_quality(image, faces[0])
-        face = preprocess_face(crop_face(image, faces[0]))
+        prepared_faces = []
+        qualities = []
+        for box in faces:
+            qualities.append(_face_quality(image, box))
+            prepared_faces.append(preprocess_face(crop_face(image, box)))
+        face_quality = qualities[0]
+        face = prepared_faces[0]
     except (ValueError, OSError) as exc:
         result["error"] = f"Could not prepare detected face: {exc}"
         result["timings_ms"]["total"] = (time.perf_counter() - total_started) * 1000
@@ -177,7 +279,7 @@ def predict_image(source, model=None, detector: FaceDetector | None = None) -> d
         result["timings_ms"]["total"] = (time.perf_counter() - total_started) * 1000
         return result
 
-    batch = np.expand_dims(face.astype(np.float32), axis=0)
+    batch = np.stack([item.astype(np.float32) for item in prepared_faces], axis=0)
     try:
         if hasattr(model, "predict_with_timing"):
             batch_probabilities, timing = model.predict_with_timing(batch)
@@ -185,10 +287,10 @@ def predict_image(source, model=None, detector: FaceDetector | None = None) -> d
                 "embedding_extraction_ms"
             ]
             result["timings_ms"]["classification"] = timing["classification_ms"]
-            probabilities = np.asarray(batch_probabilities)[0]
+            batch_probabilities = np.asarray(batch_probabilities)
         else:
             classification_started = time.perf_counter()
-            probabilities = np.asarray(model.predict(batch, verbose=0))[0]
+            batch_probabilities = np.asarray(model.predict(batch, verbose=0))
             result["timings_ms"]["classification"] = (
                 time.perf_counter() - classification_started
             ) * 1000
@@ -196,6 +298,7 @@ def predict_image(source, model=None, detector: FaceDetector | None = None) -> d
         result["error"] = f"Model prediction failed: {exc}"
         result["timings_ms"]["total"] = (time.perf_counter() - total_started) * 1000
         return result
+    probabilities = np.asarray(batch_probabilities)[0]
     if probabilities.shape != (len(CLASS_NAMES),):
         result["error"] = (
             f"Model returned {probabilities.size} probabilities; "
@@ -207,8 +310,6 @@ def predict_image(source, model=None, detector: FaceDetector | None = None) -> d
         result["error"] = "Model returned invalid class probabilities."
         result["timings_ms"]["total"] = (time.perf_counter() - total_started) * 1000
         return result
-    index = int(np.argmax(probabilities))
-    confidence = float(probabilities[index])
     try:
         threshold_data = json.loads(THRESHOLD_PATH.read_text(encoding="utf-8"))
         threshold = float(threshold_data["threshold"])
@@ -220,37 +321,97 @@ def predict_image(source, model=None, detector: FaceDetector | None = None) -> d
         result["error"] = "Calibrated rejection threshold must be between 0 and 1."
         result["timings_ms"]["total"] = (time.perf_counter() - total_started) * 1000
         return result
-    result["confidence"] = confidence
+    decision = classify_scores(
+        probabilities,
+        threshold=threshold,
+        quality_warnings=face_quality["warnings"],
+        blur_laplacian_variance=face_quality.get("blur_laplacian_variance"),
+    )
+    score_semantics = (
+        "SVC probability estimates with internal Platt scaling; not independently "
+        "validated as calibrated probabilities."
+        if get_model_status()[0] == "facenet_svm"
+        else "Raw MobileNetV2 softmax scores; not independently calibrated."
+    )
+    face_summaries = []
+    for idx, box in enumerate(faces):
+        row_probs = np.asarray(batch_probabilities)[idx]
+        row_decision = classify_scores(
+            row_probs,
+            threshold=threshold,
+            quality_warnings=qualities[idx]["warnings"],
+            blur_laplacian_variance=qualities[idx].get("blur_laplacian_variance"),
+        )
+        face_summaries.append(
+            {
+                "box": {"x": box[0], "y": box[1], "width": box[2], "height": box[3]},
+                "decision_state": row_decision["decision_state"],
+                "predicted_class": row_decision["predicted_class"],
+                "predicted_player": row_decision["predicted_player"],
+                "rejected": row_decision["rejected"],
+                "uncertain": row_decision["uncertain"],
+                "uncertainty_reasons": row_decision["uncertainty_reasons"],
+                "decision_score": row_decision["decision_score"],
+                "score_margin": row_decision["score_margin"],
+                "score_semantics": score_semantics,
+                "quality": qualities[idx],
+            }
+        )
+    result["faces"] = face_summaries
+    result["confidence"] = decision["decision_score"]
+    result["score_margin"] = decision["score_margin"]
     class_scores = {
         PLAYER_NAMES[name]: float(probabilities[position])
         for position, name in enumerate(CLASS_NAMES)
     }
     result["probabilities"] = class_scores
     result["class_scores"] = class_scores
-    result["rejected"] = confidence < threshold
-    result["low_confidence"] = result["rejected"]
+    result["rejected"] = decision["rejected"]
+    result["uncertain"] = decision["uncertain"]
+    result["uncertainty_reasons"] = decision["uncertainty_reasons"]
+    result["decision_state"] = decision["decision_state"]
+    result["low_confidence"] = decision["rejected"] or decision["uncertain"]
     result["unknown_rejection_status"] = (
-        "rejected" if result["rejected"] else "accepted"
+        "rejected"
+        if decision["rejected"]
+        else ("uncertain" if decision["uncertain"] else "accepted")
     )
-    result["predicted_player"] = (
-        "Unknown Player" if result["rejected"] else PLAYER_NAMES[CLASS_NAMES[index]]
+    result["predicted_player"] = decision["predicted_player"]
+    result["status"] = (
+        "rejected"
+        if decision["rejected"]
+        else ("uncertain" if decision["uncertain"] else "predicted")
     )
-    result["status"] = "rejected" if result["rejected"] else "predicted"
-    result["prediction_warning"] = (
-        "Model score is below the validation-derived rejection threshold."
-        if result["rejected"]
-        else None
-    )
+    warnings_list: list[str] = []
+    if decision["rejected"]:
+        warnings_list.append("Model score is below the validation-derived rejection threshold.")
+    elif decision["uncertain"]:
+        warnings_list.extend(decision["uncertainty_reasons"])
     if face_quality["warnings"]:
-        quality_warning = " ".join(face_quality["warnings"])
-        result["prediction_warning"] = (
-            f"{result['prediction_warning']} {quality_warning}".strip()
-        )
-    result["score_semantics"] = (
-        "SVC probability estimates with internal Platt scaling; not independently "
-        "validated as calibrated probabilities."
-        if get_model_status()[0] == "facenet_svm"
-        else "Raw MobileNetV2 softmax scores; not independently calibrated."
-    )
+        warnings_list.extend(face_quality["warnings"])
+    result["prediction_warning"] = " ".join(warnings_list) if warnings_list else None
+    result["score_semantics"] = score_semantics
     result["timings_ms"]["total"] = (time.perf_counter() - total_started) * 1000
     return result
+
+
+def main() -> None:
+    import argparse
+
+    parser = argparse.ArgumentParser(
+        description="Classify one or more faces of five supported Indian cricket players."
+    )
+    parser.add_argument("image", type=Path, help="Path to a JPG/JPEG/PNG image.")
+    parser.add_argument(
+        "--allow-multiple",
+        action="store_true",
+        help="Return predictions for every detected face instead of rejecting multi-face images.",
+    )
+    args = parser.parse_args()
+    output = predict_image(args.image, allow_multiple_faces=args.allow_multiple)
+    output.pop("face_crop", None)
+    print(json.dumps(output, indent=2))
+
+
+if __name__ == "__main__":
+    main()

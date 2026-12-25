@@ -1,0 +1,9 @@
+{
+  "backend": "facenet_svm",
+  "threshold": 0.490850749562907,
+  "provisional": false,
+  "known_validation_images": 13,
+  "unknown_calibration_images": 80,
+  "unknown_calibration_identities": 5,
+  "method": "balanced known acceptance and unknown rejection"
+}

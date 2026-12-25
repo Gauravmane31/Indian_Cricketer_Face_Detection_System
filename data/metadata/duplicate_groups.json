@@ -1,0 +1,1265 @@
+{
+  "summary": {
+    "total_groups": 22,
+    "cross_identity_groups": 19,
+    "cross_gender_groups": 2,
+    "intra_identity_groups": 3,
+    "resolved_groups": 0,
+    "unresolved_groups": 22,
+    "unresolved_cross_identity_groups": 19,
+    "blocked_player_ids": [
+      "ind_m_gagan_khoda",
+      "ind_m_gundappa_viswanath",
+      "ind_m_jatin_paranjpe",
+      "ind_m_mohinder_amarnath",
+      "ind_m_pochiah_krishnamurthy",
+      "ind_m_rashid_patel",
+      "ind_m_sadanand_viswanath",
+      "ind_m_sameer_dighe",
+      "ind_m_shahbaz_ahmed",
+      "ind_m_shivam_dube",
+      "ind_m_sujith_somasunder",
+      "ind_m_surinder_amarnath",
+      "ind_m_surinder_khanna",
+      "ind_m_syed_abid_ali",
+      "ind_m_venkatesh_prasad",
+      "ind_m_vivek_razdan",
+      "ind_w_bindeshwari_goyal",
+      "ind_w_dayalan_hemalatha",
+      "ind_w_devika_vaidya",
+      "ind_w_gouher_sultana",
+      "ind_w_meghna_singh",
+      "ind_w_monica_sumra",
+      "ind_w_pooja_vastrakar",
+      "ind_w_rajeshwari_goyal",
+      "ind_w_reema_malhotra",
+      "ind_w_shubhlakshmi_sharma",
+      "ind_w_simran_bahadur",
+      "ind_w_swagatika_rath",
+      "ind_w_veda_krishnamurthy",
+      "ind_w_yastika_bhatia"
+    ]
+  },
+  "groups": [
+    {
+      "group_id": "dup_5b56fad9c4ca",
+      "sha256": "5b56fad9c4ca6e5f8c5b5b0759902e2e3886d7a29abd5b3d031631fd37aa8b0a",
+      "sha256_prefix": "5b56fad9c4ca",
+      "match_type": "exact_sha256",
+      "cross_identity": true,
+      "cross_gender": true,
+      "player_ids": [
+        "ind_m_pochiah_krishnamurthy",
+        "ind_w_veda_krishnamurthy"
+      ],
+      "genders": [
+        "men",
+        "women"
+      ],
+      "file_count": 2,
+      "resolution_status": "unresolved",
+      "resolved": false,
+      "blocks_training": true,
+      "decision": null,
+      "images": [
+        {
+          "item_id": "Pochiah Krishnamurthy/Image_14.jpg",
+          "player_id": "ind_m_pochiah_krishnamurthy",
+          "display_name": "Pochiah Krishnamurthy",
+          "gender_category": "men",
+          "source_folder": "Pochiah Krishnamurthy",
+          "width": 640,
+          "height": 400,
+          "extension": ".jpg",
+          "file_size_bytes": 59315,
+          "integrity_status": "valid",
+          "source_dataset": "kaggle:aviratgupta/indian-cricketers-dataset",
+          "license_status": "cc0_declared_unverified_third_party_rights",
+          "retrieval_date": "2026-12-10",
+          "attribution_note": "Kaggle uploader aviratgupta (CC0 declared; third-party photo rights unverified)"
+        },
+        {
+          "item_id": "Veda Krishnamurthy/Image_6.jpg",
+          "player_id": "ind_w_veda_krishnamurthy",
+          "display_name": "Veda Krishnamurthy",
+          "gender_category": "women",
+          "source_folder": "Veda Krishnamurthy",
+          "width": 640,
+          "height": 400,
+          "extension": ".jpg",
+          "file_size_bytes": 59315,
+          "integrity_status": "duplicate",
+          "source_dataset": "kaggle:aviratgupta/indian-cricketers-dataset",
+          "license_status": "cc0_declared_unverified_third_party_rights",
+          "retrieval_date": "2026-12-10",
+          "attribution_note": "Kaggle uploader aviratgupta (CC0 declared; third-party photo rights unverified)"
+        }
+      ]
+    },
+    {
+      "group_id": "dup_6e5598dcd0c1",
+      "sha256": "6e5598dcd0c1b7244c810ec9b3ac7108c4fa6ef22576a200df2a0a6bdc5939e7",
+      "sha256_prefix": "6e5598dcd0c1",
+      "match_type": "exact_sha256",
+      "cross_identity": true,
+      "cross_gender": true,
+      "player_ids": [
+        "ind_m_rashid_patel",
+        "ind_m_vivek_razdan",
+        "ind_w_yastika_bhatia"
+      ],
+      "genders": [
+        "men",
+        "women"
+      ],
+      "file_count": 3,
+      "resolution_status": "unresolved",
+      "resolved": false,
+      "blocks_training": true,
+      "decision": null,
+      "images": [
+        {
+          "item_id": "Rashid Patel/Image_6.jpg",
+          "player_id": "ind_m_rashid_patel",
+          "display_name": "Rashid Patel",
+          "gender_category": "men",
+          "source_folder": "Rashid Patel",
+          "width": 152,
+          "height": 152,
+          "extension": ".jpg",
+          "file_size_bytes": 1455,
+          "integrity_status": "valid",
+          "source_dataset": "kaggle:aviratgupta/indian-cricketers-dataset",
+          "license_status": "cc0_declared_unverified_third_party_rights",
+          "retrieval_date": "2026-12-10",
+          "attribution_note": "Kaggle uploader aviratgupta (CC0 declared; third-party photo rights unverified)"
+        },
+        {
+          "item_id": "Vivek Razdan/Image_4.jpg",
+          "player_id": "ind_m_vivek_razdan",
+          "display_name": "Vivek Razdan",
+          "gender_category": "men",
+          "source_folder": "Vivek Razdan",
+          "width": 152,
+          "height": 152,
+          "extension": ".jpg",
+          "file_size_bytes": 1455,
+          "integrity_status": "duplicate",
+          "source_dataset": "kaggle:aviratgupta/indian-cricketers-dataset",
+          "license_status": "cc0_declared_unverified_third_party_rights",
+          "retrieval_date": "2026-12-10",
+          "attribution_note": "Kaggle uploader aviratgupta (CC0 declared; third-party photo rights unverified)"
+        },
+        {
+          "item_id": "Yastika Bhatia/Image_15.jpg",
+          "player_id": "ind_w_yastika_bhatia",
+          "display_name": "Yastika Bhatia",
+          "gender_category": "women",
+          "source_folder": "Yastika Bhatia",
+          "width": 152,
+          "height": 152,
+          "extension": ".jpg",
+          "file_size_bytes": 1455,
+          "integrity_status": "duplicate",
+          "source_dataset": "kaggle:aviratgupta/indian-cricketers-dataset",
+          "license_status": "cc0_declared_unverified_third_party_rights",
+          "retrieval_date": "2026-12-10",
+          "attribution_note": "Kaggle uploader aviratgupta (CC0 declared; third-party photo rights unverified)"
+        }
+      ]
+    },
+    {
+      "group_id": "dup_13d0fa1b0282",
+      "sha256": "13d0fa1b0282c0c01040ba441ba1804998b76ad97d6d19969b3a6245f40c9abb",
+      "sha256_prefix": "13d0fa1b0282",
+      "match_type": "exact_sha256",
+      "cross_identity": true,
+      "cross_gender": false,
+      "player_ids": [
+        "ind_m_sujith_somasunder",
+        "ind_m_venkatesh_prasad"
+      ],
+      "genders": [
+        "men"
+      ],
+      "file_count": 2,
+      "resolution_status": "unresolved",
+      "resolved": false,
+      "blocks_training": true,
+      "decision": null,
+      "images": [
+        {
+          "item_id": "Sujith Somasunder/Image_19.jpg",
+          "player_id": "ind_m_sujith_somasunder",
+          "display_name": "Sujith Somasunder",
+          "gender_category": "men",
+          "source_folder": "Sujith Somasunder",
+          "width": 600,
+          "height": 401,
+          "extension": ".jpg",
+          "file_size_bytes": 22524,
+          "integrity_status": "valid",
+          "source_dataset": "kaggle:aviratgupta/indian-cricketers-dataset",
+          "license_status": "cc0_declared_unverified_third_party_rights",
+          "retrieval_date": "2026-12-10",
+          "attribution_note": "Kaggle uploader aviratgupta (CC0 declared; third-party photo rights unverified)"
+        },
+        {
+          "item_id": "Venkatesh Prasad/Image_4.jpg",
+          "player_id": "ind_m_venkatesh_prasad",
+          "display_name": "Venkatesh Prasad",
+          "gender_category": "men",
+          "source_folder": "Venkatesh Prasad",
+          "width": 600,
+          "height": 401,
+          "extension": ".jpg",
+          "file_size_bytes": 22524,
+          "integrity_status": "duplicate",
+          "source_dataset": "kaggle:aviratgupta/indian-cricketers-dataset",
+          "license_status": "cc0_declared_unverified_third_party_rights",
+          "retrieval_date": "2026-12-10",
+          "attribution_note": "Kaggle uploader aviratgupta (CC0 declared; third-party photo rights unverified)"
+        }
+      ]
+    },
+    {
+      "group_id": "dup_5ea09a5b0b54",
+      "sha256": "5ea09a5b0b54a6eb56c6025e63a683789316ae14b0b84286ecdf9946cf30b69f",
+      "sha256_prefix": "5ea09a5b0b54",
+      "match_type": "exact_sha256",
+      "cross_identity": true,
+      "cross_gender": false,
+      "player_ids": [
+        "ind_m_gagan_khoda",
+        "ind_m_jatin_paranjpe"
+      ],
+      "genders": [
+        "men"
+      ],
+      "file_count": 2,
+      "resolution_status": "unresolved",
+      "resolved": false,
+      "blocks_training": true,
+      "decision": null,
+      "images": [
+        {
+          "item_id": "Gagan Khoda/Image_19.jpg",
+          "player_id": "ind_m_gagan_khoda",
+          "display_name": "Gagan Khoda",
+          "gender_category": "men",
+          "source_folder": "Gagan Khoda",
+          "width": 1070,
+          "height": 580,
+          "extension": ".jpg",
+          "file_size_bytes": 764064,
+          "integrity_status": "valid",
+          "source_dataset": "kaggle:aviratgupta/indian-cricketers-dataset",
+          "license_status": "cc0_declared_unverified_third_party_rights",
+          "retrieval_date": "2026-12-10",
+          "attribution_note": "Kaggle uploader aviratgupta (CC0 declared; third-party photo rights unverified)"
+        },
+        {
+          "item_id": "Jatin Paranjpe/Image_25.jpg",
+          "player_id": "ind_m_jatin_paranjpe",
+          "display_name": "Jatin Paranjpe",
+          "gender_category": "men",
+          "source_folder": "Jatin Paranjpe",
+          "width": 1070,
+          "height": 580,
+          "extension": ".jpg",
+          "file_size_bytes": 764064,
+          "integrity_status": "duplicate",
+          "source_dataset": "kaggle:aviratgupta/indian-cricketers-dataset",
+          "license_status": "cc0_declared_unverified_third_party_rights",
+          "retrieval_date": "2026-12-10",
+          "attribution_note": "Kaggle uploader aviratgupta (CC0 declared; third-party photo rights unverified)"
+        }
+      ]
+    },
+    {
+      "group_id": "dup_67d17e5a4e8a",
+      "sha256": "67d17e5a4e8a2c1eee25e224cd6f93c783d736452ed91f0d7702d0c1724638db",
+      "sha256_prefix": "67d17e5a4e8a",
+      "match_type": "exact_sha256",
+      "cross_identity": true,
+      "cross_gender": false,
+      "player_ids": [
+        "ind_w_meghna_singh",
+        "ind_w_yastika_bhatia"
+      ],
+      "genders": [
+        "women"
+      ],
+      "file_count": 2,
+      "resolution_status": "unresolved",
+      "resolved": false,
+      "blocks_training": true,
+      "decision": null,
+      "images": [
+        {
+          "item_id": "Meghna Singh/Image_1.jpeg",
+          "player_id": "ind_w_meghna_singh",
+          "display_name": "Meghna Singh",
+          "gender_category": "women",
+          "source_folder": "Meghna Singh",
+          "width": 1600,
+          "height": 899,
+          "extension": ".jpeg",
+          "file_size_bytes": 58689,
+          "integrity_status": "valid",
+          "source_dataset": "kaggle:aviratgupta/indian-cricketers-dataset",
+          "license_status": "cc0_declared_unverified_third_party_rights",
+          "retrieval_date": "2026-12-10",
+          "attribution_note": "Kaggle uploader aviratgupta (CC0 declared; third-party photo rights unverified)"
+        },
+        {
+          "item_id": "Yastika Bhatia/Image_17.jpeg",
+          "player_id": "ind_w_yastika_bhatia",
+          "display_name": "Yastika Bhatia",
+          "gender_category": "women",
+          "source_folder": "Yastika Bhatia",
+          "width": 1600,
+          "height": 899,
+          "extension": ".jpeg",
+          "file_size_bytes": 58689,
+          "integrity_status": "duplicate",
+          "source_dataset": "kaggle:aviratgupta/indian-cricketers-dataset",
+          "license_status": "cc0_declared_unverified_third_party_rights",
+          "retrieval_date": "2026-12-10",
+          "attribution_note": "Kaggle uploader aviratgupta (CC0 declared; third-party photo rights unverified)"
+        }
+      ]
+    },
+    {
+      "group_id": "dup_72036c839356",
+      "sha256": "72036c83935679bd8c5e74679a23562ee6b2ad2a519aca4c62b721737aa8aefe",
+      "sha256_prefix": "72036c839356",
+      "match_type": "exact_sha256",
+      "cross_identity": true,
+      "cross_gender": false,
+      "player_ids": [
+        "ind_m_mohinder_amarnath",
+        "ind_m_surinder_amarnath"
+      ],
+      "genders": [
+        "men"
+      ],
+      "file_count": 2,
+      "resolution_status": "unresolved",
+      "resolved": false,
+      "blocks_training": true,
+      "decision": null,
+      "images": [
+        {
+          "item_id": "Mohinder Amarnath/Image_12.jpg",
+          "player_id": "ind_m_mohinder_amarnath",
+          "display_name": "Mohinder Amarnath",
+          "gender_category": "men",
+          "source_folder": "Mohinder Amarnath",
+          "width": 273,
+          "height": 185,
+          "extension": ".jpg",
+          "file_size_bytes": 9479,
+          "integrity_status": "valid",
+          "source_dataset": "kaggle:aviratgupta/indian-cricketers-dataset",
+          "license_status": "cc0_declared_unverified_third_party_rights",
+          "retrieval_date": "2026-12-10",
+          "attribution_note": "Kaggle uploader aviratgupta (CC0 declared; third-party photo rights unverified)"
+        },
+        {
+          "item_id": "Surinder Amarnath/Image_25.jpg",
+          "player_id": "ind_m_surinder_amarnath",
+          "display_name": "Surinder Amarnath",
+          "gender_category": "men",
+          "source_folder": "Surinder Amarnath",
+          "width": 273,
+          "height": 185,
+          "extension": ".jpg",
+          "file_size_bytes": 9479,
+          "integrity_status": "duplicate",
+          "source_dataset": "kaggle:aviratgupta/indian-cricketers-dataset",
+          "license_status": "cc0_declared_unverified_third_party_rights",
+          "retrieval_date": "2026-12-10",
+          "attribution_note": "Kaggle uploader aviratgupta (CC0 declared; third-party photo rights unverified)"
+        }
+      ]
+    },
+    {
+      "group_id": "dup_89fbb6122471",
+      "sha256": "89fbb6122471a5dacc8c0ee7ebef2b29f240041dba32444965996f554d759a7b",
+      "sha256_prefix": "89fbb6122471",
+      "match_type": "exact_sha256",
+      "cross_identity": true,
+      "cross_gender": false,
+      "player_ids": [
+        "ind_w_dayalan_hemalatha",
+        "ind_w_swagatika_rath"
+      ],
+      "genders": [
+        "women"
+      ],
+      "file_count": 2,
+      "resolution_status": "unresolved",
+      "resolved": false,
+      "blocks_training": true,
+      "decision": null,
+      "images": [
+        {
+          "item_id": "Dayalan Hemalatha/Image_8.jpg",
+          "player_id": "ind_w_dayalan_hemalatha",
+          "display_name": "Dayalan Hemalatha",
+          "gender_category": "women",
+          "source_folder": "Dayalan Hemalatha",
+          "width": 300,
+          "height": 169,
+          "extension": ".jpg",
+          "file_size_bytes": 11001,
+          "integrity_status": "valid",
+          "source_dataset": "kaggle:aviratgupta/indian-cricketers-dataset",
+          "license_status": "cc0_declared_unverified_third_party_rights",
+          "retrieval_date": "2026-12-10",
+          "attribution_note": "Kaggle uploader aviratgupta (CC0 declared; third-party photo rights unverified)"
+        },
+        {
+          "item_id": "Swagatika Rath/Image_11.jpg",
+          "player_id": "ind_w_swagatika_rath",
+          "display_name": "Swagatika Rath",
+          "gender_category": "women",
+          "source_folder": "Swagatika Rath",
+          "width": 300,
+          "height": 169,
+          "extension": ".jpg",
+          "file_size_bytes": 11001,
+          "integrity_status": "duplicate",
+          "source_dataset": "kaggle:aviratgupta/indian-cricketers-dataset",
+          "license_status": "cc0_declared_unverified_third_party_rights",
+          "retrieval_date": "2026-12-10",
+          "attribution_note": "Kaggle uploader aviratgupta (CC0 declared; third-party photo rights unverified)"
+        }
+      ]
+    },
+    {
+      "group_id": "dup_8e224859200a",
+      "sha256": "8e224859200a5b2d812d86a4beb4ca2e969433756b664c05fd2aa32831ff4d9c",
+      "sha256_prefix": "8e224859200a",
+      "match_type": "exact_sha256",
+      "cross_identity": true,
+      "cross_gender": false,
+      "player_ids": [
+        "ind_m_gagan_khoda",
+        "ind_m_jatin_paranjpe"
+      ],
+      "genders": [
+        "men"
+      ],
+      "file_count": 2,
+      "resolution_status": "unresolved",
+      "resolved": false,
+      "blocks_training": true,
+      "decision": null,
+      "images": [
+        {
+          "item_id": "Gagan Khoda/Image_3.jpg",
+          "player_id": "ind_m_gagan_khoda",
+          "display_name": "Gagan Khoda",
+          "gender_category": "men",
+          "source_folder": "Gagan Khoda",
+          "width": 1200,
+          "height": 538,
+          "extension": ".jpg",
+          "file_size_bytes": 43031,
+          "integrity_status": "valid",
+          "source_dataset": "kaggle:aviratgupta/indian-cricketers-dataset",
+          "license_status": "cc0_declared_unverified_third_party_rights",
+          "retrieval_date": "2026-12-10",
+          "attribution_note": "Kaggle uploader aviratgupta (CC0 declared; third-party photo rights unverified)"
+        },
+        {
+          "item_id": "Jatin Paranjpe/Image_9.jpg",
+          "player_id": "ind_m_jatin_paranjpe",
+          "display_name": "Jatin Paranjpe",
+          "gender_category": "men",
+          "source_folder": "Jatin Paranjpe",
+          "width": 1200,
+          "height": 538,
+          "extension": ".jpg",
+          "file_size_bytes": 43031,
+          "integrity_status": "duplicate",
+          "source_dataset": "kaggle:aviratgupta/indian-cricketers-dataset",
+          "license_status": "cc0_declared_unverified_third_party_rights",
+          "retrieval_date": "2026-12-10",
+          "attribution_note": "Kaggle uploader aviratgupta (CC0 declared; third-party photo rights unverified)"
+        }
+      ]
+    },
+    {
+      "group_id": "dup_a3176a3bbfea",
+      "sha256": "a3176a3bbfeac3bdd58c0a62a91afb6c010dbd92e7667fd9f0df29043d6466ec",
+      "sha256_prefix": "a3176a3bbfea",
+      "match_type": "exact_sha256",
+      "cross_identity": true,
+      "cross_gender": false,
+      "player_ids": [
+        "ind_w_monica_sumra",
+        "ind_w_shubhlakshmi_sharma"
+      ],
+      "genders": [
+        "women"
+      ],
+      "file_count": 2,
+      "resolution_status": "unresolved",
+      "resolved": false,
+      "blocks_training": true,
+      "decision": null,
+      "images": [
+        {
+          "item_id": "Monica Sumra/Image_17.jpg",
+          "player_id": "ind_w_monica_sumra",
+          "display_name": "Monica Sumra",
+          "gender_category": "women",
+          "source_folder": "Monica Sumra",
+          "width": 223,
+          "height": 250,
+          "extension": ".jpg",
+          "file_size_bytes": 99516,
+          "integrity_status": "valid",
+          "source_dataset": "kaggle:aviratgupta/indian-cricketers-dataset",
+          "license_status": "cc0_declared_unverified_third_party_rights",
+          "retrieval_date": "2026-12-10",
+          "attribution_note": "Kaggle uploader aviratgupta (CC0 declared; third-party photo rights unverified)"
+        },
+        {
+          "item_id": "Shubhlakshmi Sharma/Image_14.jpg",
+          "player_id": "ind_w_shubhlakshmi_sharma",
+          "display_name": "Shubhlakshmi Sharma",
+          "gender_category": "women",
+          "source_folder": "Shubhlakshmi Sharma",
+          "width": 223,
+          "height": 250,
+          "extension": ".jpg",
+          "file_size_bytes": 99516,
+          "integrity_status": "duplicate",
+          "source_dataset": "kaggle:aviratgupta/indian-cricketers-dataset",
+          "license_status": "cc0_declared_unverified_third_party_rights",
+          "retrieval_date": "2026-12-10",
+          "attribution_note": "Kaggle uploader aviratgupta (CC0 declared; third-party photo rights unverified)"
+        }
+      ]
+    },
+    {
+      "group_id": "dup_a3ef53bbd3c6",
+      "sha256": "a3ef53bbd3c6048160393778a674b9b3c3e0c3792d1cc3a6562e23ce6c24b71d",
+      "sha256_prefix": "a3ef53bbd3c6",
+      "match_type": "exact_sha256",
+      "cross_identity": true,
+      "cross_gender": false,
+      "player_ids": [
+        "ind_w_bindeshwari_goyal",
+        "ind_w_rajeshwari_goyal"
+      ],
+      "genders": [
+        "women"
+      ],
+      "file_count": 2,
+      "resolution_status": "unresolved",
+      "resolved": false,
+      "blocks_training": true,
+      "decision": null,
+      "images": [
+        {
+          "item_id": "Bindeshwari Goyal/Image_8.jpg",
+          "player_id": "ind_w_bindeshwari_goyal",
+          "display_name": "Bindeshwari Goyal",
+          "gender_category": "women",
+          "source_folder": "Bindeshwari Goyal",
+          "width": 800,
+          "height": 800,
+          "extension": ".jpg",
+          "file_size_bytes": 151238,
+          "integrity_status": "valid",
+          "source_dataset": "kaggle:aviratgupta/indian-cricketers-dataset",
+          "license_status": "cc0_declared_unverified_third_party_rights",
+          "retrieval_date": "2026-12-10",
+          "attribution_note": "Kaggle uploader aviratgupta (CC0 declared; third-party photo rights unverified)"
+        },
+        {
+          "item_id": "Rajeshwari Goyal/Image_10.jpg",
+          "player_id": "ind_w_rajeshwari_goyal",
+          "display_name": "Rajeshwari Goyal",
+          "gender_category": "women",
+          "source_folder": "Rajeshwari Goyal",
+          "width": 800,
+          "height": 800,
+          "extension": ".jpg",
+          "file_size_bytes": 151238,
+          "integrity_status": "duplicate",
+          "source_dataset": "kaggle:aviratgupta/indian-cricketers-dataset",
+          "license_status": "cc0_declared_unverified_third_party_rights",
+          "retrieval_date": "2026-12-10",
+          "attribution_note": "Kaggle uploader aviratgupta (CC0 declared; third-party photo rights unverified)"
+        }
+      ]
+    },
+    {
+      "group_id": "dup_a5c459a41507",
+      "sha256": "a5c459a415077f2a356159ac5143421398263087fce9f81a41c73bbee409c381",
+      "sha256_prefix": "a5c459a41507",
+      "match_type": "exact_sha256",
+      "cross_identity": true,
+      "cross_gender": false,
+      "player_ids": [
+        "ind_m_sameer_dighe",
+        "ind_m_syed_abid_ali"
+      ],
+      "genders": [
+        "men"
+      ],
+      "file_count": 2,
+      "resolution_status": "unresolved",
+      "resolved": false,
+      "blocks_training": true,
+      "decision": null,
+      "images": [
+        {
+          "item_id": "Sameer Dighe/Image_22.jpg",
+          "player_id": "ind_m_sameer_dighe",
+          "display_name": "Sameer Dighe",
+          "gender_category": "men",
+          "source_folder": "Sameer Dighe",
+          "width": 294,
+          "height": 430,
+          "extension": ".jpg",
+          "file_size_bytes": 25694,
+          "integrity_status": "valid",
+          "source_dataset": "kaggle:aviratgupta/indian-cricketers-dataset",
+          "license_status": "cc0_declared_unverified_third_party_rights",
+          "retrieval_date": "2026-12-10",
+          "attribution_note": "Kaggle uploader aviratgupta (CC0 declared; third-party photo rights unverified)"
+        },
+        {
+          "item_id": "Syed Abid Ali/Image_10.jpg",
+          "player_id": "ind_m_syed_abid_ali",
+          "display_name": "Syed Abid Ali",
+          "gender_category": "men",
+          "source_folder": "Syed Abid Ali",
+          "width": 294,
+          "height": 430,
+          "extension": ".jpg",
+          "file_size_bytes": 25694,
+          "integrity_status": "duplicate",
+          "source_dataset": "kaggle:aviratgupta/indian-cricketers-dataset",
+          "license_status": "cc0_declared_unverified_third_party_rights",
+          "retrieval_date": "2026-12-10",
+          "attribution_note": "Kaggle uploader aviratgupta (CC0 declared; third-party photo rights unverified)"
+        }
+      ]
+    },
+    {
+      "group_id": "dup_b13a524cfada",
+      "sha256": "b13a524cfada8741e67c23afd2d67120f0ad90f72786ebf580d4dfcb579176a5",
+      "sha256_prefix": "b13a524cfada",
+      "match_type": "exact_sha256",
+      "cross_identity": true,
+      "cross_gender": false,
+      "player_ids": [
+        "ind_w_reema_malhotra",
+        "ind_w_simran_bahadur"
+      ],
+      "genders": [
+        "women"
+      ],
+      "file_count": 2,
+      "resolution_status": "unresolved",
+      "resolved": false,
+      "blocks_training": true,
+      "decision": null,
+      "images": [
+        {
+          "item_id": "Reema Malhotra/Image_15.jpg",
+          "player_id": "ind_w_reema_malhotra",
+          "display_name": "Reema Malhotra",
+          "gender_category": "women",
+          "source_folder": "Reema Malhotra",
+          "width": 600,
+          "height": 394,
+          "extension": ".jpg",
+          "file_size_bytes": 87324,
+          "integrity_status": "valid",
+          "source_dataset": "kaggle:aviratgupta/indian-cricketers-dataset",
+          "license_status": "cc0_declared_unverified_third_party_rights",
+          "retrieval_date": "2026-12-10",
+          "attribution_note": "Kaggle uploader aviratgupta (CC0 declared; third-party photo rights unverified)"
+        },
+        {
+          "item_id": "Simran Bahadur/Image_4.jpg",
+          "player_id": "ind_w_simran_bahadur",
+          "display_name": "Simran Bahadur",
+          "gender_category": "women",
+          "source_folder": "Simran Bahadur",
+          "width": 600,
+          "height": 394,
+          "extension": ".jpg",
+          "file_size_bytes": 87324,
+          "integrity_status": "duplicate",
+          "source_dataset": "kaggle:aviratgupta/indian-cricketers-dataset",
+          "license_status": "cc0_declared_unverified_third_party_rights",
+          "retrieval_date": "2026-12-10",
+          "attribution_note": "Kaggle uploader aviratgupta (CC0 declared; third-party photo rights unverified)"
+        }
+      ]
+    },
+    {
+      "group_id": "dup_bb9cd09d110a",
+      "sha256": "bb9cd09d110ae78eb46e8c489ab1fc303191c1a006ea3c48793751c2992251a2",
+      "sha256_prefix": "bb9cd09d110a",
+      "match_type": "exact_sha256",
+      "cross_identity": true,
+      "cross_gender": false,
+      "player_ids": [
+        "ind_m_surinder_amarnath",
+        "ind_m_surinder_khanna"
+      ],
+      "genders": [
+        "men"
+      ],
+      "file_count": 2,
+      "resolution_status": "unresolved",
+      "resolved": false,
+      "blocks_training": true,
+      "decision": null,
+      "images": [
+        {
+          "item_id": "Surinder Amarnath/Image_15.jpg",
+          "player_id": "ind_m_surinder_amarnath",
+          "display_name": "Surinder Amarnath",
+          "gender_category": "men",
+          "source_folder": "Surinder Amarnath",
+          "width": 650,
+          "height": 878,
+          "extension": ".jpg",
+          "file_size_bytes": 55051,
+          "integrity_status": "valid",
+          "source_dataset": "kaggle:aviratgupta/indian-cricketers-dataset",
+          "license_status": "cc0_declared_unverified_third_party_rights",
+          "retrieval_date": "2026-12-10",
+          "attribution_note": "Kaggle uploader aviratgupta (CC0 declared; third-party photo rights unverified)"
+        },
+        {
+          "item_id": "Surinder Khanna/Image_1.jpg",
+          "player_id": "ind_m_surinder_khanna",
+          "display_name": "Surinder Khanna",
+          "gender_category": "men",
+          "source_folder": "Surinder Khanna",
+          "width": 650,
+          "height": 878,
+          "extension": ".jpg",
+          "file_size_bytes": 55051,
+          "integrity_status": "duplicate",
+          "source_dataset": "kaggle:aviratgupta/indian-cricketers-dataset",
+          "license_status": "cc0_declared_unverified_third_party_rights",
+          "retrieval_date": "2026-12-10",
+          "attribution_note": "Kaggle uploader aviratgupta (CC0 declared; third-party photo rights unverified)"
+        }
+      ]
+    },
+    {
+      "group_id": "dup_c051342de9f8",
+      "sha256": "c051342de9f85db528267dc26d31354871c350a0d742dedfd83c12cfcab2b4f9",
+      "sha256_prefix": "c051342de9f8",
+      "match_type": "exact_sha256",
+      "cross_identity": true,
+      "cross_gender": false,
+      "player_ids": [
+        "ind_w_devika_vaidya",
+        "ind_w_pooja_vastrakar"
+      ],
+      "genders": [
+        "women"
+      ],
+      "file_count": 2,
+      "resolution_status": "unresolved",
+      "resolved": false,
+      "blocks_training": true,
+      "decision": null,
+      "images": [
+        {
+          "item_id": "Devika Vaidya/Image_9.jpg",
+          "player_id": "ind_w_devika_vaidya",
+          "display_name": "Devika Vaidya",
+          "gender_category": "women",
+          "source_folder": "Devika Vaidya",
+          "width": 435,
+          "height": 326,
+          "extension": ".jpg",
+          "file_size_bytes": 13867,
+          "integrity_status": "valid",
+          "source_dataset": "kaggle:aviratgupta/indian-cricketers-dataset",
+          "license_status": "cc0_declared_unverified_third_party_rights",
+          "retrieval_date": "2026-12-10",
+          "attribution_note": "Kaggle uploader aviratgupta (CC0 declared; third-party photo rights unverified)"
+        },
+        {
+          "item_id": "Pooja Vastrakar/Image_4.jpg",
+          "player_id": "ind_w_pooja_vastrakar",
+          "display_name": "Pooja Vastrakar",
+          "gender_category": "women",
+          "source_folder": "Pooja Vastrakar",
+          "width": 435,
+          "height": 326,
+          "extension": ".jpg",
+          "file_size_bytes": 13867,
+          "integrity_status": "duplicate",
+          "source_dataset": "kaggle:aviratgupta/indian-cricketers-dataset",
+          "license_status": "cc0_declared_unverified_third_party_rights",
+          "retrieval_date": "2026-12-10",
+          "attribution_note": "Kaggle uploader aviratgupta (CC0 declared; third-party photo rights unverified)"
+        }
+      ]
+    },
+    {
+      "group_id": "dup_e6db0d51404d",
+      "sha256": "e6db0d51404d41439b07a60b86302c6a152b259abe0e8f4aa8e8732e444d0a1b",
+      "sha256_prefix": "e6db0d51404d",
+      "match_type": "exact_sha256",
+      "cross_identity": true,
+      "cross_gender": false,
+      "player_ids": [
+        "ind_m_gagan_khoda",
+        "ind_m_jatin_paranjpe"
+      ],
+      "genders": [
+        "men"
+      ],
+      "file_count": 2,
+      "resolution_status": "unresolved",
+      "resolved": false,
+      "blocks_training": true,
+      "decision": null,
+      "images": [
+        {
+          "item_id": "Gagan Khoda/Image_2.jpg",
+          "player_id": "ind_m_gagan_khoda",
+          "display_name": "Gagan Khoda",
+          "gender_category": "men",
+          "source_folder": "Gagan Khoda",
+          "width": 640,
+          "height": 400,
+          "extension": ".jpg",
+          "file_size_bytes": 63859,
+          "integrity_status": "valid",
+          "source_dataset": "kaggle:aviratgupta/indian-cricketers-dataset",
+          "license_status": "cc0_declared_unverified_third_party_rights",
+          "retrieval_date": "2026-12-10",
+          "attribution_note": "Kaggle uploader aviratgupta (CC0 declared; third-party photo rights unverified)"
+        },
+        {
+          "item_id": "Jatin Paranjpe/Image_23.jpg",
+          "player_id": "ind_m_jatin_paranjpe",
+          "display_name": "Jatin Paranjpe",
+          "gender_category": "men",
+          "source_folder": "Jatin Paranjpe",
+          "width": 640,
+          "height": 400,
+          "extension": ".jpg",
+          "file_size_bytes": 63859,
+          "integrity_status": "duplicate",
+          "source_dataset": "kaggle:aviratgupta/indian-cricketers-dataset",
+          "license_status": "cc0_declared_unverified_third_party_rights",
+          "retrieval_date": "2026-12-10",
+          "attribution_note": "Kaggle uploader aviratgupta (CC0 declared; third-party photo rights unverified)"
+        }
+      ]
+    },
+    {
+      "group_id": "dup_ebb8d53b3253",
+      "sha256": "ebb8d53b32538a9b72601817cabaa32c9bc3e3affe78228e195cff9f02ce68bf",
+      "sha256_prefix": "ebb8d53b3253",
+      "match_type": "exact_sha256",
+      "cross_identity": true,
+      "cross_gender": false,
+      "player_ids": [
+        "ind_m_gagan_khoda",
+        "ind_m_jatin_paranjpe"
+      ],
+      "genders": [
+        "men"
+      ],
+      "file_count": 2,
+      "resolution_status": "unresolved",
+      "resolved": false,
+      "blocks_training": true,
+      "decision": null,
+      "images": [
+        {
+          "item_id": "Gagan Khoda/Image_16.jpg",
+          "player_id": "ind_m_gagan_khoda",
+          "display_name": "Gagan Khoda",
+          "gender_category": "men",
+          "source_folder": "Gagan Khoda",
+          "width": 1280,
+          "height": 720,
+          "extension": ".jpg",
+          "file_size_bytes": 68424,
+          "integrity_status": "valid",
+          "source_dataset": "kaggle:aviratgupta/indian-cricketers-dataset",
+          "license_status": "cc0_declared_unverified_third_party_rights",
+          "retrieval_date": "2026-12-10",
+          "attribution_note": "Kaggle uploader aviratgupta (CC0 declared; third-party photo rights unverified)"
+        },
+        {
+          "item_id": "Jatin Paranjpe/Image_18.jpg",
+          "player_id": "ind_m_jatin_paranjpe",
+          "display_name": "Jatin Paranjpe",
+          "gender_category": "men",
+          "source_folder": "Jatin Paranjpe",
+          "width": 1280,
+          "height": 720,
+          "extension": ".jpg",
+          "file_size_bytes": 68424,
+          "integrity_status": "duplicate",
+          "source_dataset": "kaggle:aviratgupta/indian-cricketers-dataset",
+          "license_status": "cc0_declared_unverified_third_party_rights",
+          "retrieval_date": "2026-12-10",
+          "attribution_note": "Kaggle uploader aviratgupta (CC0 declared; third-party photo rights unverified)"
+        }
+      ]
+    },
+    {
+      "group_id": "dup_f747ef9de443",
+      "sha256": "f747ef9de4430d3af2274746cfd26a9d871229f0c491c46173c80eeaa2d225c3",
+      "sha256_prefix": "f747ef9de443",
+      "match_type": "exact_sha256",
+      "cross_identity": true,
+      "cross_gender": false,
+      "player_ids": [
+        "ind_m_shahbaz_ahmed",
+        "ind_m_shivam_dube"
+      ],
+      "genders": [
+        "men"
+      ],
+      "file_count": 2,
+      "resolution_status": "unresolved",
+      "resolved": false,
+      "blocks_training": true,
+      "decision": null,
+      "images": [
+        {
+          "item_id": "Shahbaz Ahmed/Image_12.jpg",
+          "player_id": "ind_m_shahbaz_ahmed",
+          "display_name": "Shahbaz Ahmed",
+          "gender_category": "men",
+          "source_folder": "Shahbaz Ahmed",
+          "width": 1280,
+          "height": 720,
+          "extension": ".jpg",
+          "file_size_bytes": 110167,
+          "integrity_status": "valid",
+          "source_dataset": "kaggle:aviratgupta/indian-cricketers-dataset",
+          "license_status": "cc0_declared_unverified_third_party_rights",
+          "retrieval_date": "2026-12-10",
+          "attribution_note": "Kaggle uploader aviratgupta (CC0 declared; third-party photo rights unverified)"
+        },
+        {
+          "item_id": "Shivam Dube/Image_16.jpg",
+          "player_id": "ind_m_shivam_dube",
+          "display_name": "Shivam Dube",
+          "gender_category": "men",
+          "source_folder": "Shivam Dube",
+          "width": 1280,
+          "height": 720,
+          "extension": ".jpg",
+          "file_size_bytes": 110167,
+          "integrity_status": "duplicate",
+          "source_dataset": "kaggle:aviratgupta/indian-cricketers-dataset",
+          "license_status": "cc0_declared_unverified_third_party_rights",
+          "retrieval_date": "2026-12-10",
+          "attribution_note": "Kaggle uploader aviratgupta (CC0 declared; third-party photo rights unverified)"
+        }
+      ]
+    },
+    {
+      "group_id": "dup_f766c2186674",
+      "sha256": "f766c21866749fd88fd62bb341f4e6865fb5e2340f82d3f5d3aa2334b1245576",
+      "sha256_prefix": "f766c2186674",
+      "match_type": "exact_sha256",
+      "cross_identity": true,
+      "cross_gender": false,
+      "player_ids": [
+        "ind_w_gouher_sultana",
+        "ind_w_reema_malhotra"
+      ],
+      "genders": [
+        "women"
+      ],
+      "file_count": 2,
+      "resolution_status": "unresolved",
+      "resolved": false,
+      "blocks_training": true,
+      "decision": null,
+      "images": [
+        {
+          "item_id": "Gouher Sultana/Image_20.jpg",
+          "player_id": "ind_w_gouher_sultana",
+          "display_name": "Gouher Sultana",
+          "gender_category": "women",
+          "source_folder": "Gouher Sultana",
+          "width": 300,
+          "height": 214,
+          "extension": ".jpg",
+          "file_size_bytes": 7298,
+          "integrity_status": "valid",
+          "source_dataset": "kaggle:aviratgupta/indian-cricketers-dataset",
+          "license_status": "cc0_declared_unverified_third_party_rights",
+          "retrieval_date": "2026-12-10",
+          "attribution_note": "Kaggle uploader aviratgupta (CC0 declared; third-party photo rights unverified)"
+        },
+        {
+          "item_id": "Reema Malhotra/Image_12.jpg",
+          "player_id": "ind_w_reema_malhotra",
+          "display_name": "Reema Malhotra",
+          "gender_category": "women",
+          "source_folder": "Reema Malhotra",
+          "width": 300,
+          "height": 214,
+          "extension": ".jpg",
+          "file_size_bytes": 7298,
+          "integrity_status": "duplicate",
+          "source_dataset": "kaggle:aviratgupta/indian-cricketers-dataset",
+          "license_status": "cc0_declared_unverified_third_party_rights",
+          "retrieval_date": "2026-12-10",
+          "attribution_note": "Kaggle uploader aviratgupta (CC0 declared; third-party photo rights unverified)"
+        }
+      ]
+    },
+    {
+      "group_id": "dup_f8a486363697",
+      "sha256": "f8a48636369746fe331820ca0bfe05834551aa6adf24707c7cce5742b249c205",
+      "sha256_prefix": "f8a486363697",
+      "match_type": "exact_sha256",
+      "cross_identity": true,
+      "cross_gender": false,
+      "player_ids": [
+        "ind_m_gundappa_viswanath",
+        "ind_m_sadanand_viswanath"
+      ],
+      "genders": [
+        "men"
+      ],
+      "file_count": 3,
+      "resolution_status": "unresolved",
+      "resolved": false,
+      "blocks_training": true,
+      "decision": null,
+      "images": [
+        {
+          "item_id": "Gundappa Viswanath/Image_10.jpg",
+          "player_id": "ind_m_gundappa_viswanath",
+          "display_name": "Gundappa Viswanath",
+          "gender_category": "men",
+          "source_folder": "Gundappa Viswanath",
+          "width": 595,
+          "height": 446,
+          "extension": ".jpg",
+          "file_size_bytes": 42712,
+          "integrity_status": "valid",
+          "source_dataset": "kaggle:aviratgupta/indian-cricketers-dataset",
+          "license_status": "cc0_declared_unverified_third_party_rights",
+          "retrieval_date": "2026-12-10",
+          "attribution_note": "Kaggle uploader aviratgupta (CC0 declared; third-party photo rights unverified)"
+        },
+        {
+          "item_id": "Gundappa Viswanath/Image_23.jpg",
+          "player_id": "ind_m_gundappa_viswanath",
+          "display_name": "Gundappa Viswanath",
+          "gender_category": "men",
+          "source_folder": "Gundappa Viswanath",
+          "width": 595,
+          "height": 446,
+          "extension": ".jpg",
+          "file_size_bytes": 42712,
+          "integrity_status": "duplicate",
+          "source_dataset": "kaggle:aviratgupta/indian-cricketers-dataset",
+          "license_status": "cc0_declared_unverified_third_party_rights",
+          "retrieval_date": "2026-12-10",
+          "attribution_note": "Kaggle uploader aviratgupta (CC0 declared; third-party photo rights unverified)"
+        },
+        {
+          "item_id": "Sadanand Viswanath/Image_16.jpg",
+          "player_id": "ind_m_sadanand_viswanath",
+          "display_name": "Sadanand Viswanath",
+          "gender_category": "men",
+          "source_folder": "Sadanand Viswanath",
+          "width": 595,
+          "height": 446,
+          "extension": ".jpg",
+          "file_size_bytes": 42712,
+          "integrity_status": "duplicate",
+          "source_dataset": "kaggle:aviratgupta/indian-cricketers-dataset",
+          "license_status": "cc0_declared_unverified_third_party_rights",
+          "retrieval_date": "2026-12-10",
+          "attribution_note": "Kaggle uploader aviratgupta (CC0 declared; third-party photo rights unverified)"
+        }
+      ]
+    },
+    {
+      "group_id": "dup_21880f81f76e",
+      "sha256": "21880f81f76e954614f26e1ea0c0bdbda76303ec6378c7a4d644bb3fabe91b81",
+      "sha256_prefix": "21880f81f76e",
+      "match_type": "exact_sha256",
+      "cross_identity": false,
+      "cross_gender": false,
+      "player_ids": [
+        "ind_m_mohammed_shami"
+      ],
+      "genders": [
+        "men"
+      ],
+      "file_count": 2,
+      "resolution_status": "unresolved",
+      "resolved": false,
+      "blocks_training": false,
+      "decision": null,
+      "images": [
+        {
+          "item_id": "Mohammed Shami/Image_10.jpg",
+          "player_id": "ind_m_mohammed_shami",
+          "display_name": "Mohammed Shami",
+          "gender_category": "men",
+          "source_folder": "Mohammed Shami",
+          "width": 1024,
+          "height": 728,
+          "extension": ".jpg",
+          "file_size_bytes": 91649,
+          "integrity_status": "valid",
+          "source_dataset": "kaggle:aviratgupta/indian-cricketers-dataset",
+          "license_status": "cc0_declared_unverified_third_party_rights",
+          "retrieval_date": "2026-12-10",
+          "attribution_note": "Kaggle uploader aviratgupta (CC0 declared; third-party photo rights unverified)"
+        },
+        {
+          "item_id": "Mohammed Shami/Image_22.jpg",
+          "player_id": "ind_m_mohammed_shami",
+          "display_name": "Mohammed Shami",
+          "gender_category": "men",
+          "source_folder": "Mohammed Shami",
+          "width": 1024,
+          "height": 728,
+          "extension": ".jpg",
+          "file_size_bytes": 91649,
+          "integrity_status": "duplicate",
+          "source_dataset": "kaggle:aviratgupta/indian-cricketers-dataset",
+          "license_status": "cc0_declared_unverified_third_party_rights",
+          "retrieval_date": "2026-12-10",
+          "attribution_note": "Kaggle uploader aviratgupta (CC0 declared; third-party photo rights unverified)"
+        }
+      ]
+    },
+    {
+      "group_id": "dup_d70ffe16f200",
+      "sha256": "d70ffe16f2005851b80889a61a7ba622c047c55f67b920cae6699f55e5a1c16a",
+      "sha256_prefix": "d70ffe16f200",
+      "match_type": "exact_sha256",
+      "cross_identity": false,
+      "cross_gender": false,
+      "player_ids": [
+        "ind_m_gundappa_viswanath"
+      ],
+      "genders": [
+        "men"
+      ],
+      "file_count": 2,
+      "resolution_status": "unresolved",
+      "resolved": false,
+      "blocks_training": false,
+      "decision": null,
+      "images": [
+        {
+          "item_id": "Gundappa Viswanath/Image_18.jpg",
+          "player_id": "ind_m_gundappa_viswanath",
+          "display_name": "Gundappa Viswanath",
+          "gender_category": "men",
+          "source_folder": "Gundappa Viswanath",
+          "width": 400,
+          "height": 521,
+          "extension": ".jpg",
+          "file_size_bytes": 44012,
+          "integrity_status": "valid",
+          "source_dataset": "kaggle:aviratgupta/indian-cricketers-dataset",
+          "license_status": "cc0_declared_unverified_third_party_rights",
+          "retrieval_date": "2026-12-10",
+          "attribution_note": "Kaggle uploader aviratgupta (CC0 declared; third-party photo rights unverified)"
+        },
+        {
+          "item_id": "Gundappa Viswanath/Image_25.jpg",
+          "player_id": "ind_m_gundappa_viswanath",
+          "display_name": "Gundappa Viswanath",
+          "gender_category": "men",
+          "source_folder": "Gundappa Viswanath",
+          "width": 400,
+          "height": 521,
+          "extension": ".jpg",
+          "file_size_bytes": 44012,
+          "integrity_status": "duplicate",
+          "source_dataset": "kaggle:aviratgupta/indian-cricketers-dataset",
+          "license_status": "cc0_declared_unverified_third_party_rights",
+          "retrieval_date": "2026-12-10",
+          "attribution_note": "Kaggle uploader aviratgupta (CC0 declared; third-party photo rights unverified)"
+        }
+      ]
+    },
+    {
+      "group_id": "dup_fb4c83918dbd",
+      "sha256": "fb4c83918dbde24186e226b521a14d1cebb0e5244f3f355abe4763aa792daffa",
+      "sha256_prefix": "fb4c83918dbd",
+      "match_type": "exact_sha256",
+      "cross_identity": false,
+      "cross_gender": false,
+      "player_ids": [
+        "ind_m_jacob_martin"
+      ],
+      "genders": [
+        "men"
+      ],
+      "file_count": 2,
+      "resolution_status": "unresolved",
+      "resolved": false,
+      "blocks_training": false,
+      "decision": null,
+      "images": [
+        {
+          "item_id": "Jacob Martin/Image_24.jpg",
+          "player_id": "ind_m_jacob_martin",
+          "display_name": "Jacob Martin",
+          "gender_category": "men",
+          "source_folder": "Jacob Martin",
+          "width": 600,
+          "height": 436,
+          "extension": ".jpg",
+          "file_size_bytes": 264598,
+          "integrity_status": "valid",
+          "source_dataset": "kaggle:aviratgupta/indian-cricketers-dataset",
+          "license_status": "cc0_declared_unverified_third_party_rights",
+          "retrieval_date": "2026-12-10",
+          "attribution_note": "Kaggle uploader aviratgupta (CC0 declared; third-party photo rights unverified)"
+        },
+        {
+          "item_id": "Jacob Martin/Image_8.jpg",
+          "player_id": "ind_m_jacob_martin",
+          "display_name": "Jacob Martin",
+          "gender_category": "men",
+          "source_folder": "Jacob Martin",
+          "width": 600,
+          "height": 436,
+          "extension": ".jpg",
+          "file_size_bytes": 264598,
+          "integrity_status": "duplicate",
+          "source_dataset": "kaggle:aviratgupta/indian-cricketers-dataset",
+          "license_status": "cc0_declared_unverified_third_party_rights",
+          "retrieval_date": "2026-12-10",
+          "attribution_note": "Kaggle uploader aviratgupta (CC0 declared; third-party photo rights unverified)"
+        }
+      ]
+    }
+  ]
+}

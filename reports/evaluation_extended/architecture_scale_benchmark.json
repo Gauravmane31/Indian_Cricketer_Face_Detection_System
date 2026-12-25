@@ -1,0 +1,92 @@
+{
+  "benchmark_type": "SYNTHETIC_SYSTEM_SCALABILITY_ONLY",
+  "warning": "Measures retrieval compute, incremental update speed, and storage size ONLY \u2014 NOT real-world face recognition accuracy.",
+  "embedding_dim": 512,
+  "train_per_identity": 12,
+  "results": [
+    {
+      "identities": 5,
+      "train_embeddings": 60,
+      "prototype": {
+        "fit_ms": 1.47,
+        "incremental_add_ms": 0.184,
+        "query_median_like_mean_ms": 0.0641,
+        "storage_bytes": 10192
+      },
+      "cosine_nn": {
+        "fit_ms": 0.22,
+        "query_mean_ms": 0.1944,
+        "raw_embedding_bytes": 122880
+      },
+      "linear_svm_platt": {
+        "fit_ms": 173.6,
+        "query_mean_ms": 0.3127,
+        "storage_bytes": 251968,
+        "supports_incremental_add": false
+      }
+    },
+    {
+      "identities": 50,
+      "train_embeddings": 600,
+      "prototype": {
+        "fit_ms": 6.06,
+        "incremental_add_ms": 0.277,
+        "query_median_like_mean_ms": 0.067,
+        "storage_bytes": 99312
+      },
+      "cosine_nn": {
+        "fit_ms": 3.76,
+        "query_mean_ms": 0.5983,
+        "raw_embedding_bytes": 1228800
+      },
+      "linear_svm_platt": {
+        "fit_ms": 650.35,
+        "query_mean_ms": 0.411,
+        "storage_bytes": 2982028,
+        "supports_incremental_add": false
+      }
+    },
+    {
+      "identities": 100,
+      "train_embeddings": 1200,
+      "prototype": {
+        "fit_ms": 6.86,
+        "incremental_add_ms": 0.166,
+        "query_median_like_mean_ms": 0.1236,
+        "storage_bytes": 196268
+      },
+      "cosine_nn": {
+        "fit_ms": 2.84,
+        "query_mean_ms": 0.8231,
+        "raw_embedding_bytes": 2457600
+      },
+      "linear_svm_platt": {
+        "fit_ms": 2593.78,
+        "query_mean_ms": 0.7543,
+        "storage_bytes": 7022416,
+        "supports_incremental_add": false
+      }
+    },
+    {
+      "identities": 324,
+      "train_embeddings": 3888,
+      "prototype": {
+        "fit_ms": 28.92,
+        "incremental_add_ms": 0.204,
+        "query_median_like_mean_ms": 0.0828,
+        "storage_bytes": 630334
+      },
+      "cosine_nn": {
+        "fit_ms": 6.51,
+        "query_mean_ms": 1.5565,
+        "raw_embedding_bytes": 7962624
+      },
+      "linear_svm_platt": {
+        "fit_ms": 25985.43,
+        "query_mean_ms": 5.8665,
+        "storage_bytes": 38135120,
+        "supports_incremental_add": false
+      }
+    }
+  ]
+}

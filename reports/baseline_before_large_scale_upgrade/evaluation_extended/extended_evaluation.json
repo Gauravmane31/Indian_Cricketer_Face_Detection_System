@@ -1,0 +1,225 @@
+{
+  "selected_backend": "facenet_svm",
+  "preserved_threshold": {
+    "backend": "facenet_svm",
+    "threshold": 0.490850749562907,
+    "provisional": false,
+    "known_validation_images": 13,
+    "unknown_calibration_images": 80,
+    "unknown_calibration_identities": 5,
+    "method": "balanced known acceptance and unknown rejection"
+  },
+  "confidence_intervals_wilson_95": {
+    "mobilenetv2": {
+      "known_test_accuracy": {
+        "point": 0.461538,
+        "lower": 0.232061,
+        "upper": 0.708562,
+        "k": 6,
+        "n": 13
+      },
+      "known_acceptance_rate": {
+        "point": 0.0,
+        "lower": 0.0,
+        "upper": 0.228095,
+        "k": 0,
+        "n": 13
+      },
+      "known_false_rejection_rate": {
+        "point": 1.0,
+        "lower": 0.771905,
+        "upper": 1.0,
+        "k": 13,
+        "n": 13
+      },
+      "unknown_rejection_rate": {
+        "point": 0.987654,
+        "lower": 0.933331,
+        "upper": 0.997817,
+        "k": 80,
+        "n": 81
+      },
+      "unknown_false_acceptance_rate": {
+        "point": 0.012346,
+        "lower": 0.002183,
+        "upper": 0.066669,
+        "k": 1,
+        "n": 81
+      },
+      "overall_coverage": {
+        "point": 0.010638,
+        "lower": 0.00188,
+        "upper": 0.057823,
+        "k": 1,
+        "n": 94
+      },
+      "accuracy_among_accepted": {
+        "point": 0.0,
+        "lower": 0.0,
+        "upper": 0.793451,
+        "k": 0,
+        "n": 1
+      }
+    },
+    "facenet_svm": {
+      "known_test_accuracy": {
+        "point": 1.0,
+        "lower": 0.771905,
+        "upper": 1.0,
+        "k": 13,
+        "n": 13
+      },
+      "known_acceptance_rate": {
+        "point": 1.0,
+        "lower": 0.771905,
+        "upper": 1.0,
+        "k": 13,
+        "n": 13
+      },
+      "known_false_rejection_rate": {
+        "point": 0.0,
+        "lower": 0.0,
+        "upper": 0.228095,
+        "k": 0,
+        "n": 13
+      },
+      "unknown_rejection_rate": {
+        "point": 0.91358,
+        "lower": 0.832201,
+        "upper": 0.957507,
+        "k": 74,
+        "n": 81
+      },
+      "unknown_false_acceptance_rate": {
+        "point": 0.08642,
+        "lower": 0.042493,
+        "upper": 0.167799,
+        "k": 7,
+        "n": 81
+      },
+      "overall_coverage": {
+        "point": 0.212766,
+        "lower": 0.142169,
+        "upper": 0.305918,
+        "k": 20,
+        "n": 94
+      },
+      "accuracy_among_accepted": {
+        "point": 0.65,
+        "lower": 0.432854,
+        "upper": 0.818808,
+        "k": 13,
+        "n": 20
+      }
+    }
+  },
+  "statistical_reliability_note": "With only n=13 known test images (2-3 per class), Wilson 95% confidence intervals span roughly 23 percentage points even at 13/13 (77.2%-100.0%). Metrics are strictly exploratory academic benchmarks.",
+  "model_artifact_sizes_bytes": {
+    "face_embedding_svm.joblib": 181168,
+    "best_model.keras": 11559086
+  },
+  "split_leakage_audit": {
+    "total_split_images": 242,
+    "partition_counts": {
+      "train": 55,
+      "validation": 13,
+      "test": 13,
+      "unknown_calibration": 80,
+      "unknown_test": 81
+    },
+    "leakage_checks_passed": true,
+    "error": null,
+    "details": {
+      "exact_cross_partition_duplicates": 0,
+      "cross_partition_near_duplicate_groups": 0,
+      "source_group_cross_partition_overlaps": 0,
+      "unknown_identity_overlap": []
+    }
+  },
+  "dataset_quality_summary": {
+    "available": true,
+    "known_valid_count": 81,
+    "face_width_px": {
+      "count": 81,
+      "min": 49,
+      "max": 1444,
+      "mean": 241.111
+    },
+    "face_height_px": {
+      "count": 81,
+      "min": 49,
+      "max": 1444,
+      "mean": 241.111
+    },
+    "blur_laplacian_variance": {
+      "count": 81,
+      "min": 6.818,
+      "max": 4861.572,
+      "mean": 840.181
+    },
+    "brightness_mean": {
+      "count": 81,
+      "min": 59.119,
+      "max": 178.263,
+      "mean": 104.349
+    },
+    "contrast_stddev": {
+      "count": 81,
+      "min": 21.712,
+      "max": 80.23,
+      "mean": 54.993
+    },
+    "quality_flag_counts": {
+      "Identity correctness requires human review": 81,
+      "Crop boundary completeness requires human review": 81,
+      "Heuristic: small face": 5,
+      "Heuristic: potentially blurred (Laplacian variance < 30)": 3
+    }
+  },
+  "human_review_summary": {
+    "available": true,
+    "total_known_crops": 81,
+    "status_counts": {
+      "Pending": 81
+    },
+    "all_verified": false
+  },
+  "baseline_comparison": {
+    "mobilenetv2": {
+      "validation_accuracy": 0.6153846153846154,
+      "validation_macro_f1": 0.5266666666666666,
+      "test_accuracy": 0.46153846153846156,
+      "test_balanced_accuracy": 0.5,
+      "test_macro_f1": 0.4133333333333333,
+      "test_top_2_accuracy": 0.5384615384615384,
+      "rejection_threshold": 0.812202513217926,
+      "known_acceptance_rate": 0.0,
+      "unknown_rejection_rate": 0.9876543209876543,
+      "false_acceptance_rate": 0.012345679012345678,
+      "validation_ece": 0.1692760942073969,
+      "validation_brier": 0.5655831160535165
+    },
+    "facenet_svm": {
+      "validation_accuracy": 1.0,
+      "validation_macro_f1": 1.0,
+      "test_accuracy": 1.0,
+      "test_balanced_accuracy": 1.0,
+      "test_macro_f1": 1.0,
+      "test_top_2_accuracy": 1.0,
+      "rejection_threshold": 0.490850749562907,
+      "known_acceptance_rate": 1.0,
+      "unknown_rejection_rate": 0.9135802469135802,
+      "false_acceptance_rate": 0.08641975308641975,
+      "validation_ece": 0.25824345929738024,
+      "validation_brier": 0.0951055378886023
+    }
+  },
+  "limitations": [
+    "Only 13 held-out known images (2-3 per player) were available.",
+    "81 unknown test images come from 5 other Indian cricketers in the same Kaggle source.",
+    "All 81 known processed crops remain Pending human label verification.",
+    "No independently verified non-cricketer unknown set exists in this repository.",
+    "SVM Platt-scaling outputs are not independently calibrated probabilities.",
+    "Live FaceNet synthetic degradation stress test requires local FaceNet weights."
+  ]
+}

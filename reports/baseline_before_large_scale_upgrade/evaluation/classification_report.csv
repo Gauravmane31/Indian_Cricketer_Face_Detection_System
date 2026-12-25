@@ -1,0 +1,8 @@
+class,precision,recall,f1-score,support
+virat_kohli,1.0,1.0,1.0,2.0
+rohit_sharma,1.0,1.0,1.0,3.0
+jasprit_bumrah,1.0,1.0,1.0,3.0
+shubman_gill,1.0,1.0,1.0,2.0
+hardik_pandya,1.0,1.0,1.0,3.0
+macro avg,1.0,1.0,1.0,13.0
+weighted avg,1.0,1.0,1.0,13.0

@@ -1,0 +1,3881 @@
+{
+  "audit_seconds": 37.82,
+  "total_folders_scanned": 324,
+  "total_images_scanned": 7687,
+  "overall_integrity_counts": {
+    "valid": 7633,
+    "unsupported_format": 17,
+    "duplicate": 24,
+    "corrupt": 13
+  },
+  "extension_counts": {
+    ".jpeg": 351,
+    ".jpg": 7079,
+    ".png": 236,
+    ".gif": 17,
+    ".bmp": 1,
+    ".jfif": 3
+  },
+  "exact_duplicate_groups": 22,
+  "exact_duplicate_extra_files": 24,
+  "cross_identity_duplicate_groups": 19,
+  "cross_identity_duplicate_examples": [
+    {
+      "sha256_prefix": "a3ef53bbd3c6",
+      "player_ids": [
+        "ind_w_bindeshwari_goyal",
+        "ind_w_rajeshwari_goyal"
+      ],
+      "files": [
+        "Bindeshwari Goyal/Image_8.jpg",
+        "Rajeshwari Goyal/Image_10.jpg"
+      ]
+    },
+    {
+      "sha256_prefix": "89fbb6122471",
+      "player_ids": [
+        "ind_w_dayalan_hemalatha",
+        "ind_w_swagatika_rath"
+      ],
+      "files": [
+        "Dayalan Hemalatha/Image_8.jpg",
+        "Swagatika Rath/Image_11.jpg"
+      ]
+    },
+    {
+      "sha256_prefix": "c051342de9f8",
+      "player_ids": [
+        "ind_w_devika_vaidya",
+        "ind_w_pooja_vastrakar"
+      ],
+      "files": [
+        "Devika Vaidya/Image_9.jpg",
+        "Pooja Vastrakar/Image_4.jpg"
+      ]
+    },
+    {
+      "sha256_prefix": "ebb8d53b3253",
+      "player_ids": [
+        "ind_m_gagan_khoda",
+        "ind_m_jatin_paranjpe"
+      ],
+      "files": [
+        "Gagan Khoda/Image_16.jpg",
+        "Jatin Paranjpe/Image_18.jpg"
+      ]
+    },
+    {
+      "sha256_prefix": "5ea09a5b0b54",
+      "player_ids": [
+        "ind_m_gagan_khoda",
+        "ind_m_jatin_paranjpe"
+      ],
+      "files": [
+        "Gagan Khoda/Image_19.jpg",
+        "Jatin Paranjpe/Image_25.jpg"
+      ]
+    },
+    {
+      "sha256_prefix": "e6db0d51404d",
+      "player_ids": [
+        "ind_m_gagan_khoda",
+        "ind_m_jatin_paranjpe"
+      ],
+      "files": [
+        "Gagan Khoda/Image_2.jpg",
+        "Jatin Paranjpe/Image_23.jpg"
+      ]
+    },
+    {
+      "sha256_prefix": "8e224859200a",
+      "player_ids": [
+        "ind_m_gagan_khoda",
+        "ind_m_jatin_paranjpe"
+      ],
+      "files": [
+        "Gagan Khoda/Image_3.jpg",
+        "Jatin Paranjpe/Image_9.jpg"
+      ]
+    },
+    {
+      "sha256_prefix": "f766c2186674",
+      "player_ids": [
+        "ind_w_gouher_sultana",
+        "ind_w_reema_malhotra"
+      ],
+      "files": [
+        "Gouher Sultana/Image_20.jpg",
+        "Reema Malhotra/Image_12.jpg"
+      ]
+    },
+    {
+      "sha256_prefix": "f8a486363697",
+      "player_ids": [
+        "ind_m_gundappa_viswanath",
+        "ind_m_sadanand_viswanath"
+      ],
+      "files": [
+        "Gundappa Viswanath/Image_10.jpg",
+        "Gundappa Viswanath/Image_23.jpg",
+        "Sadanand Viswanath/Image_16.jpg"
+      ]
+    },
+    {
+      "sha256_prefix": "67d17e5a4e8a",
+      "player_ids": [
+        "ind_w_meghna_singh",
+        "ind_w_yastika_bhatia"
+      ],
+      "files": [
+        "Meghna Singh/Image_1.jpeg",
+        "Yastika Bhatia/Image_17.jpeg"
+      ]
+    },
+    {
+      "sha256_prefix": "72036c839356",
+      "player_ids": [
+        "ind_m_mohinder_amarnath",
+        "ind_m_surinder_amarnath"
+      ],
+      "files": [
+        "Mohinder Amarnath/Image_12.jpg",
+        "Surinder Amarnath/Image_25.jpg"
+      ]
+    },
+    {
+      "sha256_prefix": "a3176a3bbfea",
+      "player_ids": [
+        "ind_w_monica_sumra",
+        "ind_w_shubhlakshmi_sharma"
+      ],
+      "files": [
+        "Monica Sumra/Image_17.jpg",
+        "Shubhlakshmi Sharma/Image_14.jpg"
+      ]
+    },
+    {
+      "sha256_prefix": "5b56fad9c4ca",
+      "player_ids": [
+        "ind_m_pochiah_krishnamurthy",
+        "ind_w_veda_krishnamurthy"
+      ],
+      "files": [
+        "Pochiah Krishnamurthy/Image_14.jpg",
+        "Veda Krishnamurthy/Image_6.jpg"
+      ]
+    },
+    {
+      "sha256_prefix": "6e5598dcd0c1",
+      "player_ids": [
+        "ind_m_rashid_patel",
+        "ind_m_vivek_razdan",
+        "ind_w_yastika_bhatia"
+      ],
+      "files": [
+        "Rashid Patel/Image_6.jpg",
+        "Vivek Razdan/Image_4.jpg",
+        "Yastika Bhatia/Image_15.jpg"
+      ]
+    },
+    {
+      "sha256_prefix": "b13a524cfada",
+      "player_ids": [
+        "ind_w_reema_malhotra",
+        "ind_w_simran_bahadur"
+      ],
+      "files": [
+        "Reema Malhotra/Image_15.jpg",
+        "Simran Bahadur/Image_4.jpg"
+      ]
+    },
+    {
+      "sha256_prefix": "a5c459a41507",
+      "player_ids": [
+        "ind_m_sameer_dighe",
+        "ind_m_syed_abid_ali"
+      ],
+      "files": [
+        "Sameer Dighe/Image_22.jpg",
+        "Syed Abid Ali/Image_10.jpg"
+      ]
+    },
+    {
+      "sha256_prefix": "f747ef9de443",
+      "player_ids": [
+        "ind_m_shahbaz_ahmed",
+        "ind_m_shivam_dube"
+      ],
+      "files": [
+        "Shahbaz Ahmed/Image_12.jpg",
+        "Shivam Dube/Image_16.jpg"
+      ]
+    },
+    {
+      "sha256_prefix": "13d0fa1b0282",
+      "player_ids": [
+        "ind_m_sujith_somasunder",
+        "ind_m_venkatesh_prasad"
+      ],
+      "files": [
+        "Sujith Somasunder/Image_19.jpg",
+        "Venkatesh Prasad/Image_4.jpg"
+      ]
+    },
+    {
+      "sha256_prefix": "bb9cd09d110a",
+      "player_ids": [
+        "ind_m_surinder_amarnath",
+        "ind_m_surinder_khanna"
+      ],
+      "files": [
+        "Surinder Amarnath/Image_15.jpg",
+        "Surinder Khanna/Image_1.jpg"
+      ]
+    }
+  ],
+  "by_gender": {
+    "men": {
+      "total_images": 6107,
+      "unique_valid_images": 6067,
+      "integrity_counts": {
+        "valid": 6067,
+        "unsupported_format": 12,
+        "duplicate": 15,
+        "corrupt": 13
+      },
+      "extension_counts": {
+        ".jpeg": 288,
+        ".jpg": 5635,
+        ".png": 168,
+        ".gif": 12,
+        ".bmp": 1,
+        ".jfif": 3
+      },
+      "width_stats": {
+        "min": 66,
+        "max": 5376,
+        "mean": 741.5
+      },
+      "height_stats": {
+        "min": 72,
+        "max": 6720,
+        "mean": 593.2
+      }
+    },
+    "women": {
+      "total_images": 1580,
+      "unique_valid_images": 1566,
+      "integrity_counts": {
+        "valid": 1566,
+        "unsupported_format": 5,
+        "duplicate": 9
+      },
+      "extension_counts": {
+        ".jpg": 1444,
+        ".jpeg": 63,
+        ".png": 68,
+        ".gif": 5
+      },
+      "width_stats": {
+        "min": 100,
+        "max": 7360,
+        "mean": 739.2
+      },
+      "height_stats": {
+        "min": 87,
+        "max": 5760,
+        "mean": 692.1
+      }
+    }
+  },
+  "stratified_face_detection_sample": {
+    "men": {
+      "sampled": 120,
+      "outcome_counts": {
+        "single_face": 80,
+        "multiple_faces": 30,
+        "no_face": 10
+      },
+      "single_face_rate": 0.6667,
+      "mean_laplacian_blur": 683.66
+    },
+    "women": {
+      "sampled": 120,
+      "outcome_counts": {
+        "single_face": 68,
+        "multiple_faces": 33,
+        "no_face": 19
+      },
+      "single_face_rate": 0.5667,
+      "mean_laplacian_blur": 673.27
+    }
+  },
+  "manifest_path": "data/metadata/large_scale_manifest.csv",
+  "license_notice": "All 7,687 local files originate from Kaggle dataset aviratgupta/indian-cricketers-dataset (uploader declared CC0: Public Domain). Third-party photograph copyright/consent is NOT independently verified.",
+  "per_folder": {
+    "Aashish Kapoor": {
+      "player_id": "ind_m_aashish_kapoor",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Aavishkar Salvi": {
+      "player_id": "ind_m_aavishkar_salvi",
+      "gender_category": "men",
+      "total_images": 24,
+      "unique_images": 24,
+      "valid_images": 24,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Abey Kuruvilla": {
+      "player_id": "ind_m_abey_kuruvilla",
+      "gender_category": "men",
+      "total_images": 24,
+      "unique_images": 24,
+      "valid_images": 24,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Abhijit Kale": {
+      "player_id": "ind_m_abhijit_kale",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Abhimanyu Mithun": {
+      "player_id": "ind_m_abhimanyu_mithun",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Abhishek Nayar": {
+      "player_id": "ind_m_abhishek_nayar",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Ajay Jadeja": {
+      "player_id": "ind_m_ajay_jadeja",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Ajay Ratra": {
+      "player_id": "ind_m_ajay_ratra",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Ajay Sharma": {
+      "player_id": "ind_m_ajay_sharma",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Ajinkya Rahane": {
+      "player_id": "ind_m_ajinkya_rahane",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Ajit Agarkar": {
+      "player_id": "ind_m_ajit_agarkar",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 24,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 1,
+      "low_resolution_images": 0
+    },
+    "Ajit Wadekar": {
+      "player_id": "ind_m_ajit_wadekar",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Amay Khurasiya": {
+      "player_id": "ind_m_amay_khurasiya",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Ambati Rayudu": {
+      "player_id": "ind_m_ambati_rayudu",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Amit Bhandari": {
+      "player_id": "ind_m_amit_bhandari",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Amit Mishra": {
+      "player_id": "ind_m_amit_mishra",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Amita Sharma": {
+      "player_id": "ind_w_amita_sharma",
+      "gender_category": "women",
+      "total_images": 20,
+      "unique_images": 20,
+      "valid_images": 20,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Amrita Pratapsinh Shinde": {
+      "player_id": "ind_w_amrita_pratapsinh_shinde",
+      "gender_category": "women",
+      "total_images": 20,
+      "unique_images": 20,
+      "valid_images": 20,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Anagha Deshpande": {
+      "player_id": "ind_w_anagha_deshpande",
+      "gender_category": "women",
+      "total_images": 20,
+      "unique_images": 20,
+      "valid_images": 20,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Anil Kumble1": {
+      "player_id": "ind_m_anil_kumble",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Anshuman Gaekwad": {
+      "player_id": "ind_m_anshuman_gaekwad",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Archana Das": {
+      "player_id": "ind_w_archana_das",
+      "gender_category": "women",
+      "total_images": 20,
+      "unique_images": 20,
+      "valid_images": 20,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Arshad Ayub": {
+      "player_id": "ind_m_arshad_ayub",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Arun Lal": {
+      "player_id": "ind_m_arun_lal",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Arundhati Kirkire": {
+      "player_id": "ind_w_arundhati_kirkire",
+      "gender_category": "women",
+      "total_images": 20,
+      "unique_images": 20,
+      "valid_images": 20,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Asha Rawat": {
+      "player_id": "ind_w_asha_rawat",
+      "gender_category": "women",
+      "total_images": 20,
+      "unique_images": 20,
+      "valid_images": 20,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Ashish Nehra1": {
+      "player_id": "ind_m_ashish_nehra",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Ashok Dinda": {
+      "player_id": "ind_m_ashok_dinda",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Ashok Malhotra": {
+      "player_id": "ind_m_ashok_malhotra",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Ashok Mankad": {
+      "player_id": "ind_m_ashok_mankad",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Ashok Patel": {
+      "player_id": "ind_m_ashok_patel",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Atul Bedade": {
+      "player_id": "ind_m_atul_bedade",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Atul Wassan": {
+      "player_id": "ind_m_atul_wassan",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Avesh Khan": {
+      "player_id": "ind_m_avesh_khan",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Axar Patel": {
+      "player_id": "ind_m_axar_patel",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "B. S. Chandrasekhar": {
+      "player_id": "ind_m_b_s_chandrasekhar",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Babita Mandlik": {
+      "player_id": "ind_w_babita_mandlik",
+      "gender_category": "women",
+      "total_images": 20,
+      "unique_images": 20,
+      "valid_images": 20,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Balwinder Sandhu": {
+      "player_id": "ind_m_balwinder_sandhu",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Barinder Sran": {
+      "player_id": "ind_m_barinder_sran",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Beas Sarkar": {
+      "player_id": "ind_w_beas_sarkar",
+      "gender_category": "women",
+      "total_images": 20,
+      "unique_images": 20,
+      "valid_images": 20,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Bharat Arun": {
+      "player_id": "ind_m_bharat_arun",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Bharath Reddy": {
+      "player_id": "ind_m_bharath_reddy",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Bhupinder Singh, Sr": {
+      "player_id": "ind_m_bhupinder_singh_sr",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Bhuvneshwar Kumar": {
+      "player_id": "ind_m_bhuvneshwar_kumar",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Bindeshwari Goyal": {
+      "player_id": "ind_w_bindeshwari_goyal",
+      "gender_category": "women",
+      "total_images": 20,
+      "unique_images": 20,
+      "valid_images": 20,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Bishan Singh Bedi": {
+      "player_id": "ind_m_bishan_singh_bedi",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Brijesh Patel": {
+      "player_id": "ind_m_brijesh_patel",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Challuru Prathyusha": {
+      "player_id": "ind_w_challuru_prathyusha",
+      "gender_category": "women",
+      "total_images": 20,
+      "unique_images": 20,
+      "valid_images": 20,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Chandrakant Pandit": {
+      "player_id": "ind_m_chandrakant_pandit",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Chetan Chauhan": {
+      "player_id": "ind_m_chetan_chauhan",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Chetan Sakariya": {
+      "player_id": "ind_m_chetan_sakariya",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Chetan Sharma": {
+      "player_id": "ind_m_chetan_sharma",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Cheteshwar Pujara": {
+      "player_id": "ind_m_cheteshwar_pujara",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Dayalan Hemalatha": {
+      "player_id": "ind_w_dayalan_hemalatha",
+      "gender_category": "women",
+      "total_images": 20,
+      "unique_images": 20,
+      "valid_images": 20,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Debashish Mohanty": {
+      "player_id": "ind_m_debashish_mohanty",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Deep Dasgupta": {
+      "player_id": "ind_m_deep_dasgupta",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Deepak Chahar": {
+      "player_id": "ind_m_deepak_chahar",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Deepak Hooda": {
+      "player_id": "ind_m_deepak_hooda",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Deepti Sharma": {
+      "player_id": "ind_w_deepti_sharma",
+      "gender_category": "women",
+      "total_images": 20,
+      "unique_images": 20,
+      "valid_images": 20,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Devang Gandhi": {
+      "player_id": "ind_m_devang_gandhi",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Devika Palshikar": {
+      "player_id": "ind_w_devika_palshikar",
+      "gender_category": "women",
+      "total_images": 20,
+      "unique_images": 20,
+      "valid_images": 20,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Devika Vaidya": {
+      "player_id": "ind_w_devika_vaidya",
+      "gender_category": "women",
+      "total_images": 20,
+      "unique_images": 20,
+      "valid_images": 19,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 1,
+      "low_resolution_images": 0
+    },
+    "Dhawal Kulkarni": {
+      "player_id": "ind_m_dhawal_kulkarni",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Diana David": {
+      "player_id": "ind_w_diana_david",
+      "gender_category": "women",
+      "total_images": 20,
+      "unique_images": 20,
+      "valid_images": 20,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Dilip Doshi": {
+      "player_id": "ind_m_dilip_doshi",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Dilip Vengsarkar": {
+      "player_id": "ind_m_dilip_vengsarkar",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Dinesh Karthik": {
+      "player_id": "ind_m_dinesh_karthik",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Dinesh Mongia": {
+      "player_id": "ind_m_dinesh_mongia",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 24,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 1,
+      "low_resolution_images": 0
+    },
+    "Dodda Ganesh": {
+      "player_id": "ind_m_dodda_ganesh",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Eknath Solkar": {
+      "player_id": "ind_m_eknath_solkar",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Ekta Bisht": {
+      "player_id": "ind_w_ekta_bisht",
+      "gender_category": "women",
+      "total_images": 20,
+      "unique_images": 20,
+      "valid_images": 20,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Faiz Fazal": {
+      "player_id": "ind_m_faiz_fazal",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Farokh Engineer": {
+      "player_id": "ind_m_farokh_engineer",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Gagan Khoda": {
+      "player_id": "ind_m_gagan_khoda",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Gautam Gambhir": {
+      "player_id": "ind_m_gautam_gambhir",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Ghulam Parkar": {
+      "player_id": "ind_m_ghulam_parkar",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Gopal Bose": {
+      "player_id": "ind_m_gopal_bose",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Gopal Sharma": {
+      "player_id": "ind_m_gopal_sharma",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Gouher Sultana": {
+      "player_id": "ind_w_gouher_sultana",
+      "gender_category": "women",
+      "total_images": 20,
+      "unique_images": 20,
+      "valid_images": 20,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Gundappa Viswanath": {
+      "player_id": "ind_m_gundappa_viswanath",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 23,
+      "valid_images": 23,
+      "corrupt_images": 0,
+      "duplicate_images": 2,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Gurkeerat Singh": {
+      "player_id": "ind_m_gurkeerat_singh",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Gursharan Singh": {
+      "player_id": "ind_m_gursharan_singh",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Gyanendra Pandey": {
+      "player_id": "ind_m_gyanendra_pandey",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 24,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 1,
+      "low_resolution_images": 0
+    },
+    "Harbhajan Singh1": {
+      "player_id": "ind_m_harbhajan_singh",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Hardik Pandya": {
+      "player_id": "ind_m_hardik_pandya",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Harleen Deol": {
+      "player_id": "ind_w_harleen_deol",
+      "gender_category": "women",
+      "total_images": 20,
+      "unique_images": 20,
+      "valid_images": 20,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Harmanpreet Kaur": {
+      "player_id": "ind_w_harmanpreet_kaur",
+      "gender_category": "women",
+      "total_images": 20,
+      "unique_images": 20,
+      "valid_images": 20,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Harvinder Singh": {
+      "player_id": "ind_m_harvinder_singh",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Hemang Badani": {
+      "player_id": "ind_m_hemang_badani",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 23,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 2,
+      "low_resolution_images": 0
+    },
+    "Hrishikesh Kanitkar": {
+      "player_id": "ind_m_hrishikesh_kanitkar",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 24,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 1,
+      "low_resolution_images": 0
+    },
+    "Irfan Pathan": {
+      "player_id": "ind_m_irfan_pathan",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Ishan Kishan": {
+      "player_id": "ind_m_ishan_kishan",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Ishant Sharma": {
+      "player_id": "ind_m_ishant_sharma",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Jacob Martin": {
+      "player_id": "ind_m_jacob_martin",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 24,
+      "valid_images": 24,
+      "corrupt_images": 0,
+      "duplicate_images": 1,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Jai Yadav": {
+      "player_id": "ind_m_jai_yadav",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Jasprit Bumrah": {
+      "player_id": "ind_m_jasprit_bumrah",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Jatin Paranjpe": {
+      "player_id": "ind_m_jatin_paranjpe",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 21,
+      "corrupt_images": 0,
+      "duplicate_images": 4,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Javagal Srinath": {
+      "player_id": "ind_m_javagal_srinath",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Jaya Sharma": {
+      "player_id": "ind_w_jaya_sharma",
+      "gender_category": "women",
+      "total_images": 20,
+      "unique_images": 20,
+      "valid_images": 20,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Jayant Yadav": {
+      "player_id": "ind_m_jayant_yadav",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Jaydev Unadkat": {
+      "player_id": "ind_m_jaydev_unadkat",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Jemimah Rodrigues": {
+      "player_id": "ind_w_jemimah_rodrigues",
+      "gender_category": "women",
+      "total_images": 20,
+      "unique_images": 20,
+      "valid_images": 20,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Jhulan Goswami": {
+      "player_id": "ind_w_jhulan_goswami",
+      "gender_category": "women",
+      "total_images": 20,
+      "unique_images": 20,
+      "valid_images": 19,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 1,
+      "low_resolution_images": 0
+    },
+    "Joginder Sharma": {
+      "player_id": "ind_m_joginder_sharma",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "KL Rahul": {
+      "player_id": "ind_m_kl_rahul",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Kapil Dev": {
+      "player_id": "ind_m_kapil_dev",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Karn Sharma": {
+      "player_id": "ind_m_karn_sharma",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Karsan Ghavri": {
+      "player_id": "ind_m_karsan_ghavri",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Karu Jain": {
+      "player_id": "ind_w_karu_jain",
+      "gender_category": "women",
+      "total_images": 20,
+      "unique_images": 20,
+      "valid_images": 20,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Karun Nair": {
+      "player_id": "ind_m_karun_nair",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Kavita Roy": {
+      "player_id": "ind_w_kavita_roy",
+      "gender_category": "women",
+      "total_images": 20,
+      "unique_images": 20,
+      "valid_images": 20,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Kedar Jadhav": {
+      "player_id": "ind_m_kedar_jadhav",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Khaleel Ahmed": {
+      "player_id": "ind_m_khaleel_ahmed",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Kiran More": {
+      "player_id": "ind_m_kiran_more",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Kirti Azad": {
+      "player_id": "ind_m_kirti_azad",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Krishnappa Gowtham": {
+      "player_id": "ind_m_krishnappa_gowtham",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Krunal Pandya": {
+      "player_id": "ind_m_krunal_pandya",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Kuldeep Yadav": {
+      "player_id": "ind_m_kuldeep_yadav",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Lakshmipathy Balaji": {
+      "player_id": "ind_m_lakshmipathy_balaji",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Lalchand Rajput": {
+      "player_id": "ind_m_lalchand_rajput",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Laxman Sivaramakrishnan": {
+      "player_id": "ind_m_laxman_sivaramakrishnan",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Laxmi Ratan Shukla": {
+      "player_id": "ind_m_laxmi_ratan_shukla",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "M. S. K. Prasad": {
+      "player_id": "ind_m_m_s_k_prasad",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "M. Venkataramana": {
+      "player_id": "ind_m_m_venkataramana",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "M.S. Dhoni1": {
+      "player_id": "ind_m_ms_dhoni",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Madan Lal": {
+      "player_id": "ind_m_madan_lal",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Madhuri Mehta": {
+      "player_id": "ind_w_madhuri_mehta",
+      "gender_category": "women",
+      "total_images": 20,
+      "unique_images": 20,
+      "valid_images": 20,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Mamata Kanojia": {
+      "player_id": "ind_w_mamata_kanojia",
+      "gender_category": "women",
+      "total_images": 20,
+      "unique_images": 20,
+      "valid_images": 20,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Maninder Singh": {
+      "player_id": "ind_m_maninder_singh",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Manish Pandey": {
+      "player_id": "ind_m_manish_pandey",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Manoj Prabhakar": {
+      "player_id": "ind_m_manoj_prabhakar",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Manoj Tiwary": {
+      "player_id": "ind_m_manoj_tiwary",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Manpreet Gony": {
+      "player_id": "ind_m_manpreet_gony",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Mansi Joshi": {
+      "player_id": "ind_w_mansi_joshi",
+      "gender_category": "women",
+      "total_images": 20,
+      "unique_images": 20,
+      "valid_images": 20,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Mayank Agarwal": {
+      "player_id": "ind_m_mayank_agarwal",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Meghna Singh": {
+      "player_id": "ind_w_meghna_singh",
+      "gender_category": "women",
+      "total_images": 20,
+      "unique_images": 20,
+      "valid_images": 20,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Mohammad Azharuddin": {
+      "player_id": "ind_m_mohammad_azharuddin",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Mohammad Kaif": {
+      "player_id": "ind_m_mohammad_kaif",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Mohammed Shami": {
+      "player_id": "ind_m_mohammed_shami",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 24,
+      "valid_images": 24,
+      "corrupt_images": 0,
+      "duplicate_images": 1,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Mohammed Siraj": {
+      "player_id": "ind_m_mohammed_siraj",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Mohinder Amarnath": {
+      "player_id": "ind_m_mohinder_amarnath",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Mohit Sharma": {
+      "player_id": "ind_m_mohit_sharma",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Mona Meshram": {
+      "player_id": "ind_w_mona_meshram",
+      "gender_category": "women",
+      "total_images": 20,
+      "unique_images": 20,
+      "valid_images": 20,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Monica Patel": {
+      "player_id": "ind_w_monica_patel",
+      "gender_category": "women",
+      "total_images": 20,
+      "unique_images": 20,
+      "valid_images": 20,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Monica Sumra": {
+      "player_id": "ind_w_monica_sumra",
+      "gender_category": "women",
+      "total_images": 20,
+      "unique_images": 20,
+      "valid_images": 20,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Munaf Patel": {
+      "player_id": "ind_m_munaf_patel",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Murali Kartik": {
+      "player_id": "ind_m_murali_kartik",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Murali Vijay": {
+      "player_id": "ind_m_murali_vijay",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Naman Ojha": {
+      "player_id": "ind_m_naman_ojha",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Narendra Hirwani": {
+      "player_id": "ind_m_narendra_hirwani",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Navdeep Saini": {
+      "player_id": "ind_m_navdeep_saini",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Navjot Singh Sidhu": {
+      "player_id": "ind_m_navjot_singh_sidhu",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Nayan Mongia": {
+      "player_id": "ind_m_nayan_mongia",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Neha Tanwar": {
+      "player_id": "ind_w_neha_tanwar",
+      "gender_category": "women",
+      "total_images": 20,
+      "unique_images": 20,
+      "valid_images": 20,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Nidhi Buley": {
+      "player_id": "ind_w_nidhi_buley",
+      "gender_category": "women",
+      "total_images": 20,
+      "unique_images": 20,
+      "valid_images": 20,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Nikhil Chopra": {
+      "player_id": "ind_m_nikhil_chopra",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 24,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 1,
+      "low_resolution_images": 0
+    },
+    "Nilesh Kulkarni": {
+      "player_id": "ind_m_nilesh_kulkarni",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Niranjana Nagarajan": {
+      "player_id": "ind_w_niranjana_nagarajan",
+      "gender_category": "women",
+      "total_images": 20,
+      "unique_images": 20,
+      "valid_images": 20,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Nitish Rana": {
+      "player_id": "ind_m_nitish_rana",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Noel David": {
+      "player_id": "ind_m_noel_david",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Nooshin Al Khadeer": {
+      "player_id": "ind_w_nooshin_al_khadeer",
+      "gender_category": "women",
+      "total_images": 20,
+      "unique_images": 20,
+      "valid_images": 20,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Nuzhat Parween": {
+      "player_id": "ind_w_nuzhat_parween",
+      "gender_category": "women",
+      "total_images": 20,
+      "unique_images": 20,
+      "valid_images": 20,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Pankaj Dharmani": {
+      "player_id": "ind_m_pankaj_dharmani",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Pankaj Singh": {
+      "player_id": "ind_m_pankaj_singh",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Paras Mhambrey": {
+      "player_id": "ind_m_paras_mhambrey",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 24,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 1,
+      "low_resolution_images": 0
+    },
+    "Parthasarathy Sharma": {
+      "player_id": "ind_m_parthasarathy_sharma",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Parthiv Patel": {
+      "player_id": "ind_m_parthiv_patel",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Parvez Rasool": {
+      "player_id": "ind_m_parvez_rasool",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Piyush Chawla": {
+      "player_id": "ind_m_piyush_chawla",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Pochiah Krishnamurthy": {
+      "player_id": "ind_m_pochiah_krishnamurthy",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Pooja Vastrakar": {
+      "player_id": "ind_w_pooja_vastrakar",
+      "gender_category": "women",
+      "total_images": 20,
+      "unique_images": 20,
+      "valid_images": 19,
+      "corrupt_images": 0,
+      "duplicate_images": 1,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Poonam Raut": {
+      "player_id": "ind_w_poonam_raut",
+      "gender_category": "women",
+      "total_images": 20,
+      "unique_images": 20,
+      "valid_images": 20,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Poonam Yadav": {
+      "player_id": "ind_w_poonam_yadav",
+      "gender_category": "women",
+      "total_images": 20,
+      "unique_images": 20,
+      "valid_images": 20,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Pragyan Ojha": {
+      "player_id": "ind_m_pragyan_ojha",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Prashant Vaidya": {
+      "player_id": "ind_m_prashant_vaidya",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Prasidh Krishna": {
+      "player_id": "ind_m_prasidh_krishna",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Praveen Kumar": {
+      "player_id": "ind_m_praveen_kumar",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Pravin Amre": {
+      "player_id": "ind_m_pravin_amre",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Preeti Bose": {
+      "player_id": "ind_w_preeti_bose",
+      "gender_category": "women",
+      "total_images": 20,
+      "unique_images": 20,
+      "valid_images": 20,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Preeti Dimri": {
+      "player_id": "ind_w_preeti_dimri",
+      "gender_category": "women",
+      "total_images": 20,
+      "unique_images": 20,
+      "valid_images": 20,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Prithvi Shaw": {
+      "player_id": "ind_m_prithvi_shaw",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Priya Punia": {
+      "player_id": "ind_w_priya_punia",
+      "gender_category": "women",
+      "total_images": 20,
+      "unique_images": 20,
+      "valid_images": 20,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Priyanka Roy": {
+      "player_id": "ind_w_priyanka_roy",
+      "gender_category": "women",
+      "total_images": 20,
+      "unique_images": 20,
+      "valid_images": 20,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "R. P. Singh": {
+      "player_id": "ind_m_r_p_singh",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Radha Yadav": {
+      "player_id": "ind_w_radha_yadav",
+      "gender_category": "women",
+      "total_images": 20,
+      "unique_images": 20,
+      "valid_images": 20,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Rahul Chahar": {
+      "player_id": "ind_m_rahul_chahar",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Rahul Dravid2": {
+      "player_id": "ind_m_rahul_dravid",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Rahul Sanghvi": {
+      "player_id": "ind_m_rahul_sanghvi",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Rahul Sharma": {
+      "player_id": "ind_m_rahul_sharma",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Rajesh Chauhan": {
+      "player_id": "ind_m_rajesh_chauhan",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Rajeshwari Gayakwad": {
+      "player_id": "ind_w_rajeshwari_gayakwad",
+      "gender_category": "women",
+      "total_images": 20,
+      "unique_images": 20,
+      "valid_images": 20,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Rajeshwari Goyal": {
+      "player_id": "ind_w_rajeshwari_goyal",
+      "gender_category": "women",
+      "total_images": 20,
+      "unique_images": 20,
+      "valid_images": 19,
+      "corrupt_images": 0,
+      "duplicate_images": 1,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Rajinder Ghai": {
+      "player_id": "ind_m_rajinder_ghai",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Raju Kulkarni": {
+      "player_id": "ind_m_raju_kulkarni",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Raman Lamba": {
+      "player_id": "ind_m_raman_lamba",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Ramesh Powar": {
+      "player_id": "ind_m_ramesh_powar",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Randhir Singh": {
+      "player_id": "ind_m_randhir_singh",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 21,
+      "corrupt_images": 4,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Rasanara Parwin": {
+      "player_id": "ind_w_rasanara_parwin",
+      "gender_category": "women",
+      "total_images": 20,
+      "unique_images": 20,
+      "valid_images": 20,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Rashid Patel": {
+      "player_id": "ind_m_rashid_patel",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Ravi Bishnoi": {
+      "player_id": "ind_m_ravi_bishnoi",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Ravi Kalpana": {
+      "player_id": "ind_w_ravi_kalpana",
+      "gender_category": "women",
+      "total_images": 20,
+      "unique_images": 20,
+      "valid_images": 20,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Ravi Shastri": {
+      "player_id": "ind_m_ravi_shastri",
+      "gender_category": "men",
+      "total_images": 9,
+      "unique_images": 9,
+      "valid_images": 0,
+      "corrupt_images": 9,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Ravichandran Ashwin": {
+      "player_id": "ind_m_ravichandran_ashwin",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Ravindra Jadeja": {
+      "player_id": "ind_m_ravindra_jadeja",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Reema Malhotra": {
+      "player_id": "ind_w_reema_malhotra",
+      "gender_category": "women",
+      "total_images": 20,
+      "unique_images": 20,
+      "valid_images": 19,
+      "corrupt_images": 0,
+      "duplicate_images": 1,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Reetinder Singh Sodhi": {
+      "player_id": "ind_m_reetinder_singh_sodhi",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Renuka Singh": {
+      "player_id": "ind_w_renuka_singh",
+      "gender_category": "women",
+      "total_images": 20,
+      "unique_images": 20,
+      "valid_images": 20,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Richa Ghosh": {
+      "player_id": "ind_w_richa_ghosh",
+      "gender_category": "women",
+      "total_images": 20,
+      "unique_images": 20,
+      "valid_images": 20,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Rishabh Pant": {
+      "player_id": "ind_m_rishabh_pant",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Rishi Dhawan": {
+      "player_id": "ind_m_rishi_dhawan",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Ritu Dhrub": {
+      "player_id": "ind_w_ritu_dhrub",
+      "gender_category": "women",
+      "total_images": 20,
+      "unique_images": 20,
+      "valid_images": 19,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 1,
+      "low_resolution_images": 0
+    },
+    "Robin Singh": {
+      "player_id": "ind_m_robin_singh",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Robin Uthappa": {
+      "player_id": "ind_m_robin_uthappa",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Roger Binny": {
+      "player_id": "ind_m_roger_binny",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Rohan Gavaskar": {
+      "player_id": "ind_m_rohan_gavaskar",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Rohit Sharma": {
+      "player_id": "ind_m_rohit_sharma",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Rumeli Dhar": {
+      "player_id": "ind_w_rumeli_dhar",
+      "gender_category": "women",
+      "total_images": 20,
+      "unique_images": 20,
+      "valid_images": 20,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Ruturaj Gaikwad": {
+      "player_id": "ind_m_ruturaj_gaikwad",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "S. Sreesanth": {
+      "player_id": "ind_m_s_sreesanth",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Saba Karim": {
+      "player_id": "ind_m_saba_karim",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Sabbhineni Meghana": {
+      "player_id": "ind_w_sabbhineni_meghana",
+      "gender_category": "women",
+      "total_images": 20,
+      "unique_images": 20,
+      "valid_images": 19,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 1,
+      "low_resolution_images": 0
+    },
+    "Sachin Tendulkar": {
+      "player_id": "ind_m_sachin_tendulkar",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Sadagoppan Ramesh": {
+      "player_id": "ind_m_sadagoppan_ramesh",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Sadanand Viswanath": {
+      "player_id": "ind_m_sadanand_viswanath",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 24,
+      "corrupt_images": 0,
+      "duplicate_images": 1,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Sairaj Bahutule": {
+      "player_id": "ind_m_sairaj_bahutule",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Salil Ankola": {
+      "player_id": "ind_m_salil_ankola",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Samantha Lobatto": {
+      "player_id": "ind_w_samantha_lobatto",
+      "gender_category": "women",
+      "total_images": 20,
+      "unique_images": 20,
+      "valid_images": 20,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Sameer Dighe": {
+      "player_id": "ind_m_sameer_dighe",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Sandeep Patil": {
+      "player_id": "ind_m_sandeep_patil",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Sanjay Bangar": {
+      "player_id": "ind_m_sanjay_bangar",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Sanjay Manjrekar": {
+      "player_id": "ind_m_sanjay_manjrekar",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Sanjay Raul": {
+      "player_id": "ind_m_sanjay_raul",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Sanjeev Sharma": {
+      "player_id": "ind_m_sanjeev_sharma",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Sanju Samson": {
+      "player_id": "ind_m_sanju_samson",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Saradindu Mukherjee": {
+      "player_id": "ind_m_saradindu_mukherjee",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Sarandeep Singh": {
+      "player_id": "ind_m_sarandeep_singh",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Saurabh Tiwary": {
+      "player_id": "ind_m_saurabh_tiwary",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Seema Pujare": {
+      "player_id": "ind_w_seema_pujare",
+      "gender_category": "women",
+      "total_images": 20,
+      "unique_images": 20,
+      "valid_images": 20,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Shafali Verma": {
+      "player_id": "ind_w_shafali_verma",
+      "gender_category": "women",
+      "total_images": 20,
+      "unique_images": 20,
+      "valid_images": 20,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Shahbaz Ahmed": {
+      "player_id": "ind_m_shahbaz_ahmed",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Shardul Thakur": {
+      "player_id": "ind_m_shardul_thakur",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Shikha Pandey": {
+      "player_id": "ind_w_shikha_pandey",
+      "gender_category": "women",
+      "total_images": 20,
+      "unique_images": 20,
+      "valid_images": 20,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Shikhar Dhawan": {
+      "player_id": "ind_m_shikhar_dhawan",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Shilpa Gupta": {
+      "player_id": "ind_w_shilpa_gupta",
+      "gender_category": "women",
+      "total_images": 20,
+      "unique_images": 20,
+      "valid_images": 20,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Shiv Sunder Das": {
+      "player_id": "ind_m_shiv_sunder_das",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Shivam Dube": {
+      "player_id": "ind_m_shivam_dube",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 24,
+      "corrupt_images": 0,
+      "duplicate_images": 1,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Shivlal Yadav": {
+      "player_id": "ind_m_shivlal_yadav",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Shreyas Iyer": {
+      "player_id": "ind_m_shreyas_iyer",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Shubhlakshmi Sharma": {
+      "player_id": "ind_w_shubhlakshmi_sharma",
+      "gender_category": "women",
+      "total_images": 20,
+      "unique_images": 20,
+      "valid_images": 19,
+      "corrupt_images": 0,
+      "duplicate_images": 1,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Shubman Gill": {
+      "player_id": "ind_m_shubman_gill",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Siddarth Kaul": {
+      "player_id": "ind_m_siddarth_kaul",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Simran Bahadur": {
+      "player_id": "ind_w_simran_bahadur",
+      "gender_category": "women",
+      "total_images": 20,
+      "unique_images": 20,
+      "valid_images": 19,
+      "corrupt_images": 0,
+      "duplicate_images": 1,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Smriti Mandhana": {
+      "player_id": "ind_w_smriti_mandhana",
+      "gender_category": "women",
+      "total_images": 20,
+      "unique_images": 20,
+      "valid_images": 20,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Sneh Rana": {
+      "player_id": "ind_w_sneh_rana",
+      "gender_category": "women",
+      "total_images": 20,
+      "unique_images": 20,
+      "valid_images": 20,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Sneha Deepthi": {
+      "player_id": "ind_w_sneha_deepthi",
+      "gender_category": "women",
+      "total_images": 20,
+      "unique_images": 20,
+      "valid_images": 20,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Snehal Pradhan": {
+      "player_id": "ind_w_snehal_pradhan",
+      "gender_category": "women",
+      "total_images": 20,
+      "unique_images": 20,
+      "valid_images": 20,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Soni Yadav": {
+      "player_id": "ind_w_soni_yadav",
+      "gender_category": "women",
+      "total_images": 20,
+      "unique_images": 20,
+      "valid_images": 20,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Soniya Dabir": {
+      "player_id": "ind_w_soniya_dabir",
+      "gender_category": "women",
+      "total_images": 20,
+      "unique_images": 20,
+      "valid_images": 20,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Sourav Ganguly1": {
+      "player_id": "ind_m_sourav_ganguly",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Sravanthi Naidu": {
+      "player_id": "ind_w_sravanthi_naidu",
+      "gender_category": "women",
+      "total_images": 20,
+      "unique_images": 20,
+      "valid_images": 20,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Sridharan Sriram": {
+      "player_id": "ind_m_sridharan_sriram",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Srinivasaraghavan Venkataraghavan": {
+      "player_id": "ind_m_srinivasaraghavan_venkataraghavan",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Stuart Binny": {
+      "player_id": "ind_m_stuart_binny",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Subramaniam Badrinath": {
+      "player_id": "ind_m_subramaniam_badrinath",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Subroto Banerjee": {
+      "player_id": "ind_m_subroto_banerjee",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Sudeep Tyagi": {
+      "player_id": "ind_m_sudeep_tyagi",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Sudhakar Rao": {
+      "player_id": "ind_m_sudhakar_rao",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Sudhir Naik": {
+      "player_id": "ind_m_sudhir_naik",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Sujith Somasunder": {
+      "player_id": "ind_m_sujith_somasunder",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Sukanya Parida": {
+      "player_id": "ind_w_sukanya_parida",
+      "gender_category": "women",
+      "total_images": 20,
+      "unique_images": 20,
+      "valid_images": 20,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Sulakshana Naik": {
+      "player_id": "ind_w_sulakshana_naik",
+      "gender_category": "women",
+      "total_images": 20,
+      "unique_images": 20,
+      "valid_images": 20,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Sunetra Paranjpe": {
+      "player_id": "ind_w_sunetra_paranjpe",
+      "gender_category": "women",
+      "total_images": 20,
+      "unique_images": 20,
+      "valid_images": 20,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Sunil Gavaskar": {
+      "player_id": "ind_m_sunil_gavaskar",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Sunil Joshi": {
+      "player_id": "ind_m_sunil_joshi",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 24,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 1,
+      "low_resolution_images": 0
+    },
+    "Suresh Raina": {
+      "player_id": "ind_m_suresh_raina",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Surinder Amarnath": {
+      "player_id": "ind_m_surinder_amarnath",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 24,
+      "corrupt_images": 0,
+      "duplicate_images": 1,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Surinder Khanna": {
+      "player_id": "ind_m_surinder_khanna",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 24,
+      "corrupt_images": 0,
+      "duplicate_images": 1,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Suru Nayak": {
+      "player_id": "ind_m_suru_nayak",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Suryakumar Yadav": {
+      "player_id": "ind_m_suryakumar_yadav",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Sushma Verma": {
+      "player_id": "ind_w_sushma_verma",
+      "gender_category": "women",
+      "total_images": 20,
+      "unique_images": 20,
+      "valid_images": 20,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Swagatika Rath": {
+      "player_id": "ind_w_swagatika_rath",
+      "gender_category": "women",
+      "total_images": 20,
+      "unique_images": 20,
+      "valid_images": 19,
+      "corrupt_images": 0,
+      "duplicate_images": 1,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Syed Abid Ali": {
+      "player_id": "ind_m_syed_abid_ali",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 24,
+      "corrupt_images": 0,
+      "duplicate_images": 1,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Syed Kirmani": {
+      "player_id": "ind_m_syed_kirmani",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "T. A. Sekhar": {
+      "player_id": "ind_m_t_a_sekhar",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "T. E. Srinivasan": {
+      "player_id": "ind_m_t_e_srinivasan",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "T. Natarajan": {
+      "player_id": "ind_m_t_natarajan",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Taniya Bhatia": {
+      "player_id": "ind_w_taniya_bhatia",
+      "gender_category": "women",
+      "total_images": 20,
+      "unique_images": 20,
+      "valid_images": 20,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Thirunavukkarasu Kumaran": {
+      "player_id": "ind_m_thirunavukkarasu_kumaran",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Thirush Kamini": {
+      "player_id": "ind_w_thirush_kamini",
+      "gender_category": "women",
+      "total_images": 20,
+      "unique_images": 20,
+      "valid_images": 19,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 1,
+      "low_resolution_images": 0
+    },
+    "Tinu Yohannan": {
+      "player_id": "ind_m_tinu_yohannan",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Umesh Yadav": {
+      "player_id": "ind_m_umesh_yadav",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Utpal Chatterjee": {
+      "player_id": "ind_m_utpal_chatterjee",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "V. B. Chandrasekhar": {
+      "player_id": "ind_m_v_b_chandrasekhar",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "V. R. V. Singh": {
+      "player_id": "ind_m_v_r_v_singh",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "V. V. S. Laxman": {
+      "player_id": "ind_m_v_v_s_laxman",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Varsha Raffel": {
+      "player_id": "ind_w_varsha_raffel",
+      "gender_category": "women",
+      "total_images": 20,
+      "unique_images": 20,
+      "valid_images": 20,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Varun Aaron": {
+      "player_id": "ind_m_varun_aaron",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Veda Krishnamurthy": {
+      "player_id": "ind_w_veda_krishnamurthy",
+      "gender_category": "women",
+      "total_images": 20,
+      "unique_images": 20,
+      "valid_images": 19,
+      "corrupt_images": 0,
+      "duplicate_images": 1,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Vellaswamy Vanitha": {
+      "player_id": "ind_w_vellaswamy_vanitha",
+      "gender_category": "women",
+      "total_images": 20,
+      "unique_images": 20,
+      "valid_images": 20,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Venkatapathy Raju": {
+      "player_id": "ind_m_venkatapathy_raju",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 24,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 1,
+      "low_resolution_images": 0
+    },
+    "Venkatesh Iyer": {
+      "player_id": "ind_m_venkatesh_iyer",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Venkatesh Prasad": {
+      "player_id": "ind_m_venkatesh_prasad",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 24,
+      "corrupt_images": 0,
+      "duplicate_images": 1,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Vijay Bharadwaj": {
+      "player_id": "ind_m_vijay_bharadwaj",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Vijay Dahiya": {
+      "player_id": "ind_m_vijay_dahiya",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Vijay Shankar": {
+      "player_id": "ind_m_vijay_shankar",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Vijay Yadav": {
+      "player_id": "ind_m_vijay_yadav",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Vikram Rathour": {
+      "player_id": "ind_m_vikram_rathour",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Vinay Kumar": {
+      "player_id": "ind_m_vinay_kumar",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 23,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 2,
+      "low_resolution_images": 0
+    },
+    "Vinod Kambli": {
+      "player_id": "ind_m_vinod_kambli",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Virat Kohli": {
+      "player_id": "ind_m_virat_kohli",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Virender Sehwag2": {
+      "player_id": "ind_m_virender_sehwag",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Vivek Razdan": {
+      "player_id": "ind_m_vivek_razdan",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 24,
+      "corrupt_images": 0,
+      "duplicate_images": 1,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Washington Sundar": {
+      "player_id": "ind_m_washington_sundar",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Wasim Jaffer": {
+      "player_id": "ind_m_wasim_jaffer",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Woorkeri Raman": {
+      "player_id": "ind_m_woorkeri_raman",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Wriddhiman Saha": {
+      "player_id": "ind_m_wriddhiman_saha",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Yalaka Venugopal Rao": {
+      "player_id": "ind_m_yalaka_venugopal_rao",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Yashpal Sharma": {
+      "player_id": "ind_m_yashpal_sharma",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Yastika Bhatia": {
+      "player_id": "ind_w_yastika_bhatia",
+      "gender_category": "women",
+      "total_images": 20,
+      "unique_images": 20,
+      "valid_images": 18,
+      "corrupt_images": 0,
+      "duplicate_images": 2,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Yograj Singh": {
+      "player_id": "ind_m_yograj_singh",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Yusuf Pathan": {
+      "player_id": "ind_m_yusuf_pathan",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Yuvraj Singh1": {
+      "player_id": "ind_m_yuvraj_singh",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Yuzvendra Chahal": {
+      "player_id": "ind_m_yuzvendra_chahal",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    },
+    "Zaheer Khan1": {
+      "player_id": "ind_m_zaheer_khan",
+      "gender_category": "men",
+      "total_images": 25,
+      "unique_images": 25,
+      "valid_images": 25,
+      "corrupt_images": 0,
+      "duplicate_images": 0,
+      "unsupported_format_images": 0,
+      "low_resolution_images": 0
+    }
+  }
+}

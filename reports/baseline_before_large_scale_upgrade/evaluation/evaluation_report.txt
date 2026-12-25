@@ -1,0 +1,33 @@
+Validation model comparison:
+mobilenetv2: validation accuracy=0.6154, validation macro F1=0.5267; held-out accuracy=0.4615, balanced accuracy=0.5000, top-2 accuracy=0.5385, macro F1=0.4133
+facenet_svm: validation accuracy=1.0000, validation macro F1=1.0000; held-out accuracy=1.0000, balanced accuracy=1.0000, top-2 accuracy=1.0000, macro F1=1.0000
+
+Selected model: facenet_svm
+Known held-out images: 13
+Accuracy: 1.0000
+Balanced accuracy: 1.0000
+Top-2 accuracy: 1.0000
+Macro precision: 1.0000
+Macro recall: 1.0000
+Macro F1: 1.0000
+Weighted F1: 1.0000
+
+Per-class held-out metrics (precision, recall, F1, support):
+virat_kohli: 1.0000, 1.0000, 1.0000, 2
+rohit_sharma: 1.0000, 1.0000, 1.0000, 3
+jasprit_bumrah: 1.0000, 1.0000, 1.0000, 3
+shubman_gill: 1.0000, 1.0000, 1.0000, 2
+hardik_pandya: 1.0000, 1.0000, 1.0000, 3
+
+Unknown rejection (threshold calibrated on validation identities):
+Threshold: 0.490851 (provisional=False)
+Known accepted: 13/13; known false rejections: 0/13
+Unknown calibration: 80 images, 5 identities
+Unknown test rejected: 74/81 (0.9136)
+Unknown false accepts: 7/81 (0.0864)
+Overall accepted coverage: 20/94 (0.2128)
+Accuracy among accepted: 13/20 (0.6500)
+
+Validation calibration diagnostics (n=13): ECE=0.2582, multiclass Brier=0.0951
+Calibration diagnostics are highly uncertain at this sample size.
+Results are exploratory because of the small known test set.

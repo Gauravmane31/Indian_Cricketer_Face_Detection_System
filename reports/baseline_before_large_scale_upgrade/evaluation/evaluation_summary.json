@@ -1,0 +1,813 @@
+{
+  "status": "completed",
+  "selected_backend": "facenet_svm",
+  "model_selection": {
+    "selected_backend": "facenet_svm",
+    "selection_metric": "validation macro F1, then validation accuracy",
+    "validation_comparison": {
+      "mobilenetv2": {
+        "status": "trained",
+        "model": "ImageNet MobileNetV2 transfer learning",
+        "validation_accuracy": 0.6153846153846154,
+        "validation_macro_f1": 0.5266666666666666,
+        "validation_images": 13,
+        "model_path": "/run/media/gaurav/New Volume/Edufyi/Cricketer_Name_Identifier/models/best_model.keras"
+      },
+      "facenet_svm": {
+        "status": "trained",
+        "model": "FaceNet 512-dimensional embeddings + linear SVM",
+        "training_images": 55,
+        "validation_images": 13,
+        "validation_accuracy": 1.0,
+        "validation_macro_f1": 1.0,
+        "embedding_dimensions": 512,
+        "training_seconds": 4.49,
+        "model_path": "/run/media/gaurav/New Volume/Edufyi/Cricketer_Name_Identifier/models/face_embedding_svm.joblib",
+        "pretrained_weights": true
+      }
+    },
+    "note": "Validation samples are small; this model selection is exploratory and must not be interpreted as reliable generalization."
+  },
+  "test_metrics_by_backend": {
+    "mobilenetv2": {
+      "test_image_count": 13,
+      "accuracy": 0.46153846153846156,
+      "balanced_accuracy": 0.5,
+      "top_2_accuracy": 0.5384615384615384,
+      "precision_macro": 0.36666666666666664,
+      "precision_weighted": 0.3589743589743589,
+      "recall_macro": 0.5,
+      "recall_weighted": 0.46153846153846156,
+      "f1_macro": 0.4133333333333333,
+      "f1_weighted": 0.39487179487179486,
+      "known_player_acceptance_rate": 0.0,
+      "known_player_accepted_count": 0,
+      "known_player_false_rejection_count": 13,
+      "known_player_false_rejection_rate": 1.0,
+      "correct_known_player_classification_rate": 0.0,
+      "accuracy_when_accepted": null,
+      "unknown_rejection_rate": 0.9876543209876543,
+      "false_acceptance_rate": 0.012345679012345678,
+      "unknown_rejected_count": 80,
+      "unknown_false_acceptance_count": 1,
+      "unknown_test_images": 81,
+      "overall_coverage": 0.010638297872340425,
+      "overall_coverage_count": 1,
+      "overall_sample_count": 94,
+      "accuracy_among_accepted": 0.0,
+      "correct_accepted_known_count": 0,
+      "sample_counts": {
+        "known_test": 13,
+        "known_accepted": 0,
+        "known_false_rejected": 13,
+        "unknown_test": 81,
+        "unknown_rejected": 80,
+        "unknown_false_accepted": 1,
+        "overall": 94,
+        "overall_accepted": 1
+      },
+      "per_class": {
+        "virat_kohli": {
+          "precision": 0.3333333333333333,
+          "recall": 0.5,
+          "f1-score": 0.4,
+          "support": 2.0
+        },
+        "rohit_sharma": {
+          "precision": 0.3333333333333333,
+          "recall": 0.3333333333333333,
+          "f1-score": 0.3333333333333333,
+          "support": 3.0
+        },
+        "jasprit_bumrah": {
+          "precision": 0.6666666666666666,
+          "recall": 0.6666666666666666,
+          "f1-score": 0.6666666666666666,
+          "support": 3.0
+        },
+        "shubman_gill": {
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1-score": 0.6666666666666666,
+          "support": 2.0
+        },
+        "hardik_pandya": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 3.0
+        },
+        "accuracy": 0.46153846153846156,
+        "macro avg": {
+          "precision": 0.36666666666666664,
+          "recall": 0.5,
+          "f1-score": 0.4133333333333333,
+          "support": 13.0
+        },
+        "weighted avg": {
+          "precision": 0.3589743589743589,
+          "recall": 0.46153846153846156,
+          "f1-score": 0.39487179487179486,
+          "support": 13.0
+        }
+      },
+      "validation_image_count": 13,
+      "validation_calibration": {
+        "sample_count": 13,
+        "expected_calibration_error": 0.1692760942073969,
+        "multiclass_brier_score": 0.5655831160535165,
+        "bin_count": 10,
+        "bins": [
+          {
+            "lower_bound": 0.0,
+            "upper_bound": 0.1,
+            "count": 0,
+            "mean_confidence": null,
+            "accuracy": null
+          },
+          {
+            "lower_bound": 0.1,
+            "upper_bound": 0.2,
+            "count": 0,
+            "mean_confidence": null,
+            "accuracy": null
+          },
+          {
+            "lower_bound": 0.2,
+            "upper_bound": 0.30000000000000004,
+            "count": 2,
+            "mean_confidence": 0.2711685970425606,
+            "accuracy": 0.5
+          },
+          {
+            "lower_bound": 0.30000000000000004,
+            "upper_bound": 0.4,
+            "count": 5,
+            "mean_confidence": 0.3587977945804596,
+            "accuracy": 0.4
+          },
+          {
+            "lower_bound": 0.4,
+            "upper_bound": 0.5,
+            "count": 4,
+            "mean_confidence": 0.4554610326886177,
+            "accuracy": 0.75
+          },
+          {
+            "lower_bound": 0.5,
+            "upper_bound": 0.6000000000000001,
+            "count": 0,
+            "mean_confidence": null,
+            "accuracy": null
+          },
+          {
+            "lower_bound": 0.6000000000000001,
+            "upper_bound": 0.7000000000000001,
+            "count": 0,
+            "mean_confidence": null,
+            "accuracy": null
+          },
+          {
+            "lower_bound": 0.7000000000000001,
+            "upper_bound": 0.8,
+            "count": 0,
+            "mean_confidence": null,
+            "accuracy": null
+          },
+          {
+            "lower_bound": 0.8,
+            "upper_bound": 0.9,
+            "count": 2,
+            "mean_confidence": 0.8206202387809753,
+            "accuracy": 1.0
+          },
+          {
+            "lower_bound": 0.9,
+            "upper_bound": 1.0,
+            "count": 0,
+            "mean_confidence": null,
+            "accuracy": null
+          }
+        ],
+        "method": "Top-class confidence grouped into equal-width bins; ECE and multiclass Brier score are validation diagnostics only. No post-hoc calibration transform was fitted because the validation set has only 13 images."
+      },
+      "score_semantics": "Raw MobileNetV2 softmax scores; not independently calibrated.",
+      "unknown_calibration_images": 80,
+      "rejection_threshold": 0.812202513217926,
+      "rejection_threshold_provisional": false,
+      "unknown_calibration_identity_count": 5,
+      "unknown_test_identity_count": 5
+    },
+    "facenet_svm": {
+      "test_image_count": 13,
+      "accuracy": 1.0,
+      "balanced_accuracy": 1.0,
+      "top_2_accuracy": 1.0,
+      "precision_macro": 1.0,
+      "precision_weighted": 1.0,
+      "recall_macro": 1.0,
+      "recall_weighted": 1.0,
+      "f1_macro": 1.0,
+      "f1_weighted": 1.0,
+      "known_player_acceptance_rate": 1.0,
+      "known_player_accepted_count": 13,
+      "known_player_false_rejection_count": 0,
+      "known_player_false_rejection_rate": 0.0,
+      "correct_known_player_classification_rate": 1.0,
+      "accuracy_when_accepted": 1.0,
+      "unknown_rejection_rate": 0.9135802469135802,
+      "false_acceptance_rate": 0.08641975308641975,
+      "unknown_rejected_count": 74,
+      "unknown_false_acceptance_count": 7,
+      "unknown_test_images": 81,
+      "overall_coverage": 0.2127659574468085,
+      "overall_coverage_count": 20,
+      "overall_sample_count": 94,
+      "accuracy_among_accepted": 0.65,
+      "correct_accepted_known_count": 13,
+      "sample_counts": {
+        "known_test": 13,
+        "known_accepted": 13,
+        "known_false_rejected": 0,
+        "unknown_test": 81,
+        "unknown_rejected": 74,
+        "unknown_false_accepted": 7,
+        "overall": 94,
+        "overall_accepted": 20
+      },
+      "per_class": {
+        "virat_kohli": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 2.0
+        },
+        "rohit_sharma": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 3.0
+        },
+        "jasprit_bumrah": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 3.0
+        },
+        "shubman_gill": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 2.0
+        },
+        "hardik_pandya": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 3.0
+        },
+        "accuracy": 1.0,
+        "macro avg": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 13.0
+        },
+        "weighted avg": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 13.0
+        }
+      },
+      "validation_image_count": 13,
+      "validation_calibration": {
+        "sample_count": 13,
+        "expected_calibration_error": 0.25824345929738024,
+        "multiclass_brier_score": 0.0951055378886023,
+        "bin_count": 10,
+        "bins": [
+          {
+            "lower_bound": 0.0,
+            "upper_bound": 0.1,
+            "count": 0,
+            "mean_confidence": null,
+            "accuracy": null
+          },
+          {
+            "lower_bound": 0.1,
+            "upper_bound": 0.2,
+            "count": 0,
+            "mean_confidence": null,
+            "accuracy": null
+          },
+          {
+            "lower_bound": 0.2,
+            "upper_bound": 0.30000000000000004,
+            "count": 0,
+            "mean_confidence": null,
+            "accuracy": null
+          },
+          {
+            "lower_bound": 0.30000000000000004,
+            "upper_bound": 0.4,
+            "count": 0,
+            "mean_confidence": null,
+            "accuracy": null
+          },
+          {
+            "lower_bound": 0.4,
+            "upper_bound": 0.5,
+            "count": 1,
+            "mean_confidence": 0.490850749562907,
+            "accuracy": 1.0
+          },
+          {
+            "lower_bound": 0.5,
+            "upper_bound": 0.6000000000000001,
+            "count": 0,
+            "mean_confidence": null,
+            "accuracy": null
+          },
+          {
+            "lower_bound": 0.6000000000000001,
+            "upper_bound": 0.7000000000000001,
+            "count": 1,
+            "mean_confidence": 0.6944295978748273,
+            "accuracy": 1.0
+          },
+          {
+            "lower_bound": 0.7000000000000001,
+            "upper_bound": 0.8,
+            "count": 8,
+            "mean_confidence": 0.7496136207881504,
+            "accuracy": 1.0
+          },
+          {
+            "lower_bound": 0.8,
+            "upper_bound": 0.9,
+            "count": 3,
+            "mean_confidence": 0.8202152384637066,
+            "accuracy": 1.0
+          },
+          {
+            "lower_bound": 0.9,
+            "upper_bound": 1.0,
+            "count": 0,
+            "mean_confidence": null,
+            "accuracy": null
+          }
+        ],
+        "method": "Top-class confidence grouped into equal-width bins; ECE and multiclass Brier score are validation diagnostics only. No post-hoc calibration transform was fitted because the validation set has only 13 images."
+      },
+      "score_semantics": "SVC probability estimates with internal Platt scaling; not independently validated as calibrated probabilities.",
+      "unknown_calibration_images": 80,
+      "rejection_threshold": 0.490850749562907,
+      "rejection_threshold_provisional": false,
+      "unknown_calibration_identity_count": 5,
+      "unknown_test_identity_count": 5
+    }
+  },
+  "validation_calibration_by_backend": {
+    "mobilenetv2": {
+      "sample_count": 13,
+      "expected_calibration_error": 0.1692760942073969,
+      "multiclass_brier_score": 0.5655831160535165,
+      "bin_count": 10,
+      "bins": [
+        {
+          "lower_bound": 0.0,
+          "upper_bound": 0.1,
+          "count": 0,
+          "mean_confidence": null,
+          "accuracy": null
+        },
+        {
+          "lower_bound": 0.1,
+          "upper_bound": 0.2,
+          "count": 0,
+          "mean_confidence": null,
+          "accuracy": null
+        },
+        {
+          "lower_bound": 0.2,
+          "upper_bound": 0.30000000000000004,
+          "count": 2,
+          "mean_confidence": 0.2711685970425606,
+          "accuracy": 0.5
+        },
+        {
+          "lower_bound": 0.30000000000000004,
+          "upper_bound": 0.4,
+          "count": 5,
+          "mean_confidence": 0.3587977945804596,
+          "accuracy": 0.4
+        },
+        {
+          "lower_bound": 0.4,
+          "upper_bound": 0.5,
+          "count": 4,
+          "mean_confidence": 0.4554610326886177,
+          "accuracy": 0.75
+        },
+        {
+          "lower_bound": 0.5,
+          "upper_bound": 0.6000000000000001,
+          "count": 0,
+          "mean_confidence": null,
+          "accuracy": null
+        },
+        {
+          "lower_bound": 0.6000000000000001,
+          "upper_bound": 0.7000000000000001,
+          "count": 0,
+          "mean_confidence": null,
+          "accuracy": null
+        },
+        {
+          "lower_bound": 0.7000000000000001,
+          "upper_bound": 0.8,
+          "count": 0,
+          "mean_confidence": null,
+          "accuracy": null
+        },
+        {
+          "lower_bound": 0.8,
+          "upper_bound": 0.9,
+          "count": 2,
+          "mean_confidence": 0.8206202387809753,
+          "accuracy": 1.0
+        },
+        {
+          "lower_bound": 0.9,
+          "upper_bound": 1.0,
+          "count": 0,
+          "mean_confidence": null,
+          "accuracy": null
+        }
+      ],
+      "method": "Top-class confidence grouped into equal-width bins; ECE and multiclass Brier score are validation diagnostics only. No post-hoc calibration transform was fitted because the validation set has only 13 images."
+    },
+    "facenet_svm": {
+      "sample_count": 13,
+      "expected_calibration_error": 0.25824345929738024,
+      "multiclass_brier_score": 0.0951055378886023,
+      "bin_count": 10,
+      "bins": [
+        {
+          "lower_bound": 0.0,
+          "upper_bound": 0.1,
+          "count": 0,
+          "mean_confidence": null,
+          "accuracy": null
+        },
+        {
+          "lower_bound": 0.1,
+          "upper_bound": 0.2,
+          "count": 0,
+          "mean_confidence": null,
+          "accuracy": null
+        },
+        {
+          "lower_bound": 0.2,
+          "upper_bound": 0.30000000000000004,
+          "count": 0,
+          "mean_confidence": null,
+          "accuracy": null
+        },
+        {
+          "lower_bound": 0.30000000000000004,
+          "upper_bound": 0.4,
+          "count": 0,
+          "mean_confidence": null,
+          "accuracy": null
+        },
+        {
+          "lower_bound": 0.4,
+          "upper_bound": 0.5,
+          "count": 1,
+          "mean_confidence": 0.490850749562907,
+          "accuracy": 1.0
+        },
+        {
+          "lower_bound": 0.5,
+          "upper_bound": 0.6000000000000001,
+          "count": 0,
+          "mean_confidence": null,
+          "accuracy": null
+        },
+        {
+          "lower_bound": 0.6000000000000001,
+          "upper_bound": 0.7000000000000001,
+          "count": 1,
+          "mean_confidence": 0.6944295978748273,
+          "accuracy": 1.0
+        },
+        {
+          "lower_bound": 0.7000000000000001,
+          "upper_bound": 0.8,
+          "count": 8,
+          "mean_confidence": 0.7496136207881504,
+          "accuracy": 1.0
+        },
+        {
+          "lower_bound": 0.8,
+          "upper_bound": 0.9,
+          "count": 3,
+          "mean_confidence": 0.8202152384637066,
+          "accuracy": 1.0
+        },
+        {
+          "lower_bound": 0.9,
+          "upper_bound": 1.0,
+          "count": 0,
+          "mean_confidence": null,
+          "accuracy": null
+        }
+      ],
+      "method": "Top-class confidence grouped into equal-width bins; ECE and multiclass Brier score are validation diagnostics only. No post-hoc calibration transform was fitted because the validation set has only 13 images."
+    }
+  },
+  "class_distribution": {
+    "train": [
+      11,
+      11,
+      11,
+      11,
+      11
+    ],
+    "validation": [
+      2,
+      3,
+      3,
+      2,
+      3
+    ],
+    "test": [
+      2,
+      3,
+      3,
+      2,
+      3
+    ]
+  },
+  "metrics": {
+    "test_image_count": 13,
+    "accuracy": 1.0,
+    "balanced_accuracy": 1.0,
+    "top_2_accuracy": 1.0,
+    "precision_macro": 1.0,
+    "precision_weighted": 1.0,
+    "recall_macro": 1.0,
+    "recall_weighted": 1.0,
+    "f1_macro": 1.0,
+    "f1_weighted": 1.0,
+    "known_player_acceptance_rate": 1.0,
+    "known_player_accepted_count": 13,
+    "known_player_false_rejection_count": 0,
+    "known_player_false_rejection_rate": 0.0,
+    "correct_known_player_classification_rate": 1.0,
+    "accuracy_when_accepted": 1.0,
+    "unknown_rejection_rate": 0.9135802469135802,
+    "false_acceptance_rate": 0.08641975308641975,
+    "unknown_rejected_count": 74,
+    "unknown_false_acceptance_count": 7,
+    "unknown_test_images": 81,
+    "overall_coverage": 0.2127659574468085,
+    "overall_coverage_count": 20,
+    "overall_sample_count": 94,
+    "accuracy_among_accepted": 0.65,
+    "correct_accepted_known_count": 13,
+    "sample_counts": {
+      "known_test": 13,
+      "known_accepted": 13,
+      "known_false_rejected": 0,
+      "unknown_test": 81,
+      "unknown_rejected": 74,
+      "unknown_false_accepted": 7,
+      "overall": 94,
+      "overall_accepted": 20
+    },
+    "per_class": {
+      "virat_kohli": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 2.0
+      },
+      "rohit_sharma": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 3.0
+      },
+      "jasprit_bumrah": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 3.0
+      },
+      "shubman_gill": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 2.0
+      },
+      "hardik_pandya": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 3.0
+      },
+      "accuracy": 1.0,
+      "macro avg": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 13.0
+      },
+      "weighted avg": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 13.0
+      }
+    },
+    "validation_image_count": 13,
+    "validation_calibration": {
+      "sample_count": 13,
+      "expected_calibration_error": 0.25824345929738024,
+      "multiclass_brier_score": 0.0951055378886023,
+      "bin_count": 10,
+      "bins": [
+        {
+          "lower_bound": 0.0,
+          "upper_bound": 0.1,
+          "count": 0,
+          "mean_confidence": null,
+          "accuracy": null
+        },
+        {
+          "lower_bound": 0.1,
+          "upper_bound": 0.2,
+          "count": 0,
+          "mean_confidence": null,
+          "accuracy": null
+        },
+        {
+          "lower_bound": 0.2,
+          "upper_bound": 0.30000000000000004,
+          "count": 0,
+          "mean_confidence": null,
+          "accuracy": null
+        },
+        {
+          "lower_bound": 0.30000000000000004,
+          "upper_bound": 0.4,
+          "count": 0,
+          "mean_confidence": null,
+          "accuracy": null
+        },
+        {
+          "lower_bound": 0.4,
+          "upper_bound": 0.5,
+          "count": 1,
+          "mean_confidence": 0.490850749562907,
+          "accuracy": 1.0
+        },
+        {
+          "lower_bound": 0.5,
+          "upper_bound": 0.6000000000000001,
+          "count": 0,
+          "mean_confidence": null,
+          "accuracy": null
+        },
+        {
+          "lower_bound": 0.6000000000000001,
+          "upper_bound": 0.7000000000000001,
+          "count": 1,
+          "mean_confidence": 0.6944295978748273,
+          "accuracy": 1.0
+        },
+        {
+          "lower_bound": 0.7000000000000001,
+          "upper_bound": 0.8,
+          "count": 8,
+          "mean_confidence": 0.7496136207881504,
+          "accuracy": 1.0
+        },
+        {
+          "lower_bound": 0.8,
+          "upper_bound": 0.9,
+          "count": 3,
+          "mean_confidence": 0.8202152384637066,
+          "accuracy": 1.0
+        },
+        {
+          "lower_bound": 0.9,
+          "upper_bound": 1.0,
+          "count": 0,
+          "mean_confidence": null,
+          "accuracy": null
+        }
+      ],
+      "method": "Top-class confidence grouped into equal-width bins; ECE and multiclass Brier score are validation diagnostics only. No post-hoc calibration transform was fitted because the validation set has only 13 images."
+    },
+    "score_semantics": "SVC probability estimates with internal Platt scaling; not independently validated as calibrated probabilities.",
+    "unknown_calibration_images": 80,
+    "rejection_threshold": 0.490850749562907,
+    "rejection_threshold_provisional": false,
+    "unknown_calibration_identity_count": 5,
+    "unknown_test_identity_count": 5
+  },
+  "per_class": {
+    "virat_kohli": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 2.0
+    },
+    "rohit_sharma": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 3.0
+    },
+    "jasprit_bumrah": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 3.0
+    },
+    "shubman_gill": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 2.0
+    },
+    "hardik_pandya": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 3.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 13.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 13.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      2,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      3,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      3,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      2,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      3
+    ]
+  ],
+  "limitations": [
+    "Only 15-17 known-player face crops per class passed preprocessing.",
+    "Each known-player test class has only two or three images; metrics are highly uncertain.",
+    "Unknown rejection was tested on ten other cricketer identities, disjoint by identity between calibration and test, not on arbitrary public populations.",
+    "The uploader's CC0 declaration does not independently verify rights to the third-party photographs.",
+    "The dataset's folder labels were used as provided and were not individually verified by a human annotator.",
+    "Validation calibration diagnostics use only 13 known images and are too small to establish reliable calibration."
+  ]
+}

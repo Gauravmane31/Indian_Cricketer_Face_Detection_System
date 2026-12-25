@@ -250,7 +250,11 @@ def test_prediction_result_includes_structured_quality_and_timing(monkeypatch, t
     import cv2
     import src.predict as predict_module
 
-    ok, encoded = cv2.imencode(".png", np.zeros((128, 128, 3), dtype=np.uint8))
+    # Sharp checkerboard texture so blur heuristic reflects a non-blurred crop.
+    yy, xx = np.indices((128, 128))
+    textured = (((xx // 4 + yy // 4) % 2) * 180 + 40).astype(np.uint8)
+    image = np.stack([textured, textured, textured], axis=-1)
+    ok, encoded = cv2.imencode(".png", image)
     assert ok
     threshold_file = tmp_path / "threshold.json"
     threshold_file.write_text('{"threshold": 0.5}', encoding="utf-8")
@@ -266,6 +270,17 @@ def test_prediction_result_includes_structured_quality_and_timing(monkeypatch, t
     assert result["face_quality"]["face_width"] == 40
     assert result["face_quality"]["warnings"]
     assert result["timings_ms"]["total"] >= 0
+
+    # All-black (severely blurred) crop must be conservatively marked uncertain.
+    ok_blank, blank_encoded = cv2.imencode(".png", np.zeros((128, 128, 3), dtype=np.uint8))
+    assert ok_blank
+    blank_result = predict_image(
+        blank_encoded.tobytes(),
+        model=StubModel(),
+        detector=StubDetector([(10, 10, 40, 40)]),
+    )
+    assert blank_result["status"] == "uncertain"
+    assert blank_result["uncertain"] is True
 
 
 def test_missing_class_mapping_fails_explicitly(monkeypatch, tmp_path):
@@ -555,11 +570,163 @@ def test_split_manifest_is_reproducible_and_applies_human_corrections(
     assert not stale_image.exists()
 
 
-def test_streamlit_app_starts_without_exceptions():
+def test_archived_streamlit_app_is_not_in_primary_startup():
+    import importlib.util
     from pathlib import Path
-    from streamlit.testing.v1 import AppTest
 
-    app_path = Path(__file__).resolve().parents[1] / "app.py"
-    app_test = AppTest.from_file(str(app_path), default_timeout=20).run()
-    assert not app_test.exception
-    assert app_test.title[0].value == "Indian Cricket Player Face Identification System"
+    root = Path(__file__).resolve().parents[1]
+    assert not (root / "app.py").exists()
+    assert (root / "archive" / "streamlit_app.py").is_file()
+    if importlib.util.find_spec("streamlit") is not None:
+        from streamlit.testing.v1 import AppTest
+
+        app_test = AppTest.from_file(
+            str(root / "archive" / "streamlit_app.py"), default_timeout=20
+        ).run()
+        assert not app_test.exception
+
+
+def test_detect_image_magic_bytes_and_exif_and_grayscale():
+    from io import BytesIO
+    from PIL import Image
+    from src.preprocessing import detect_image_magic, load_image, preprocess_face
+
+    # Grayscale PNG
+    buf_png = BytesIO()
+    Image.new("L", (40, 30), color=128).save(buf_png, format="PNG")
+    png_bytes = buf_png.getvalue()
+    assert detect_image_magic(png_bytes) == "png"
+    decoded_png = load_image(png_bytes)
+    assert decoded_png.shape == (30, 40, 3)
+
+    # RGBA PNG composited to RGB
+    buf_rgba = BytesIO()
+    Image.new("RGBA", (32, 32), color=(10, 20, 30, 128)).save(buf_rgba, format="PNG")
+    decoded_rgba = load_image(buf_rgba.getvalue())
+    assert decoded_rgba.shape == (32, 32, 3)
+    assert preprocess_face(decoded_rgba).shape == (224, 224, 3)
+
+    # JPEG with EXIF Orientation=6 (rotate 90 CW) swaps width/height on load
+    buf_jpg = BytesIO()
+    img = Image.new("RGB", (60, 40), color=(255, 0, 0))
+    exif = Image.Exif()
+    exif[274] = 6  # Orientation: Rotate 90 CW
+    img.save(buf_jpg, format="JPEG", exif=exif.tobytes())
+    jpg_bytes = buf_jpg.getvalue()
+    assert detect_image_magic(jpg_bytes) == "jpeg"
+    decoded_jpg = load_image(jpg_bytes)
+    assert decoded_jpg.shape == (60, 40, 3)
+
+    # Spoofed bytes
+    assert detect_image_magic(b"not an image") is None
+    assert detect_image_magic(b"") is None
+
+
+def test_classify_scores_distinguishes_accepted_uncertain_and_unknown():
+    from src.predict import classify_scores
+
+    accepted = classify_scores(
+        np.array([0.85, 0.05, 0.04, 0.03, 0.03]),
+        threshold=0.49,
+        blur_laplacian_variance=120.0,
+    )
+    assert accepted["decision_state"] == "accepted"
+    assert accepted["rejected"] is False
+    assert accepted["uncertain"] is False
+
+    # Borderline score just above threshold
+    borderline = classify_scores(
+        np.array([0.52, 0.20, 0.12, 0.08, 0.08]),
+        threshold=0.49,
+        blur_laplacian_variance=120.0,
+    )
+    assert borderline["decision_state"] == "uncertain"
+    assert borderline["uncertain"] is True
+    assert borderline["rejected"] is False
+    assert borderline["uncertainty_reasons"]
+
+    # Narrow margin between top-1 and top-2
+    narrow_margin = classify_scores(
+        np.array([0.56, 0.44, 0.0, 0.0, 0.0]),
+        threshold=0.49,
+        blur_laplacian_variance=120.0,
+    )
+    assert narrow_margin["decision_state"] == "uncertain"
+    assert any("margin" in r.lower() for r in narrow_margin["uncertainty_reasons"])
+
+    # Below threshold -> unknown
+    unknown = classify_scores(
+        np.array([0.35, 0.30, 0.15, 0.10, 0.10]),
+        threshold=0.49,
+        blur_laplacian_variance=120.0,
+    )
+    assert unknown["decision_state"] == "unknown"
+    assert unknown["rejected"] is True
+    assert unknown["predicted_player"] == "Unknown Player"
+
+
+def test_prediction_allow_multiple_faces_returns_all_faces(monkeypatch, tmp_path):
+    import cv2
+    import src.predict as predict_module
+
+    class MultiModel:
+        def predict(self, batch, verbose=0):
+            assert batch.shape == (2, 224, 224, 3)
+            return np.array([
+                [0.85, 0.05, 0.05, 0.03, 0.02],
+                [0.30, 0.25, 0.20, 0.15, 0.10],
+            ])
+
+    ok, encoded = cv2.imencode(".png", np.full((128, 128, 3), 128, dtype=np.uint8))
+    assert ok
+    threshold_file = tmp_path / "threshold.json"
+    threshold_file.write_text('{"threshold": 0.49}', encoding="utf-8")
+    monkeypatch.setattr(predict_module, "THRESHOLD_PATH", threshold_file)
+    result = predict_image(
+        encoded.tobytes(),
+        model=MultiModel(),
+        detector=StubDetector([(10, 10, 40, 40), (70, 10, 40, 40)]),
+        allow_multiple_faces=True,
+    )
+    assert result["detected_faces"] == 2
+    assert len(result["faces"]) == 2
+    assert result["faces"][0]["predicted_player"] == "Virat Kohli"
+    assert result["faces"][1]["predicted_player"] == "Unknown Player"
+
+
+def test_assert_no_partition_leakage_catches_exact_duplicate_and_source_group(tmp_path):
+    from src.dataset_loader import assert_no_partition_leakage
+
+    a = tmp_path / "virat_kohli" / "img1_aaaaaaaa.jpg"
+    b = tmp_path / "virat_kohli" / "img1_bbbbbbbb.jpg"
+    a.parent.mkdir(parents=True)
+    a.write_bytes(b"same-bytes")
+    b.write_bytes(b"same-bytes")
+
+    with pytest.raises(ValueError, match="Exact duplicate"):
+        assert_no_partition_leakage(
+            {a: "train", b: "test"},
+            cross_partition_near_duplicates=[],
+            unknown_identities_by_split={"calibration": set(), "test": set()},
+        )
+
+    b.write_bytes(b"different-bytes")
+    with pytest.raises(ValueError, match="Source image groups cross partitions"):
+        assert_no_partition_leakage(
+            {a: "train", b: "test"},
+            cross_partition_near_duplicates=[],
+            unknown_identities_by_split={"calibration": set(), "test": set()},
+        )
+
+
+def test_wilson_ci_bounds_and_sample_counts():
+    from src.evaluate_extended import wilson_ci
+
+    ci = wilson_ci(13, 13)
+    assert ci["point"] == pytest.approx(1.0)
+    assert 0.75 < ci["lower"] < 0.80
+    assert ci["upper"] == pytest.approx(1.0)
+    assert ci["k"] == 13 and ci["n"] == 13
+
+    empty = wilson_ci(0, 0)
+    assert empty["point"] is None and empty["n"] == 0

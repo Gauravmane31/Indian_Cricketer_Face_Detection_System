@@ -16,3 +16,9 @@ reports/evaluation/*
 reports/figures/*
 reports/dataset_review/contact_sheets/
 .streamlit/secrets.toml
+node_modules/
+frontend/dist/
+frontend/node_modules/
+.env
+backend/.env
+frontend/.env

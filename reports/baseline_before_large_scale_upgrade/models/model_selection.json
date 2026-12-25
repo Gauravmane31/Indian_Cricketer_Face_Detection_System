@@ -1,0 +1,27 @@
+{
+  "selected_backend": "facenet_svm",
+  "selection_metric": "validation macro F1, then validation accuracy",
+  "validation_comparison": {
+    "mobilenetv2": {
+      "status": "trained",
+      "model": "ImageNet MobileNetV2 transfer learning",
+      "validation_accuracy": 0.6153846153846154,
+      "validation_macro_f1": 0.5266666666666666,
+      "validation_images": 13,
+      "model_path": "/run/media/gaurav/New Volume/Edufyi/Cricketer_Name_Identifier/models/best_model.keras"
+    },
+    "facenet_svm": {
+      "status": "trained",
+      "model": "FaceNet 512-dimensional embeddings + linear SVM",
+      "training_images": 55,
+      "validation_images": 13,
+      "validation_accuracy": 1.0,
+      "validation_macro_f1": 1.0,
+      "embedding_dimensions": 512,
+      "training_seconds": 4.49,
+      "model_path": "/run/media/gaurav/New Volume/Edufyi/Cricketer_Name_Identifier/models/face_embedding_svm.joblib",
+      "pretrained_weights": true
+    }
+  },
+  "note": "Validation samples are small; this model selection is exploratory and must not be interpreted as reliable generalization."
+}

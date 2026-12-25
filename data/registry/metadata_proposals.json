@@ -1,0 +1,1423 @@
+{
+  "schema_version": "1.0.0",
+  "phase": "2.4",
+  "generated_date": "2026-12-23",
+  "note": "Researched metadata proposals for existing unverified registry players. ZERO proposals have been auto-applied to data/registry/players.json. Source URLs are recorded verbatim only when directly returned; otherwise null is stored alongside the verified publisher name.",
+  "source_hierarchy": {
+    "tier_1": "Official boards/leagues: BCCI (bcci.tv), ICC (icc-cricket.com), IPL (iplt20.com), WPL (wplt20.com), state associations",
+    "tier_2": "Reputable cricket databases/encyclopedias: ESPNcricinfo (espncricinfo.com), Wikipedia, Britannica",
+    "tier_3": "Supplementary news/franchise profiles: Indian Express, NDTV, Hindustan Times, official franchise sites, FanCode, CREX"
+  },
+  "summary": {
+    "total_existing_unverified_in_registry": 299,
+    "researched_in_phase_2_4": 27,
+    "priority_women_alternates_researched": 7,
+    "additional_women_researched": 8,
+    "additional_men_researched": 12,
+    "remaining_unresearched": 272,
+    "by_verification_status": {
+      "verified": 21,
+      "partially_verified": 3,
+      "conflicting_sources": 3,
+      "unverified": 0,
+      "insufficient_evidence": 0
+    },
+    "pending_human_approval": 27,
+    "auto_applied": 0
+  },
+  "proposals": [
+    {
+      "player_id": "ind_w_harleen_deol",
+      "display_name": "Harleen Deol",
+      "gender_category": "women",
+      "priority_group": "women_first_cohort_alternate",
+      "verification_status": "conflicting_sources",
+      "decision": "pending_human_approval",
+      "proposed_fields": {
+        "full_name": "Harleen Kaur Deol",
+        "level": "international",
+        "participation_categories": [
+          "international",
+          "domestic"
+        ],
+        "career_status": "active",
+        "career_span": {
+          "start_year": 2019,
+          "end_year": null,
+          "verified": true
+        },
+        "playing_role": "batter",
+        "batting_style": "right_hand_bat",
+        "teams": [
+          "India",
+          "Himachal Pradesh",
+          "Gujarat Giants",
+          "UP Warriorz"
+        ],
+        "competitions": [
+          "ODI",
+          "T20I",
+          "WPL",
+          "Domestic"
+        ],
+        "notes": "Priority alternate #1. ODI debut 2019-02-22, T20I debut 2019-03-04. Bowling style omitted from auto-approval due to minor source variance (leg break vs occasional spin/off break)."
+      },
+      "conflicts": [
+        "Bowling style differs across sources: Wikipedia/ESPNcricinfo profile summary lists right-arm leg break, while WindiesCricket/IPLCricketStats mention occasional spin/off-break."
+      ],
+      "sources": [
+        {
+          "source_tier": 1,
+          "source_name": "WPL Official (wplt20.com)",
+          "source_url": null,
+          "retrieval_date": "2026-12-23",
+          "evidence_note": "Confirms Gujarat Giants / UP Warriorz WPL participation and top/middle-order batter role."
+        },
+        {
+          "source_tier": 2,
+          "source_name": "ESPNcricinfo",
+          "source_url": "https://www.espncricinfo.com/cricketers/harleen-deol-1110037",
+          "retrieval_date": "2026-12-23",
+          "evidence_note": "Confirms right-handed batter and leg-break bowler profile."
+        },
+        {
+          "source_tier": 2,
+          "source_name": "Wikipedia",
+          "source_url": null,
+          "retrieval_date": "2026-12-23",
+          "evidence_note": "Confirms full name Harleen Kaur Deol, ODI/T20I debuts in 2019, Himachal Pradesh domestic team."
+        }
+      ]
+    },
+    {
+      "player_id": "ind_w_ekta_bisht",
+      "display_name": "Ekta Bisht",
+      "gender_category": "women",
+      "priority_group": "women_first_cohort_alternate",
+      "verification_status": "partially_verified",
+      "decision": "pending_human_approval",
+      "proposed_fields": {
+        "full_name": "Ekta Bisht",
+        "level": "international",
+        "participation_categories": [
+          "international",
+          "domestic"
+        ],
+        "career_status": "active",
+        "career_span": {
+          "start_year": 2011,
+          "end_year": null,
+          "verified": true
+        },
+        "playing_role": "bowler",
+        "batting_style": "left_hand_bat",
+        "bowling_style": "slow_left_arm_orthodox",
+        "teams": [
+          "India",
+          "Railways",
+          "Uttar Pradesh",
+          "Uttarakhand",
+          "Royal Challengers Bengaluru"
+        ],
+        "competitions": [
+          "Test",
+          "ODI",
+          "T20I",
+          "WPL",
+          "Domestic"
+        ],
+        "notes": "Priority alternate #2. T20I debut 2011-06-23, ODI debut 2011-07-02, Test debut 2014-08-13. Last ODI Feb 2022, last T20I Mar 2019, but no official international retirement announced; active in domestic/WPL."
+      },
+      "conflicts": [
+        "Inactive in international matches since Feb 2022, but no official retirement announcement located (career_status kept 'active' pending human confirmation)."
+      ],
+      "sources": [
+        {
+          "source_tier": 1,
+          "source_name": "BCCI Official (bcci.tv) & ICC (icc-cricket.com)",
+          "source_url": null,
+          "retrieval_date": "2026-12-23",
+          "evidence_note": "Confirms bowler role, 2012 T20I hat-trick, 5/18 in 2017 World Cup."
+        },
+        {
+          "source_tier": 2,
+          "source_name": "ESPNcricinfo",
+          "source_url": "https://www.espncricinfo.com/cricketers/ekta-bisht-507106",
+          "retrieval_date": "2026-12-23",
+          "evidence_note": "Confirms slow left-arm orthodox profile."
+        },
+        {
+          "source_tier": 3,
+          "source_name": "WomenCricket.in / Wikipedia",
+          "source_url": null,
+          "retrieval_date": "2026-12-23",
+          "evidence_note": "Confirms no official retirement announcement and ongoing domestic/WPL affiliation."
+        }
+      ]
+    },
+    {
+      "player_id": "ind_w_shikha_pandey",
+      "display_name": "Shikha Pandey",
+      "gender_category": "women",
+      "priority_group": "women_first_cohort_alternate",
+      "verification_status": "partially_verified",
+      "decision": "pending_human_approval",
+      "proposed_fields": {
+        "full_name": "Shikha Subas Pandey",
+        "level": "international",
+        "participation_categories": [
+          "international",
+          "domestic"
+        ],
+        "career_status": "active",
+        "career_span": {
+          "start_year": 2014,
+          "end_year": null,
+          "verified": true
+        },
+        "playing_role": "all_rounder",
+        "batting_style": "right_hand_bat",
+        "bowling_style": "right_arm_medium_fast",
+        "teams": [
+          "India",
+          "Goa",
+          "Delhi Capitals"
+        ],
+        "competitions": [
+          "Test",
+          "ODI",
+          "T20I",
+          "WPL",
+          "Domestic"
+        ],
+        "notes": "Priority alternate #3. T20I debut 2014-03-09, Test 2014-08-13, ODI 2014-08-21. Last international match 2023; no formal international retirement announced; active in WPL/domestic."
+      },
+      "conflicts": [
+        "Wikipedia lists international span as 2014-2023; no formal retirement announcement located and continues playing WPL/franchise cricket."
+      ],
+      "sources": [
+        {
+          "source_tier": 1,
+          "source_name": "WPL Official (wplt20.com)",
+          "source_url": null,
+          "retrieval_date": "2026-12-23",
+          "evidence_note": "Confirms Delhi Capitals WPL participation."
+        },
+        {
+          "source_tier": 2,
+          "source_name": "ESPNcricinfo",
+          "source_url": "https://www.espncricinfo.com/cricketers/shikha-pandey-625371",
+          "retrieval_date": "2026-12-23",
+          "evidence_note": "Confirms right-arm medium pacer & all-rounder profile."
+        },
+        {
+          "source_tier": 2,
+          "source_name": "Wikipedia",
+          "source_url": null,
+          "retrieval_date": "2026-12-23",
+          "evidence_note": "Confirms full name Shikha Subas Pandey, Goa domestic side, 2014 debuts."
+        }
+      ]
+    },
+    {
+      "player_id": "ind_w_poonam_yadav",
+      "display_name": "Poonam Yadav",
+      "gender_category": "women",
+      "priority_group": "women_first_cohort_alternate",
+      "verification_status": "partially_verified",
+      "decision": "pending_human_approval",
+      "proposed_fields": {
+        "full_name": "Poonam Yadav",
+        "level": "international",
+        "participation_categories": [
+          "international",
+          "domestic"
+        ],
+        "career_status": "active",
+        "career_span": {
+          "start_year": 2013,
+          "end_year": null,
+          "verified": true
+        },
+        "playing_role": "bowler",
+        "batting_style": "right_hand_bat",
+        "bowling_style": "right_arm_legbreak",
+        "teams": [
+          "India",
+          "Railways",
+          "Uttar Pradesh",
+          "Delhi Capitals"
+        ],
+        "competitions": [
+          "Test",
+          "ODI",
+          "T20I",
+          "WPL",
+          "Domestic"
+        ],
+        "notes": "Priority alternate #4. T20I debut 2013-04-05, ODI debut 2013-04-12, Test debut 2014-11-16. No official retirement announced; out of regular India XI."
+      },
+      "conflicts": [
+        "No recent international appearance, yet no official retirement announcement located (career_status kept 'active' pending human confirmation)."
+      ],
+      "sources": [
+        {
+          "source_tier": 1,
+          "source_name": "BCCI Official (bcci.tv)",
+          "source_url": null,
+          "retrieval_date": "2026-12-23",
+          "evidence_note": "Confirms right-arm leg break / googly bowling profile."
+        },
+        {
+          "source_tier": 2,
+          "source_name": "ESPNcricinfo",
+          "source_url": "https://www.espncricinfo.com/cricketers/poonam-yadav-625372",
+          "retrieval_date": "2026-12-23",
+          "evidence_note": "Confirms leg-spin bowler profile."
+        },
+        {
+          "source_tier": 3,
+          "source_name": "Delhi Capitals Official / WomenCricket.in",
+          "source_url": null,
+          "retrieval_date": "2026-12-23",
+          "evidence_note": "Confirms WPL association and absence of official retirement."
+        }
+      ]
+    },
+    {
+      "player_id": "ind_w_rajeshwari_gayakwad",
+      "display_name": "Rajeshwari Gayakwad",
+      "gender_category": "women",
+      "priority_group": "women_first_cohort_alternate",
+      "verification_status": "verified",
+      "decision": "pending_human_approval",
+      "proposed_fields": {
+        "full_name": "Rajeshwari Shivanand Gayakwad",
+        "level": "international",
+        "participation_categories": [
+          "international",
+          "domestic"
+        ],
+        "career_status": "active",
+        "career_span": {
+          "start_year": 2014,
+          "end_year": null,
+          "verified": true
+        },
+        "playing_role": "bowler",
+        "batting_style": "right_hand_bat",
+        "bowling_style": "slow_left_arm_orthodox",
+        "teams": [
+          "India",
+          "Karnataka",
+          "Railways",
+          "UP Warriorz",
+          "Gujarat Giants"
+        ],
+        "competitions": [
+          "Test",
+          "ODI",
+          "T20I",
+          "WPL",
+          "Domestic"
+        ],
+        "notes": "Priority alternate #5. ODI debut 2014-01-19, Test debut 2014-11-16. No official retirement announced; active in WPL/domestic."
+      },
+      "conflicts": [],
+      "sources": [
+        {
+          "source_tier": 1,
+          "source_name": "WPL Official (wplt20.com) & ICC (icc-cricket.com)",
+          "source_url": null,
+          "retrieval_date": "2026-12-23",
+          "evidence_note": "Confirms Gujarat Giants WPL participation and 2017 World Cup 5/15."
+        },
+        {
+          "source_tier": 2,
+          "source_name": "Wikipedia / ESPNcricinfo search summary",
+          "source_url": null,
+          "retrieval_date": "2026-12-23",
+          "evidence_note": "Confirms slow left-arm orthodox, Karnataka/Railways/UP Warriorz/Gujarat Giants teams, 2014 debuts."
+        }
+      ]
+    },
+    {
+      "player_id": "ind_w_radha_yadav",
+      "display_name": "Radha Yadav",
+      "gender_category": "women",
+      "priority_group": "women_first_cohort_alternate",
+      "verification_status": "verified",
+      "decision": "pending_human_approval",
+      "proposed_fields": {
+        "full_name": "Radha Prakash Yadav",
+        "level": "international",
+        "participation_categories": [
+          "international",
+          "domestic"
+        ],
+        "career_status": "active",
+        "career_span": {
+          "start_year": 2018,
+          "end_year": null,
+          "verified": true
+        },
+        "playing_role": "all_rounder",
+        "batting_style": "right_hand_bat",
+        "bowling_style": "slow_left_arm_orthodox",
+        "teams": [
+          "India",
+          "Mumbai",
+          "Baroda",
+          "Delhi Capitals",
+          "Royal Challengers Bengaluru"
+        ],
+        "competitions": [
+          "ODI",
+          "T20I",
+          "WPL",
+          "Domestic"
+        ],
+        "notes": "Priority alternate #6. T20I debut 2018-02-13, ODI debut 2021-03-14. Active international and WPL player."
+      },
+      "conflicts": [],
+      "sources": [
+        {
+          "source_tier": 1,
+          "source_name": "BCCI Official (bcci.tv) & WPL Official (wplt20.com)",
+          "source_url": null,
+          "retrieval_date": "2026-12-23",
+          "evidence_note": "Confirms left-arm orthodox spinner, Baroda domestic move, WPL affiliation."
+        },
+        {
+          "source_tier": 2,
+          "source_name": "Wikipedia / Cricket Australia (cricket.com.au)",
+          "source_url": null,
+          "retrieval_date": "2026-12-23",
+          "evidence_note": "Confirms full name Radha Prakash Yadav, 2018 T20I / 2021 ODI debuts."
+        }
+      ]
+    },
+    {
+      "player_id": "ind_w_taniya_bhatia",
+      "display_name": "Taniya Bhatia",
+      "gender_category": "women",
+      "priority_group": "women_first_cohort_alternate",
+      "verification_status": "verified",
+      "decision": "pending_human_approval",
+      "proposed_fields": {
+        "full_name": "Taniya Sanjay Bhatia",
+        "level": "international",
+        "participation_categories": [
+          "international",
+          "domestic"
+        ],
+        "career_status": "active",
+        "career_span": {
+          "start_year": 2018,
+          "end_year": null,
+          "verified": true
+        },
+        "playing_role": "wicketkeeper_batter",
+        "batting_style": "right_hand_bat",
+        "teams": [
+          "India",
+          "Punjab",
+          "Delhi Capitals"
+        ],
+        "competitions": [
+          "Test",
+          "ODI",
+          "T20I",
+          "WPL",
+          "Domestic"
+        ],
+        "notes": "Priority alternate #7. T20I debut 2018-02-13, ODI debut 2018-09-11, Test debut 2021-06-16."
+      },
+      "conflicts": [],
+      "sources": [
+        {
+          "source_tier": 1,
+          "source_name": "BCCI Official (bcci.tv) & WPL Official (wplt20.com)",
+          "source_url": null,
+          "retrieval_date": "2026-12-23",
+          "evidence_note": "Confirms Test (2), ODI (19), T20I (53) record and Delhi Capitals WPL role."
+        },
+        {
+          "source_tier": 2,
+          "source_name": "Wikipedia",
+          "source_url": null,
+          "retrieval_date": "2026-12-23",
+          "evidence_note": "Confirms full name Taniya Sanjay Bhatia, Punjab domestic team, 2018/2021 debuts."
+        }
+      ]
+    },
+    {
+      "player_id": "ind_w_sneh_rana",
+      "display_name": "Sneh Rana",
+      "gender_category": "women",
+      "priority_group": "additional_women_international",
+      "verification_status": "verified",
+      "decision": "pending_human_approval",
+      "proposed_fields": {
+        "full_name": "Sneh Rana",
+        "level": "international",
+        "participation_categories": [
+          "international",
+          "domestic"
+        ],
+        "career_status": "active",
+        "career_span": {
+          "start_year": 2014,
+          "end_year": null,
+          "verified": true
+        },
+        "playing_role": "all_rounder",
+        "batting_style": "right_hand_bat",
+        "bowling_style": "right_arm_offbreak",
+        "teams": [
+          "India",
+          "Railways",
+          "Punjab",
+          "Gujarat Giants",
+          "Royal Challengers Bengaluru",
+          "Delhi Capitals"
+        ],
+        "competitions": [
+          "Test",
+          "ODI",
+          "T20I",
+          "WPL",
+          "Domestic"
+        ],
+        "notes": "ODI debut 2014-01-19, T20I debut 2014-01-26, Test debut 2021-06-16."
+      },
+      "conflicts": [],
+      "sources": [
+        {
+          "source_tier": 1,
+          "source_name": "WPL Official (wplt20.com)",
+          "source_url": null,
+          "retrieval_date": "2026-12-23",
+          "evidence_note": "Confirms Gujarat Giants/RCB/WPL participation."
+        },
+        {
+          "source_tier": 2,
+          "source_name": "Wikipedia / CREX",
+          "source_url": null,
+          "retrieval_date": "2026-12-23",
+          "evidence_note": "Confirms debuts, right-arm off break, Railways domestic team."
+        }
+      ]
+    },
+    {
+      "player_id": "ind_w_pooja_vastrakar",
+      "display_name": "Pooja Vastrakar",
+      "gender_category": "women",
+      "priority_group": "additional_women_international",
+      "verification_status": "verified",
+      "decision": "pending_human_approval",
+      "proposed_fields": {
+        "full_name": "Pooja Vastrakar",
+        "level": "international",
+        "participation_categories": [
+          "international",
+          "domestic"
+        ],
+        "career_status": "active",
+        "career_span": {
+          "start_year": 2018,
+          "end_year": null,
+          "verified": true
+        },
+        "playing_role": "all_rounder",
+        "batting_style": "right_hand_bat",
+        "bowling_style": "right_arm_medium_fast",
+        "teams": [
+          "India",
+          "Madhya Pradesh",
+          "Mumbai Indians",
+          "Royal Challengers Bengaluru"
+        ],
+        "competitions": [
+          "Test",
+          "ODI",
+          "T20I",
+          "WPL",
+          "Domestic"
+        ],
+        "notes": "Note: image dataset has duplicate conflict on this player; metadata review does NOT clear duplicate conflict. ODI/T20I debut Feb 2018, Test debut Jun 2021."
+      },
+      "conflicts": [],
+      "sources": [
+        {
+          "source_tier": 1,
+          "source_name": "BCCI Official (bcci.tv) & WPL Official (wplt20.com)",
+          "source_url": null,
+          "retrieval_date": "2026-12-23",
+          "evidence_note": "Confirms three-format India all-rounder and WPL teams."
+        }
+      ]
+    },
+    {
+      "player_id": "ind_w_yastika_bhatia",
+      "display_name": "Yastika Bhatia",
+      "gender_category": "women",
+      "priority_group": "additional_women_international",
+      "verification_status": "verified",
+      "decision": "pending_human_approval",
+      "proposed_fields": {
+        "full_name": "Yastika Harish Bhatia",
+        "level": "international",
+        "participation_categories": [
+          "international",
+          "domestic"
+        ],
+        "career_status": "active",
+        "career_span": {
+          "start_year": 2021,
+          "end_year": null,
+          "verified": true
+        },
+        "playing_role": "wicketkeeper_batter",
+        "batting_style": "left_hand_bat",
+        "bowling_style": "slow_left_arm_orthodox",
+        "teams": [
+          "India",
+          "Baroda",
+          "Mumbai Indians"
+        ],
+        "competitions": [
+          "Test",
+          "ODI",
+          "T20I",
+          "WPL",
+          "Domestic"
+        ],
+        "notes": "Note: image dataset has cross-gender duplicate conflict dup_6e5598dcd0c1; metadata review does NOT resolve image duplicate conflict. Debuts Sep-Oct 2021 vs Australia."
+      },
+      "conflicts": [],
+      "sources": [
+        {
+          "source_tier": 1,
+          "source_name": "BCCI Official (bcci.tv), ICC (icc-cricket.com), WPL Official (wplt20.com)",
+          "source_url": null,
+          "retrieval_date": "2026-12-23",
+          "evidence_note": "Confirms wicketkeeper-batter role, left-hand bat, Mumbai Indians WPL, 2021 debuts."
+        }
+      ]
+    },
+    {
+      "player_id": "ind_w_poonam_raut",
+      "display_name": "Poonam Raut",
+      "gender_category": "women",
+      "priority_group": "additional_women_international",
+      "verification_status": "verified",
+      "decision": "pending_human_approval",
+      "proposed_fields": {
+        "full_name": "Punam Ganesh Raut",
+        "aliases": [
+          "Punam Raut"
+        ],
+        "level": "international",
+        "participation_categories": [
+          "international",
+          "domestic"
+        ],
+        "career_status": "retired",
+        "career_span": {
+          "start_year": 2009,
+          "end_year": 2026,
+          "verified": true
+        },
+        "playing_role": "batter",
+        "batting_style": "right_hand_bat",
+        "bowling_style": "right_arm_offbreak",
+        "teams": [
+          "India",
+          "Mumbai",
+          "Railways",
+          "Uttarakhand"
+        ],
+        "competitions": [
+          "Test",
+          "ODI",
+          "T20I",
+          "Domestic"
+        ],
+        "notes": "Spelling alias 'Punam Raut' documented. Official international retirement announced Oct 2026 (last international match 2021)."
+      },
+      "conflicts": [],
+      "sources": [
+        {
+          "source_tier": 2,
+          "source_name": "Wikipedia / CREX",
+          "source_url": null,
+          "retrieval_date": "2026-12-23",
+          "evidence_note": "Confirms Punam Ganesh Raut, 2009 ODI/T20I and 2014 Test debuts."
+        },
+        {
+          "source_tier": 3,
+          "source_name": "The Indian Express",
+          "source_url": null,
+          "retrieval_date": "2026-12-23",
+          "evidence_note": "Confirms Oct 2026 retirement announcement from international cricket."
+        }
+      ]
+    },
+    {
+      "player_id": "ind_w_veda_krishnamurthy",
+      "display_name": "Veda Krishnamurthy",
+      "gender_category": "women",
+      "priority_group": "additional_women_international",
+      "verification_status": "conflicting_sources",
+      "decision": "pending_human_approval",
+      "proposed_fields": {
+        "full_name": "Veda Krishnamurthy",
+        "level": "international",
+        "participation_categories": [
+          "international",
+          "domestic"
+        ],
+        "career_status": "retired",
+        "career_span": {
+          "start_year": 2011,
+          "end_year": 2025,
+          "verified": true
+        },
+        "playing_role": "batter",
+        "batting_style": "right_hand_bat",
+        "bowling_style": "right_arm_legbreak",
+        "teams": [
+          "India",
+          "Karnataka",
+          "Railways",
+          "Gujarat Giants"
+        ],
+        "competitions": [
+          "ODI",
+          "T20I",
+          "WPL",
+          "Domestic"
+        ],
+        "notes": "Official international retirement announced July 2025. Image dataset has cross-gender duplicate conflict dup_5b56fad9c4ca."
+      },
+      "conflicts": [
+        "Minor T20I debut date discrepancy across search summaries: June 23, 2011 vs June 11, 2011 vs Australia Women."
+      ],
+      "sources": [
+        {
+          "source_tier": 1,
+          "source_name": "ICC Official (icc-cricket.com)",
+          "source_url": null,
+          "retrieval_date": "2026-12-23",
+          "evidence_note": "Confirms July 2025 international retirement announcement."
+        },
+        {
+          "source_tier": 2,
+          "source_name": "Wikipedia",
+          "source_url": null,
+          "retrieval_date": "2026-12-23",
+          "evidence_note": "Confirms ODI debut June 30, 2011, teams, and role."
+        }
+      ]
+    },
+    {
+      "player_id": "ind_w_mansi_joshi",
+      "display_name": "Mansi Joshi",
+      "gender_category": "women",
+      "priority_group": "additional_women_international",
+      "verification_status": "verified",
+      "decision": "pending_human_approval",
+      "proposed_fields": {
+        "full_name": "Mansi Joshi",
+        "level": "international",
+        "participation_categories": [
+          "international",
+          "domestic"
+        ],
+        "career_status": "active",
+        "career_span": {
+          "start_year": 2016,
+          "end_year": null,
+          "verified": true
+        },
+        "playing_role": "bowler",
+        "bowling_style": "right_arm_medium_fast",
+        "teams": [
+          "India",
+          "Gujarat Giants"
+        ],
+        "competitions": [
+          "ODI",
+          "T20I",
+          "WPL"
+        ],
+        "notes": "T20I debut 2016-11-26, ODI debut 2017-02-10, WPL debut 2023-03-04."
+      },
+      "conflicts": [],
+      "sources": [
+        {
+          "source_tier": 2,
+          "source_name": "Wikipedia / Dream11 profile summary",
+          "source_url": null,
+          "retrieval_date": "2026-12-23",
+          "evidence_note": "Confirms right-arm medium-fast, 2016/2017 debuts, Gujarat Giants WPL."
+        }
+      ]
+    },
+    {
+      "player_id": "ind_w_sabbhineni_meghana",
+      "display_name": "Sabbhineni Meghana",
+      "gender_category": "women",
+      "priority_group": "additional_women_international",
+      "verification_status": "verified",
+      "decision": "pending_human_approval",
+      "proposed_fields": {
+        "full_name": "Sabbhineni Meghana",
+        "level": "international",
+        "participation_categories": [
+          "international",
+          "domestic"
+        ],
+        "career_status": "active",
+        "career_span": {
+          "start_year": 2016,
+          "end_year": null,
+          "verified": true
+        },
+        "playing_role": "batter",
+        "batting_style": "right_hand_bat",
+        "teams": [
+          "India",
+          "Gujarat Giants",
+          "Royal Challengers Bengaluru"
+        ],
+        "competitions": [
+          "ODI",
+          "T20I",
+          "WPL"
+        ],
+        "notes": "T20I debut 2016-11-20, ODI debut 2022-02-12, WPL debut 2023-03-04."
+      },
+      "conflicts": [],
+      "sources": [
+        {
+          "source_tier": 2,
+          "source_name": "Wikipedia / CREX",
+          "source_url": null,
+          "retrieval_date": "2026-12-23",
+          "evidence_note": "Confirms opening batter role, 2016/2022 debuts, WPL franchises."
+        }
+      ]
+    },
+    {
+      "player_id": "ind_w_priya_punia",
+      "display_name": "Priya Punia",
+      "gender_category": "women",
+      "priority_group": "additional_women_international",
+      "verification_status": "verified",
+      "decision": "pending_human_approval",
+      "proposed_fields": {
+        "full_name": "Priya Punia",
+        "level": "international",
+        "participation_categories": [
+          "international",
+          "domestic"
+        ],
+        "career_status": "active",
+        "career_span": {
+          "start_year": 2019,
+          "end_year": null,
+          "verified": true
+        },
+        "playing_role": "batter",
+        "batting_style": "right_hand_bat",
+        "teams": [
+          "India"
+        ],
+        "competitions": [
+          "ODI",
+          "T20I"
+        ],
+        "notes": "T20I debut 2019-02-06, ODI debut 2019-10-09. Domestic team omitted until confirmed from primary source."
+      },
+      "conflicts": [],
+      "sources": [
+        {
+          "source_tier": 2,
+          "source_name": "Wikipedia / CREX",
+          "source_url": null,
+          "retrieval_date": "2026-12-23",
+          "evidence_note": "Confirms right-handed opening batter role and 2019 international debuts."
+        }
+      ]
+    },
+    {
+      "player_id": "ind_m_ravichandran_ashwin",
+      "display_name": "Ravichandran Ashwin",
+      "gender_category": "men",
+      "priority_group": "additional_men_international",
+      "verification_status": "verified",
+      "decision": "pending_human_approval",
+      "proposed_fields": {
+        "full_name": "Ravichandran Ashwin",
+        "level": "international",
+        "participation_categories": [
+          "international",
+          "domestic"
+        ],
+        "career_status": "retired",
+        "career_span": {
+          "start_year": 2010,
+          "end_year": 2024,
+          "verified": true
+        },
+        "playing_role": "all_rounder",
+        "bowling_style": "right_arm_offbreak",
+        "teams": [
+          "India"
+        ],
+        "competitions": [
+          "Test",
+          "ODI",
+          "T20I",
+          "IPL"
+        ],
+        "notes": "ODI debut 2010-06-05, T20I 2010-06-12, Test 2011-11-06. Retired from international cricket 2024-12-18 (continued domestic/IPL)."
+      },
+      "conflicts": [],
+      "sources": [
+        {
+          "source_tier": 1,
+          "source_name": "BCCI Official (bcci.tv) & ICC (icc-cricket.com)",
+          "source_url": null,
+          "retrieval_date": "2026-12-23",
+          "evidence_note": "Confirms international debuts and 106 Tests / 537 wickets."
+        },
+        {
+          "source_tier": 2,
+          "source_name": "Britannica / Wikipedia",
+          "source_url": null,
+          "retrieval_date": "2026-12-23",
+          "evidence_note": "Confirms Dec 18, 2024 international retirement."
+        }
+      ]
+    },
+    {
+      "player_id": "ind_m_ravindra_jadeja",
+      "display_name": "Ravindra Jadeja",
+      "gender_category": "men",
+      "priority_group": "additional_men_international",
+      "verification_status": "verified",
+      "decision": "pending_human_approval",
+      "proposed_fields": {
+        "full_name": "Ravindrasinh Anirudhsinh Jadeja",
+        "level": "international",
+        "participation_categories": [
+          "international"
+        ],
+        "career_status": "active",
+        "career_span": {
+          "start_year": 2009,
+          "end_year": null,
+          "verified": true
+        },
+        "playing_role": "all_rounder",
+        "batting_style": "left_hand_bat",
+        "bowling_style": "slow_left_arm_orthodox",
+        "teams": [
+          "India"
+        ],
+        "competitions": [
+          "Test",
+          "ODI",
+          "T20I"
+        ],
+        "notes": "ODI debut 2009-02-08, T20I 2009-02-10, Test 2012-12-13. Retired from T20Is on 2024-06-30; active in Tests/ODIs."
+      },
+      "conflicts": [],
+      "sources": [
+        {
+          "source_tier": 1,
+          "source_name": "BCCI Official (bcci.tv) & ICC (icc-cricket.com)",
+          "source_url": null,
+          "retrieval_date": "2026-12-23",
+          "evidence_note": "Confirms all-rounder profile and 2024 T20 World Cup / T20I retirement."
+        }
+      ]
+    },
+    {
+      "player_id": "ind_m_kl_rahul",
+      "display_name": "KL Rahul",
+      "gender_category": "men",
+      "priority_group": "additional_men_international",
+      "verification_status": "verified",
+      "decision": "pending_human_approval",
+      "proposed_fields": {
+        "full_name": "Kannaur Lokesh Rahul",
+        "level": "international",
+        "participation_categories": [
+          "international",
+          "domestic"
+        ],
+        "career_status": "active",
+        "career_span": {
+          "start_year": 2014,
+          "end_year": null,
+          "verified": true
+        },
+        "playing_role": "wicketkeeper_batter",
+        "teams": [
+          "India",
+          "Royal Challengers Bengaluru",
+          "Sunrisers Hyderabad",
+          "Punjab Kings",
+          "Lucknow Super Giants",
+          "Delhi Capitals"
+        ],
+        "competitions": [
+          "Test",
+          "ODI",
+          "T20I",
+          "IPL"
+        ]
+      },
+      "conflicts": [],
+      "sources": [
+        {
+          "source_tier": 1,
+          "source_name": "IPL Official (iplt20.com)",
+          "source_url": null,
+          "retrieval_date": "2026-12-23",
+          "evidence_note": "Confirms IPL career records."
+        },
+        {
+          "source_tier": 2,
+          "source_name": "Wikipedia",
+          "source_url": null,
+          "retrieval_date": "2026-12-23",
+          "evidence_note": "Confirms full name and 2014 Test / 2016 ODI & T20I debuts."
+        }
+      ]
+    },
+    {
+      "player_id": "ind_m_suryakumar_yadav",
+      "display_name": "Suryakumar Yadav",
+      "gender_category": "men",
+      "priority_group": "additional_men_international",
+      "verification_status": "verified",
+      "decision": "pending_human_approval",
+      "proposed_fields": {
+        "full_name": "Suryakumar Ashok Yadav",
+        "level": "international",
+        "participation_categories": [
+          "international",
+          "domestic"
+        ],
+        "career_status": "active",
+        "career_span": {
+          "start_year": 2021,
+          "end_year": null,
+          "verified": true
+        },
+        "playing_role": "batter",
+        "teams": [
+          "India",
+          "Mumbai Indians",
+          "Kolkata Knight Riders"
+        ],
+        "competitions": [
+          "Test",
+          "ODI",
+          "T20I",
+          "IPL"
+        ]
+      },
+      "conflicts": [],
+      "sources": [
+        {
+          "source_tier": 1,
+          "source_name": "BCCI Official (bcci.tv) & IPL Official (iplt20.com)",
+          "source_url": null,
+          "retrieval_date": "2026-12-23",
+          "evidence_note": "Confirms 2021 T20I/ODI and 2023 Test debuts and MI/KKR IPL career."
+        }
+      ]
+    },
+    {
+      "player_id": "ind_m_rishabh_pant",
+      "display_name": "Rishabh Pant",
+      "gender_category": "men",
+      "priority_group": "additional_men_international",
+      "verification_status": "verified",
+      "decision": "pending_human_approval",
+      "proposed_fields": {
+        "full_name": "Rishabh Rajendra Pant",
+        "level": "international",
+        "participation_categories": [
+          "international",
+          "domestic"
+        ],
+        "career_status": "active",
+        "career_span": {
+          "start_year": 2017,
+          "end_year": null,
+          "verified": true
+        },
+        "playing_role": "wicketkeeper_batter",
+        "batting_style": "left_hand_bat",
+        "teams": [
+          "India",
+          "Delhi Capitals",
+          "Lucknow Super Giants"
+        ],
+        "competitions": [
+          "Test",
+          "ODI",
+          "T20I",
+          "IPL"
+        ]
+      },
+      "conflicts": [],
+      "sources": [
+        {
+          "source_tier": 1,
+          "source_name": "BCCI Official (bcci.tv) & IPL Official (iplt20.com)",
+          "source_url": null,
+          "retrieval_date": "2026-12-23",
+          "evidence_note": "Confirms T20I 2017, Test/ODI 2018 debuts, and IPL career."
+        }
+      ]
+    },
+    {
+      "player_id": "ind_m_shreyas_iyer",
+      "display_name": "Shreyas Iyer",
+      "gender_category": "men",
+      "priority_group": "additional_men_international",
+      "verification_status": "verified",
+      "decision": "pending_human_approval",
+      "proposed_fields": {
+        "full_name": "Shreyas Santosh Iyer",
+        "level": "international",
+        "participation_categories": [
+          "international",
+          "domestic"
+        ],
+        "career_status": "active",
+        "career_span": {
+          "start_year": 2017,
+          "end_year": null,
+          "verified": true
+        },
+        "playing_role": "batter",
+        "batting_style": "right_hand_bat",
+        "teams": [
+          "India",
+          "Delhi Capitals",
+          "Kolkata Knight Riders",
+          "Punjab Kings"
+        ],
+        "competitions": [
+          "Test",
+          "ODI",
+          "T20I",
+          "IPL"
+        ]
+      },
+      "conflicts": [],
+      "sources": [
+        {
+          "source_tier": 1,
+          "source_name": "BCCI Official (bcci.tv)",
+          "source_url": null,
+          "retrieval_date": "2026-12-23",
+          "evidence_note": "Confirms 2017 T20I/ODI, 2021 Test debuts, and IPL captaincy/teams."
+        }
+      ]
+    },
+    {
+      "player_id": "ind_m_mohammed_shami",
+      "display_name": "Mohammed Shami",
+      "gender_category": "men",
+      "priority_group": "additional_men_international",
+      "verification_status": "verified",
+      "decision": "pending_human_approval",
+      "proposed_fields": {
+        "full_name": "Mohammed Shami Ahmed",
+        "level": "international",
+        "participation_categories": [
+          "international",
+          "domestic"
+        ],
+        "career_status": "active",
+        "career_span": {
+          "start_year": 2013,
+          "end_year": null,
+          "verified": true
+        },
+        "playing_role": "bowler",
+        "batting_style": "right_hand_bat",
+        "bowling_style": "right_arm_fast_medium",
+        "teams": [
+          "India",
+          "Kolkata Knight Riders",
+          "Delhi Capitals",
+          "Punjab Kings",
+          "Gujarat Titans",
+          "Sunrisers Hyderabad",
+          "Rajasthan Royals"
+        ],
+        "competitions": [
+          "Test",
+          "ODI",
+          "T20I",
+          "IPL"
+        ]
+      },
+      "conflicts": [],
+      "sources": [
+        {
+          "source_tier": 1,
+          "source_name": "BCCI Official (bcci.tv) & IPL Official (iplt20.com)",
+          "source_url": null,
+          "retrieval_date": "2026-12-23",
+          "evidence_note": "Confirms 2013 ODI/Test, 2014 T20I debuts, and IPL teams."
+        }
+      ]
+    },
+    {
+      "player_id": "ind_m_mohammed_siraj",
+      "display_name": "Mohammed Siraj",
+      "gender_category": "men",
+      "priority_group": "additional_men_international",
+      "verification_status": "verified",
+      "decision": "pending_human_approval",
+      "proposed_fields": {
+        "full_name": "Mohammed Siraj",
+        "level": "international",
+        "participation_categories": [
+          "international",
+          "domestic"
+        ],
+        "career_status": "active",
+        "career_span": {
+          "start_year": 2017,
+          "end_year": null,
+          "verified": true
+        },
+        "playing_role": "bowler",
+        "batting_style": "right_hand_bat",
+        "bowling_style": "right_arm_fast",
+        "teams": [
+          "India",
+          "Hyderabad",
+          "Sunrisers Hyderabad",
+          "Royal Challengers Bengaluru",
+          "Gujarat Titans"
+        ],
+        "competitions": [
+          "Test",
+          "ODI",
+          "T20I",
+          "IPL"
+        ]
+      },
+      "conflicts": [],
+      "sources": [
+        {
+          "source_tier": 1,
+          "source_name": "BCCI Official (bcci.tv)",
+          "source_url": null,
+          "retrieval_date": "2026-12-23",
+          "evidence_note": "Confirms T20I 2017, ODI 2019, Test 2020 debuts, Hyderabad domestic roots."
+        }
+      ]
+    },
+    {
+      "player_id": "ind_m_kuldeep_yadav",
+      "display_name": "Kuldeep Yadav",
+      "gender_category": "men",
+      "priority_group": "additional_men_international",
+      "verification_status": "verified",
+      "decision": "pending_human_approval",
+      "proposed_fields": {
+        "full_name": "Kuldeep Yadav",
+        "level": "international",
+        "participation_categories": [
+          "international",
+          "domestic"
+        ],
+        "career_status": "active",
+        "career_span": {
+          "start_year": 2017,
+          "end_year": null,
+          "verified": true
+        },
+        "playing_role": "bowler",
+        "bowling_style": "left_arm_wrist_spin",
+        "teams": [
+          "India",
+          "Uttar Pradesh",
+          "Mumbai Indians",
+          "Kolkata Knight Riders",
+          "Delhi Capitals",
+          "Lucknow Super Giants"
+        ],
+        "competitions": [
+          "Test",
+          "ODI",
+          "T20I",
+          "IPL"
+        ]
+      },
+      "conflicts": [],
+      "sources": [
+        {
+          "source_tier": 2,
+          "source_name": "Wikipedia / CricToday / Times of India",
+          "source_url": null,
+          "retrieval_date": "2026-12-23",
+          "evidence_note": "Confirms 2017 debuts across all 3 formats and IPL teams."
+        }
+      ]
+    },
+    {
+      "player_id": "ind_m_yuzvendra_chahal",
+      "display_name": "Yuzvendra Chahal",
+      "gender_category": "men",
+      "priority_group": "additional_men_international",
+      "verification_status": "verified",
+      "decision": "pending_human_approval",
+      "proposed_fields": {
+        "full_name": "Yuzvendra Chahal",
+        "level": "international",
+        "participation_categories": [
+          "international",
+          "domestic"
+        ],
+        "career_status": "active",
+        "career_span": {
+          "start_year": 2016,
+          "end_year": null,
+          "verified": true
+        },
+        "playing_role": "bowler",
+        "bowling_style": "right_arm_legbreak",
+        "teams": [
+          "India",
+          "Haryana",
+          "Mumbai Indians",
+          "Royal Challengers Bengaluru",
+          "Rajasthan Royals",
+          "Punjab Kings"
+        ],
+        "competitions": [
+          "ODI",
+          "T20I",
+          "IPL"
+        ]
+      },
+      "conflicts": [],
+      "sources": [
+        {
+          "source_tier": 1,
+          "source_name": "ICC (icc-cricket.com) & IPL Official (iplt20.com)",
+          "source_url": null,
+          "retrieval_date": "2026-12-23",
+          "evidence_note": "Confirms 2016 ODI/T20I debuts and 200+ IPL wickets milestone."
+        }
+      ]
+    },
+    {
+      "player_id": "ind_m_cheteshwar_pujara",
+      "display_name": "Cheteshwar Pujara",
+      "gender_category": "men",
+      "priority_group": "additional_men_international",
+      "verification_status": "verified",
+      "decision": "pending_human_approval",
+      "proposed_fields": {
+        "full_name": "Cheteshwar Pujara",
+        "level": "international",
+        "participation_categories": [
+          "international"
+        ],
+        "career_status": "retired",
+        "career_span": {
+          "start_year": 2010,
+          "end_year": 2025,
+          "verified": true
+        },
+        "playing_role": "batter",
+        "teams": [
+          "India"
+        ],
+        "competitions": [
+          "Test",
+          "ODI"
+        ],
+        "notes": "Test debut 2010-10-09, ODI 2013-08-01. Retired from all forms of Indian cricket on 2025-08-24."
+      },
+      "conflicts": [],
+      "sources": [
+        {
+          "source_tier": 1,
+          "source_name": "ICC Official (icc-cricket.com)",
+          "source_url": null,
+          "retrieval_date": "2026-12-23",
+          "evidence_note": "Confirms Aug 24, 2025 retirement from all Indian cricket (103 Tests, 7,195 runs)."
+        }
+      ]
+    },
+    {
+      "player_id": "ind_m_ajinkya_rahane",
+      "display_name": "Ajinkya Rahane",
+      "gender_category": "men",
+      "priority_group": "additional_men_international",
+      "verification_status": "conflicting_sources",
+      "decision": "pending_human_approval",
+      "proposed_fields": {
+        "full_name": "Ajinkya Rahane",
+        "level": "international",
+        "participation_categories": [
+          "international"
+        ],
+        "career_status": "retired",
+        "career_span": {
+          "start_year": 2011,
+          "end_year": 2026,
+          "verified": true
+        },
+        "playing_role": "batter",
+        "batting_style": "right_hand_bat",
+        "teams": [
+          "India"
+        ],
+        "competitions": [
+          "Test",
+          "ODI",
+          "T20I"
+        ],
+        "notes": "T20I debut 2011-08-31, ODI 2011-09-03, Test 2013-03-22. Retirement announced July 30, 2026 per NDTV/CREX; verify official BCCI statement before final human approval."
+      },
+      "conflicts": [
+        "July 30, 2026 retirement date returned by NDTV/CREX (Tier 3) without a direct Tier 1 BCCI release verified in this pass."
+      ],
+      "sources": [
+        {
+          "source_tier": 1,
+          "source_name": "BCCI Official (bcci.tv)",
+          "source_url": null,
+          "retrieval_date": "2026-12-23",
+          "evidence_note": "Confirms 2011/2013 debuts and middle-order batter role."
+        },
+        {
+          "source_tier": 3,
+          "source_name": "NDTV / CREX",
+          "source_url": null,
+          "retrieval_date": "2026-12-23",
+          "evidence_note": "Reports retirement announcement on July 30, 2026."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "schema_version": "1.0.0",
+  "model_version": "facenet_svm",
+  "gender_used_as_model_feature": false,
+  "groups": {
+    "men": {
+      "registered_players": 247,
+      "players_with_images": 245,
+      "awaiting_images": 2,
+      "insufficient_data": 1,
+      "trained_in_v1_model": 5,
+      "pending_human_review": 247,
+      "total_raw_images": 6107,
+      "total_unique_images": 6103,
+      "evaluation_v1": {
+        "evaluated": true,
+        "known_test_images": 13,
+        "top1_accuracy": {
+          "point": 1.0,
+          "lower": 0.771905,
+          "upper": 1.0,
+          "k": 13,
+          "n": 13
+        },
+        "macro_f1": 1.0,
+        "unknown_test_images": 81,
+        "unknown_rejection_rate": {
+          "point": 0.91358,
+          "lower": 0.832201,
+          "upper": 0.957507,
+          "k": 74,
+          "n": 81
+        },
+        "false_acceptance_rate": {
+          "point": 0.08642,
+          "lower": 0.042493,
+          "upper": 0.167799,
+          "k": 7,
+          "n": 81
+        },
+        "overall_coverage": {
+          "point": 0.212766,
+          "lower": 0.142169,
+          "upper": 0.305918,
+          "k": 20,
+          "n": 94
+        },
+        "accuracy_among_accepted": {
+          "point": 0.65,
+          "lower": 0.432854,
+          "upper": 0.818808,
+          "k": 13,
+          "n": 20
+        },
+        "note": "All 5 trained classes and all 10 unknown evaluation identities in v1 are men's players."
+      }
+    },
+    "women": {
+      "registered_players": 82,
+      "players_with_images": 79,
+      "awaiting_images": 3,
+      "insufficient_data": 0,
+      "trained_in_v1_model": 0,
+      "pending_human_review": 82,
+      "total_raw_images": 1580,
+      "total_unique_images": 1580,
+      "evaluation_v1": {
+        "evaluated": false,
+        "known_test_images": 0,
+        "top1_accuracy": null,
+        "macro_f1": null,
+        "unknown_test_images": 0,
+        "unknown_rejection_rate": null,
+        "false_acceptance_rate": null,
+        "overall_coverage": null,
+        "accuracy_among_accepted": null,
+        "note": "NOT YET EVALUATED: 0 women's identities are included in the preserved v1 model. Do NOT assume men's evaluation metrics generalize to women's cricket."
+      }
+    }
+  },
+  "equity_warning": "Severe representation gap in preserved v1 model: 5 trained men's identities vs 0 trained women's identities, despite 79 women's folders (1,580 raw images) already being present locally. Women's cricket evaluation requires human label review and retraining with FaceNet weights."
+}

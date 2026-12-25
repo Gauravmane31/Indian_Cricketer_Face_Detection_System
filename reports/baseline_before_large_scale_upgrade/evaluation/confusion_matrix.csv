@@ -1,0 +1,6 @@
+actual/predicted,virat_kohli,rohit_sharma,jasprit_bumrah,shubman_gill,hardik_pandya
+virat_kohli,2,0,0,0,0
+rohit_sharma,0,3,0,0,0
+jasprit_bumrah,0,0,3,0,0
+shubman_gill,0,0,0,2,0
+hardik_pandya,0,0,0,0,3

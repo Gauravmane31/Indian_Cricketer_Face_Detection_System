@@ -1,0 +1,26 @@
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    ports:
+      - "127.0.0.1:8002:8002"
+    environment:
+      CORS_ORIGINS: "http://127.0.0.1:5173,http://localhost:5173,http://127.0.0.1:8080,http://localhost:8080"
+      MAX_UPLOAD_BYTES: "10485760"
+      MAX_BATCH_FILES: "10"
+      MAX_BATCH_TOTAL_BYTES: "52428800"
+      FACENET_CACHE_DIR: "/app/.keras-facenet"
+    restart: unless-stopped
+
+  frontend:
+    build:
+      context: .
+      dockerfile: frontend/Dockerfile
+      args:
+        VITE_API_BASE_URL: "http://127.0.0.1:8002"
+    ports:
+      - "127.0.0.1:8080:80"
+    depends_on:
+      - backend
+    restart: unless-stopped

@@ -14,6 +14,8 @@ from PIL import Image, ImageDraw, ImageFont
 
 from src.config import (
     CLASS_NAMES,
+    GOVERNANCE_REVIEW_STATUSES,
+    LEGACY_TO_GOVERNANCE_STATUS,
     METADATA_DIR,
     PLAYER_NAMES,
     PROCESSED_DIR,
@@ -35,6 +37,7 @@ REVIEW_STATUSES = {
     "Incorrect label",
     "Ambiguous",
     "Poor quality",
+    *GOVERNANCE_REVIEW_STATUSES,
 }
 IMAGE_SUFFIXES = {".jpg", ".jpeg", ".png", ".bmp"}
 SHEET_COLUMNS = 4
@@ -506,6 +509,8 @@ def generate_review_materials(
             "Flags are triage heuristics, not ground-truth quality judgments."
         ),
         "review_status_options": sorted(REVIEW_STATUSES),
+        "governance_status_options": list(GOVERNANCE_REVIEW_STATUSES),
+        "legacy_to_governance_status_map": LEGACY_TO_GOVERNANCE_STATUS,
         "integrity_report": integrity,
     }
     (REVIEW_OUTPUT_DIR / "review_index.json").write_text(

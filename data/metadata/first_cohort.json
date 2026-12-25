@@ -1,0 +1,1022 @@
+{
+  "schema_version": "1.0.0",
+  "min_approved_images": 10,
+  "cohort_note": "Men's cohort has 15 metadata-verified, duplicate-free players (target 10-15 met). Women's cohort currently has 8 metadata-verified, duplicate-free players (2 short of 10; 7 clean unverified-metadata alternates listed separately \u2014 never fabricated).",
+  "overall": {
+    "selected_players": 23,
+    "ready_for_training": 0,
+    "duplicate_conflicts": 0,
+    "insufficient_images": 0,
+    "total_images": 535,
+    "valid_unique_images": 534,
+    "approved_images": 0,
+    "pending_images": 535,
+    "rejected_images": 0,
+    "uncertain_images": 0
+  },
+  "by_gender": {
+    "men": {
+      "selected_players": 15,
+      "ready_for_training": 0,
+      "duplicate_conflicts": 0,
+      "insufficient_images": 0,
+      "total_images": 375,
+      "valid_unique_images": 375,
+      "approved_images": 0,
+      "pending_images": 375,
+      "rejected_images": 0,
+      "uncertain_images": 0
+    },
+    "women": {
+      "selected_players": 8,
+      "ready_for_training": 0,
+      "duplicate_conflicts": 0,
+      "insufficient_images": 0,
+      "total_images": 160,
+      "valid_unique_images": 159,
+      "approved_images": 0,
+      "pending_images": 160,
+      "rejected_images": 0,
+      "uncertain_images": 0
+    }
+  },
+  "men_cohort": [
+    {
+      "player_id": "ind_m_virat_kohli",
+      "display_name": "Virat Kohli",
+      "gender_category": "men",
+      "career_status": "active",
+      "metadata_verified": true,
+      "total_images": 25,
+      "valid_unique_images": 25,
+      "approved_images": 0,
+      "pending_images": 25,
+      "rejected_images": 0,
+      "uncertain_images": 0,
+      "duplicate_conflict": false,
+      "integrity_issues": [],
+      "readiness_status": "pending_human_review",
+      "eligible_for_training": false,
+      "suitable_for_manual_review": true
+    },
+    {
+      "player_id": "ind_m_rohit_sharma",
+      "display_name": "Rohit Sharma",
+      "gender_category": "men",
+      "career_status": "active",
+      "metadata_verified": true,
+      "total_images": 25,
+      "valid_unique_images": 25,
+      "approved_images": 0,
+      "pending_images": 25,
+      "rejected_images": 0,
+      "uncertain_images": 0,
+      "duplicate_conflict": false,
+      "integrity_issues": [],
+      "readiness_status": "pending_human_review",
+      "eligible_for_training": false,
+      "suitable_for_manual_review": true
+    },
+    {
+      "player_id": "ind_m_jasprit_bumrah",
+      "display_name": "Jasprit Bumrah",
+      "gender_category": "men",
+      "career_status": "active",
+      "metadata_verified": true,
+      "total_images": 25,
+      "valid_unique_images": 25,
+      "approved_images": 0,
+      "pending_images": 25,
+      "rejected_images": 0,
+      "uncertain_images": 0,
+      "duplicate_conflict": false,
+      "integrity_issues": [],
+      "readiness_status": "pending_human_review",
+      "eligible_for_training": false,
+      "suitable_for_manual_review": true
+    },
+    {
+      "player_id": "ind_m_shubman_gill",
+      "display_name": "Shubman Gill",
+      "gender_category": "men",
+      "career_status": "active",
+      "metadata_verified": true,
+      "total_images": 25,
+      "valid_unique_images": 25,
+      "approved_images": 0,
+      "pending_images": 25,
+      "rejected_images": 0,
+      "uncertain_images": 0,
+      "duplicate_conflict": false,
+      "integrity_issues": [],
+      "readiness_status": "pending_human_review",
+      "eligible_for_training": false,
+      "suitable_for_manual_review": true
+    },
+    {
+      "player_id": "ind_m_hardik_pandya",
+      "display_name": "Hardik Pandya",
+      "gender_category": "men",
+      "career_status": "active",
+      "metadata_verified": true,
+      "total_images": 25,
+      "valid_unique_images": 25,
+      "approved_images": 0,
+      "pending_images": 25,
+      "rejected_images": 0,
+      "uncertain_images": 0,
+      "duplicate_conflict": false,
+      "integrity_issues": [],
+      "readiness_status": "pending_human_review",
+      "eligible_for_training": false,
+      "suitable_for_manual_review": true
+    },
+    {
+      "player_id": "ind_m_ms_dhoni",
+      "display_name": "MS Dhoni",
+      "gender_category": "men",
+      "career_status": "retired",
+      "metadata_verified": true,
+      "total_images": 25,
+      "valid_unique_images": 25,
+      "approved_images": 0,
+      "pending_images": 25,
+      "rejected_images": 0,
+      "uncertain_images": 0,
+      "duplicate_conflict": false,
+      "integrity_issues": [],
+      "readiness_status": "pending_human_review",
+      "eligible_for_training": false,
+      "suitable_for_manual_review": true
+    },
+    {
+      "player_id": "ind_m_rahul_dravid",
+      "display_name": "Rahul Dravid",
+      "gender_category": "men",
+      "career_status": "retired",
+      "metadata_verified": true,
+      "total_images": 25,
+      "valid_unique_images": 25,
+      "approved_images": 0,
+      "pending_images": 25,
+      "rejected_images": 0,
+      "uncertain_images": 0,
+      "duplicate_conflict": false,
+      "integrity_issues": [],
+      "readiness_status": "pending_human_review",
+      "eligible_for_training": false,
+      "suitable_for_manual_review": true
+    },
+    {
+      "player_id": "ind_m_sourav_ganguly",
+      "display_name": "Sourav Ganguly",
+      "gender_category": "men",
+      "career_status": "retired",
+      "metadata_verified": true,
+      "total_images": 25,
+      "valid_unique_images": 25,
+      "approved_images": 0,
+      "pending_images": 25,
+      "rejected_images": 0,
+      "uncertain_images": 0,
+      "duplicate_conflict": false,
+      "integrity_issues": [],
+      "readiness_status": "pending_human_review",
+      "eligible_for_training": false,
+      "suitable_for_manual_review": true
+    },
+    {
+      "player_id": "ind_m_anil_kumble",
+      "display_name": "Anil Kumble",
+      "gender_category": "men",
+      "career_status": "retired",
+      "metadata_verified": true,
+      "total_images": 25,
+      "valid_unique_images": 25,
+      "approved_images": 0,
+      "pending_images": 25,
+      "rejected_images": 0,
+      "uncertain_images": 0,
+      "duplicate_conflict": false,
+      "integrity_issues": [],
+      "readiness_status": "pending_human_review",
+      "eligible_for_training": false,
+      "suitable_for_manual_review": true
+    },
+    {
+      "player_id": "ind_m_yuvraj_singh",
+      "display_name": "Yuvraj Singh",
+      "gender_category": "men",
+      "career_status": "retired",
+      "metadata_verified": true,
+      "total_images": 25,
+      "valid_unique_images": 25,
+      "approved_images": 0,
+      "pending_images": 25,
+      "rejected_images": 0,
+      "uncertain_images": 0,
+      "duplicate_conflict": false,
+      "integrity_issues": [],
+      "readiness_status": "pending_human_review",
+      "eligible_for_training": false,
+      "suitable_for_manual_review": true
+    },
+    {
+      "player_id": "ind_m_zaheer_khan",
+      "display_name": "Zaheer Khan",
+      "gender_category": "men",
+      "career_status": "retired",
+      "metadata_verified": true,
+      "total_images": 25,
+      "valid_unique_images": 25,
+      "approved_images": 0,
+      "pending_images": 25,
+      "rejected_images": 0,
+      "uncertain_images": 0,
+      "duplicate_conflict": false,
+      "integrity_issues": [],
+      "readiness_status": "pending_human_review",
+      "eligible_for_training": false,
+      "suitable_for_manual_review": true
+    },
+    {
+      "player_id": "ind_m_virender_sehwag",
+      "display_name": "Virender Sehwag",
+      "gender_category": "men",
+      "career_status": "retired",
+      "metadata_verified": true,
+      "total_images": 25,
+      "valid_unique_images": 25,
+      "approved_images": 0,
+      "pending_images": 25,
+      "rejected_images": 0,
+      "uncertain_images": 0,
+      "duplicate_conflict": false,
+      "integrity_issues": [],
+      "readiness_status": "pending_human_review",
+      "eligible_for_training": false,
+      "suitable_for_manual_review": true
+    },
+    {
+      "player_id": "ind_m_sachin_tendulkar",
+      "display_name": "Sachin Tendulkar",
+      "gender_category": "men",
+      "career_status": "historical",
+      "metadata_verified": true,
+      "total_images": 25,
+      "valid_unique_images": 25,
+      "approved_images": 0,
+      "pending_images": 25,
+      "rejected_images": 0,
+      "uncertain_images": 0,
+      "duplicate_conflict": false,
+      "integrity_issues": [],
+      "readiness_status": "pending_human_review",
+      "eligible_for_training": false,
+      "suitable_for_manual_review": true
+    },
+    {
+      "player_id": "ind_m_kapil_dev",
+      "display_name": "Kapil Dev",
+      "gender_category": "men",
+      "career_status": "historical",
+      "metadata_verified": true,
+      "total_images": 25,
+      "valid_unique_images": 25,
+      "approved_images": 0,
+      "pending_images": 25,
+      "rejected_images": 0,
+      "uncertain_images": 0,
+      "duplicate_conflict": false,
+      "integrity_issues": [],
+      "readiness_status": "pending_human_review",
+      "eligible_for_training": false,
+      "suitable_for_manual_review": true
+    },
+    {
+      "player_id": "ind_m_sunil_gavaskar",
+      "display_name": "Sunil Gavaskar",
+      "gender_category": "men",
+      "career_status": "historical",
+      "metadata_verified": true,
+      "total_images": 25,
+      "valid_unique_images": 25,
+      "approved_images": 0,
+      "pending_images": 25,
+      "rejected_images": 0,
+      "uncertain_images": 0,
+      "duplicate_conflict": false,
+      "integrity_issues": [],
+      "readiness_status": "pending_human_review",
+      "eligible_for_training": false,
+      "suitable_for_manual_review": true
+    }
+  ],
+  "women_cohort": [
+    {
+      "player_id": "ind_w_smriti_mandhana",
+      "display_name": "Smriti Mandhana",
+      "gender_category": "women",
+      "career_status": "active",
+      "metadata_verified": true,
+      "total_images": 20,
+      "valid_unique_images": 20,
+      "approved_images": 0,
+      "pending_images": 20,
+      "rejected_images": 0,
+      "uncertain_images": 0,
+      "duplicate_conflict": false,
+      "integrity_issues": [],
+      "readiness_status": "pending_human_review",
+      "eligible_for_training": false,
+      "suitable_for_manual_review": true
+    },
+    {
+      "player_id": "ind_w_harmanpreet_kaur",
+      "display_name": "Harmanpreet Kaur",
+      "gender_category": "women",
+      "career_status": "active",
+      "metadata_verified": true,
+      "total_images": 20,
+      "valid_unique_images": 20,
+      "approved_images": 0,
+      "pending_images": 20,
+      "rejected_images": 0,
+      "uncertain_images": 0,
+      "duplicate_conflict": false,
+      "integrity_issues": [],
+      "readiness_status": "pending_human_review",
+      "eligible_for_training": false,
+      "suitable_for_manual_review": true
+    },
+    {
+      "player_id": "ind_w_jemimah_rodrigues",
+      "display_name": "Jemimah Rodrigues",
+      "gender_category": "women",
+      "career_status": "active",
+      "metadata_verified": true,
+      "total_images": 20,
+      "valid_unique_images": 20,
+      "approved_images": 0,
+      "pending_images": 20,
+      "rejected_images": 0,
+      "uncertain_images": 0,
+      "duplicate_conflict": false,
+      "integrity_issues": [],
+      "readiness_status": "pending_human_review",
+      "eligible_for_training": false,
+      "suitable_for_manual_review": true
+    },
+    {
+      "player_id": "ind_w_deepti_sharma",
+      "display_name": "Deepti Sharma",
+      "gender_category": "women",
+      "career_status": "active",
+      "metadata_verified": true,
+      "total_images": 20,
+      "valid_unique_images": 20,
+      "approved_images": 0,
+      "pending_images": 20,
+      "rejected_images": 0,
+      "uncertain_images": 0,
+      "duplicate_conflict": false,
+      "integrity_issues": [],
+      "readiness_status": "pending_human_review",
+      "eligible_for_training": false,
+      "suitable_for_manual_review": true
+    },
+    {
+      "player_id": "ind_w_shafali_verma",
+      "display_name": "Shafali Verma",
+      "gender_category": "women",
+      "career_status": "active",
+      "metadata_verified": true,
+      "total_images": 20,
+      "valid_unique_images": 20,
+      "approved_images": 0,
+      "pending_images": 20,
+      "rejected_images": 0,
+      "uncertain_images": 0,
+      "duplicate_conflict": false,
+      "integrity_issues": [],
+      "readiness_status": "pending_human_review",
+      "eligible_for_training": false,
+      "suitable_for_manual_review": true
+    },
+    {
+      "player_id": "ind_w_richa_ghosh",
+      "display_name": "Richa Ghosh",
+      "gender_category": "women",
+      "career_status": "active",
+      "metadata_verified": true,
+      "total_images": 20,
+      "valid_unique_images": 20,
+      "approved_images": 0,
+      "pending_images": 20,
+      "rejected_images": 0,
+      "uncertain_images": 0,
+      "duplicate_conflict": false,
+      "integrity_issues": [],
+      "readiness_status": "pending_human_review",
+      "eligible_for_training": false,
+      "suitable_for_manual_review": true
+    },
+    {
+      "player_id": "ind_w_renuka_singh",
+      "display_name": "Renuka Singh",
+      "gender_category": "women",
+      "career_status": "active",
+      "metadata_verified": true,
+      "total_images": 20,
+      "valid_unique_images": 20,
+      "approved_images": 0,
+      "pending_images": 20,
+      "rejected_images": 0,
+      "uncertain_images": 0,
+      "duplicate_conflict": false,
+      "integrity_issues": [],
+      "readiness_status": "pending_human_review",
+      "eligible_for_training": false,
+      "suitable_for_manual_review": true
+    },
+    {
+      "player_id": "ind_w_jhulan_goswami",
+      "display_name": "Jhulan Goswami",
+      "gender_category": "women",
+      "career_status": "retired",
+      "metadata_verified": true,
+      "total_images": 20,
+      "valid_unique_images": 19,
+      "approved_images": 0,
+      "pending_images": 20,
+      "rejected_images": 0,
+      "uncertain_images": 0,
+      "duplicate_conflict": false,
+      "integrity_issues": [
+        "1 unsupported (.gif)"
+      ],
+      "readiness_status": "pending_human_review",
+      "eligible_for_training": false,
+      "suitable_for_manual_review": true
+    }
+  ],
+  "women_alternates_awaiting_metadata_verification": [
+    {
+      "player_id": "ind_w_harleen_deol",
+      "display_name": "Harleen Deol",
+      "gender_category": "women",
+      "career_status": "unverified",
+      "metadata_verified": false,
+      "total_images": 20,
+      "valid_unique_images": 20,
+      "approved_images": 0,
+      "pending_images": 20,
+      "rejected_images": 0,
+      "uncertain_images": 0,
+      "duplicate_conflict": false,
+      "integrity_issues": [],
+      "readiness_status": "pending_human_review",
+      "eligible_for_training": false,
+      "suitable_for_manual_review": false
+    },
+    {
+      "player_id": "ind_w_ekta_bisht",
+      "display_name": "Ekta Bisht",
+      "gender_category": "women",
+      "career_status": "unverified",
+      "metadata_verified": false,
+      "total_images": 20,
+      "valid_unique_images": 20,
+      "approved_images": 0,
+      "pending_images": 20,
+      "rejected_images": 0,
+      "uncertain_images": 0,
+      "duplicate_conflict": false,
+      "integrity_issues": [],
+      "readiness_status": "pending_human_review",
+      "eligible_for_training": false,
+      "suitable_for_manual_review": false
+    },
+    {
+      "player_id": "ind_w_shikha_pandey",
+      "display_name": "Shikha Pandey",
+      "gender_category": "women",
+      "career_status": "unverified",
+      "metadata_verified": false,
+      "total_images": 20,
+      "valid_unique_images": 20,
+      "approved_images": 0,
+      "pending_images": 20,
+      "rejected_images": 0,
+      "uncertain_images": 0,
+      "duplicate_conflict": false,
+      "integrity_issues": [],
+      "readiness_status": "pending_human_review",
+      "eligible_for_training": false,
+      "suitable_for_manual_review": false
+    },
+    {
+      "player_id": "ind_w_poonam_yadav",
+      "display_name": "Poonam Yadav",
+      "gender_category": "women",
+      "career_status": "unverified",
+      "metadata_verified": false,
+      "total_images": 20,
+      "valid_unique_images": 20,
+      "approved_images": 0,
+      "pending_images": 20,
+      "rejected_images": 0,
+      "uncertain_images": 0,
+      "duplicate_conflict": false,
+      "integrity_issues": [],
+      "readiness_status": "pending_human_review",
+      "eligible_for_training": false,
+      "suitable_for_manual_review": false
+    },
+    {
+      "player_id": "ind_w_rajeshwari_gayakwad",
+      "display_name": "Rajeshwari Gayakwad",
+      "gender_category": "women",
+      "career_status": "unverified",
+      "metadata_verified": false,
+      "total_images": 20,
+      "valid_unique_images": 20,
+      "approved_images": 0,
+      "pending_images": 20,
+      "rejected_images": 0,
+      "uncertain_images": 0,
+      "duplicate_conflict": false,
+      "integrity_issues": [],
+      "readiness_status": "pending_human_review",
+      "eligible_for_training": false,
+      "suitable_for_manual_review": false
+    },
+    {
+      "player_id": "ind_w_radha_yadav",
+      "display_name": "Radha Yadav",
+      "gender_category": "women",
+      "career_status": "unverified",
+      "metadata_verified": false,
+      "total_images": 20,
+      "valid_unique_images": 20,
+      "approved_images": 0,
+      "pending_images": 20,
+      "rejected_images": 0,
+      "uncertain_images": 0,
+      "duplicate_conflict": false,
+      "integrity_issues": [],
+      "readiness_status": "pending_human_review",
+      "eligible_for_training": false,
+      "suitable_for_manual_review": false
+    },
+    {
+      "player_id": "ind_w_taniya_bhatia",
+      "display_name": "Taniya Bhatia",
+      "gender_category": "women",
+      "career_status": "unverified",
+      "metadata_verified": false,
+      "total_images": 20,
+      "valid_unique_images": 20,
+      "approved_images": 0,
+      "pending_images": 20,
+      "rejected_images": 0,
+      "uncertain_images": 0,
+      "duplicate_conflict": false,
+      "integrity_issues": [],
+      "readiness_status": "pending_human_review",
+      "eligible_for_training": false,
+      "suitable_for_manual_review": false
+    }
+  ],
+  "prioritized_duplicate_queue": [
+    {
+      "priority": 1,
+      "priority_label": "P1: Cross-gender collision",
+      "group_id": "dup_5b56fad9c4ca",
+      "cross_gender": true,
+      "player_ids": [
+        "ind_m_pochiah_krishnamurthy",
+        "ind_w_veda_krishnamurthy"
+      ],
+      "player_names": [
+        "Pochiah Krishnamurthy",
+        "Veda Krishnamurthy"
+      ],
+      "files": [
+        "Pochiah Krishnamurthy/Image_14.jpg",
+        "Veda Krishnamurthy/Image_6.jpg"
+      ],
+      "resolution_status": "unresolved",
+      "blocks_training": true
+    },
+    {
+      "priority": 1,
+      "priority_label": "P1: Cross-gender collision",
+      "group_id": "dup_6e5598dcd0c1",
+      "cross_gender": true,
+      "player_ids": [
+        "ind_m_rashid_patel",
+        "ind_m_vivek_razdan",
+        "ind_w_yastika_bhatia"
+      ],
+      "player_names": [
+        "Rashid Patel",
+        "Vivek Razdan",
+        "Yastika Bhatia"
+      ],
+      "files": [
+        "Rashid Patel/Image_6.jpg",
+        "Vivek Razdan/Image_4.jpg",
+        "Yastika Bhatia/Image_15.jpg"
+      ],
+      "resolution_status": "unresolved",
+      "blocks_training": true
+    },
+    {
+      "priority": 3,
+      "priority_label": "P3: Other cross-identity conflict",
+      "group_id": "dup_13d0fa1b0282",
+      "cross_gender": false,
+      "player_ids": [
+        "ind_m_sujith_somasunder",
+        "ind_m_venkatesh_prasad"
+      ],
+      "player_names": [
+        "Sujith Somasunder",
+        "Venkatesh Prasad"
+      ],
+      "files": [
+        "Sujith Somasunder/Image_19.jpg",
+        "Venkatesh Prasad/Image_4.jpg"
+      ],
+      "resolution_status": "unresolved",
+      "blocks_training": true
+    },
+    {
+      "priority": 3,
+      "priority_label": "P3: Other cross-identity conflict",
+      "group_id": "dup_5ea09a5b0b54",
+      "cross_gender": false,
+      "player_ids": [
+        "ind_m_gagan_khoda",
+        "ind_m_jatin_paranjpe"
+      ],
+      "player_names": [
+        "Gagan Khoda",
+        "Jatin Paranjpe"
+      ],
+      "files": [
+        "Gagan Khoda/Image_19.jpg",
+        "Jatin Paranjpe/Image_25.jpg"
+      ],
+      "resolution_status": "unresolved",
+      "blocks_training": true
+    },
+    {
+      "priority": 3,
+      "priority_label": "P3: Other cross-identity conflict",
+      "group_id": "dup_67d17e5a4e8a",
+      "cross_gender": false,
+      "player_ids": [
+        "ind_w_meghna_singh",
+        "ind_w_yastika_bhatia"
+      ],
+      "player_names": [
+        "Meghna Singh",
+        "Yastika Bhatia"
+      ],
+      "files": [
+        "Meghna Singh/Image_1.jpeg",
+        "Yastika Bhatia/Image_17.jpeg"
+      ],
+      "resolution_status": "unresolved",
+      "blocks_training": true
+    },
+    {
+      "priority": 3,
+      "priority_label": "P3: Other cross-identity conflict",
+      "group_id": "dup_72036c839356",
+      "cross_gender": false,
+      "player_ids": [
+        "ind_m_mohinder_amarnath",
+        "ind_m_surinder_amarnath"
+      ],
+      "player_names": [
+        "Mohinder Amarnath",
+        "Surinder Amarnath"
+      ],
+      "files": [
+        "Mohinder Amarnath/Image_12.jpg",
+        "Surinder Amarnath/Image_25.jpg"
+      ],
+      "resolution_status": "unresolved",
+      "blocks_training": true
+    },
+    {
+      "priority": 3,
+      "priority_label": "P3: Other cross-identity conflict",
+      "group_id": "dup_89fbb6122471",
+      "cross_gender": false,
+      "player_ids": [
+        "ind_w_dayalan_hemalatha",
+        "ind_w_swagatika_rath"
+      ],
+      "player_names": [
+        "Dayalan Hemalatha",
+        "Swagatika Rath"
+      ],
+      "files": [
+        "Dayalan Hemalatha/Image_8.jpg",
+        "Swagatika Rath/Image_11.jpg"
+      ],
+      "resolution_status": "unresolved",
+      "blocks_training": true
+    },
+    {
+      "priority": 3,
+      "priority_label": "P3: Other cross-identity conflict",
+      "group_id": "dup_8e224859200a",
+      "cross_gender": false,
+      "player_ids": [
+        "ind_m_gagan_khoda",
+        "ind_m_jatin_paranjpe"
+      ],
+      "player_names": [
+        "Gagan Khoda",
+        "Jatin Paranjpe"
+      ],
+      "files": [
+        "Gagan Khoda/Image_3.jpg",
+        "Jatin Paranjpe/Image_9.jpg"
+      ],
+      "resolution_status": "unresolved",
+      "blocks_training": true
+    },
+    {
+      "priority": 3,
+      "priority_label": "P3: Other cross-identity conflict",
+      "group_id": "dup_a3176a3bbfea",
+      "cross_gender": false,
+      "player_ids": [
+        "ind_w_monica_sumra",
+        "ind_w_shubhlakshmi_sharma"
+      ],
+      "player_names": [
+        "Monica Sumra",
+        "Shubhlakshmi Sharma"
+      ],
+      "files": [
+        "Monica Sumra/Image_17.jpg",
+        "Shubhlakshmi Sharma/Image_14.jpg"
+      ],
+      "resolution_status": "unresolved",
+      "blocks_training": true
+    },
+    {
+      "priority": 3,
+      "priority_label": "P3: Other cross-identity conflict",
+      "group_id": "dup_a3ef53bbd3c6",
+      "cross_gender": false,
+      "player_ids": [
+        "ind_w_bindeshwari_goyal",
+        "ind_w_rajeshwari_goyal"
+      ],
+      "player_names": [
+        "Bindeshwari Goyal",
+        "Rajeshwari Goyal"
+      ],
+      "files": [
+        "Bindeshwari Goyal/Image_8.jpg",
+        "Rajeshwari Goyal/Image_10.jpg"
+      ],
+      "resolution_status": "unresolved",
+      "blocks_training": true
+    },
+    {
+      "priority": 3,
+      "priority_label": "P3: Other cross-identity conflict",
+      "group_id": "dup_a5c459a41507",
+      "cross_gender": false,
+      "player_ids": [
+        "ind_m_sameer_dighe",
+        "ind_m_syed_abid_ali"
+      ],
+      "player_names": [
+        "Sameer Dighe",
+        "Syed Abid Ali"
+      ],
+      "files": [
+        "Sameer Dighe/Image_22.jpg",
+        "Syed Abid Ali/Image_10.jpg"
+      ],
+      "resolution_status": "unresolved",
+      "blocks_training": true
+    },
+    {
+      "priority": 3,
+      "priority_label": "P3: Other cross-identity conflict",
+      "group_id": "dup_b13a524cfada",
+      "cross_gender": false,
+      "player_ids": [
+        "ind_w_reema_malhotra",
+        "ind_w_simran_bahadur"
+      ],
+      "player_names": [
+        "Reema Malhotra",
+        "Simran Bahadur"
+      ],
+      "files": [
+        "Reema Malhotra/Image_15.jpg",
+        "Simran Bahadur/Image_4.jpg"
+      ],
+      "resolution_status": "unresolved",
+      "blocks_training": true
+    },
+    {
+      "priority": 3,
+      "priority_label": "P3: Other cross-identity conflict",
+      "group_id": "dup_bb9cd09d110a",
+      "cross_gender": false,
+      "player_ids": [
+        "ind_m_surinder_amarnath",
+        "ind_m_surinder_khanna"
+      ],
+      "player_names": [
+        "Surinder Amarnath",
+        "Surinder Khanna"
+      ],
+      "files": [
+        "Surinder Amarnath/Image_15.jpg",
+        "Surinder Khanna/Image_1.jpg"
+      ],
+      "resolution_status": "unresolved",
+      "blocks_training": true
+    },
+    {
+      "priority": 3,
+      "priority_label": "P3: Other cross-identity conflict",
+      "group_id": "dup_c051342de9f8",
+      "cross_gender": false,
+      "player_ids": [
+        "ind_w_devika_vaidya",
+        "ind_w_pooja_vastrakar"
+      ],
+      "player_names": [
+        "Devika Vaidya",
+        "Pooja Vastrakar"
+      ],
+      "files": [
+        "Devika Vaidya/Image_9.jpg",
+        "Pooja Vastrakar/Image_4.jpg"
+      ],
+      "resolution_status": "unresolved",
+      "blocks_training": true
+    },
+    {
+      "priority": 3,
+      "priority_label": "P3: Other cross-identity conflict",
+      "group_id": "dup_e6db0d51404d",
+      "cross_gender": false,
+      "player_ids": [
+        "ind_m_gagan_khoda",
+        "ind_m_jatin_paranjpe"
+      ],
+      "player_names": [
+        "Gagan Khoda",
+        "Jatin Paranjpe"
+      ],
+      "files": [
+        "Gagan Khoda/Image_2.jpg",
+        "Jatin Paranjpe/Image_23.jpg"
+      ],
+      "resolution_status": "unresolved",
+      "blocks_training": true
+    },
+    {
+      "priority": 3,
+      "priority_label": "P3: Other cross-identity conflict",
+      "group_id": "dup_ebb8d53b3253",
+      "cross_gender": false,
+      "player_ids": [
+        "ind_m_gagan_khoda",
+        "ind_m_jatin_paranjpe"
+      ],
+      "player_names": [
+        "Gagan Khoda",
+        "Jatin Paranjpe"
+      ],
+      "files": [
+        "Gagan Khoda/Image_16.jpg",
+        "Jatin Paranjpe/Image_18.jpg"
+      ],
+      "resolution_status": "unresolved",
+      "blocks_training": true
+    },
+    {
+      "priority": 3,
+      "priority_label": "P3: Other cross-identity conflict",
+      "group_id": "dup_f747ef9de443",
+      "cross_gender": false,
+      "player_ids": [
+        "ind_m_shahbaz_ahmed",
+        "ind_m_shivam_dube"
+      ],
+      "player_names": [
+        "Shahbaz Ahmed",
+        "Shivam Dube"
+      ],
+      "files": [
+        "Shahbaz Ahmed/Image_12.jpg",
+        "Shivam Dube/Image_16.jpg"
+      ],
+      "resolution_status": "unresolved",
+      "blocks_training": true
+    },
+    {
+      "priority": 3,
+      "priority_label": "P3: Other cross-identity conflict",
+      "group_id": "dup_f766c2186674",
+      "cross_gender": false,
+      "player_ids": [
+        "ind_w_gouher_sultana",
+        "ind_w_reema_malhotra"
+      ],
+      "player_names": [
+        "Gouher Sultana",
+        "Reema Malhotra"
+      ],
+      "files": [
+        "Gouher Sultana/Image_20.jpg",
+        "Reema Malhotra/Image_12.jpg"
+      ],
+      "resolution_status": "unresolved",
+      "blocks_training": true
+    },
+    {
+      "priority": 3,
+      "priority_label": "P3: Other cross-identity conflict",
+      "group_id": "dup_f8a486363697",
+      "cross_gender": false,
+      "player_ids": [
+        "ind_m_gundappa_viswanath",
+        "ind_m_sadanand_viswanath"
+      ],
+      "player_names": [
+        "Gundappa Viswanath",
+        "Sadanand Viswanath"
+      ],
+      "files": [
+        "Gundappa Viswanath/Image_10.jpg",
+        "Gundappa Viswanath/Image_23.jpg",
+        "Sadanand Viswanath/Image_16.jpg"
+      ],
+      "resolution_status": "unresolved",
+      "blocks_training": true
+    }
+  ],
+  "affected_selected_cohort_duplicates": [
+    {
+      "priority": 1,
+      "priority_label": "P1: Cross-gender collision",
+      "group_id": "dup_5b56fad9c4ca",
+      "cross_gender": true,
+      "player_ids": [
+        "ind_m_pochiah_krishnamurthy",
+        "ind_w_veda_krishnamurthy"
+      ],
+      "player_names": [
+        "Pochiah Krishnamurthy",
+        "Veda Krishnamurthy"
+      ],
+      "files": [
+        "Pochiah Krishnamurthy/Image_14.jpg",
+        "Veda Krishnamurthy/Image_6.jpg"
+      ],
+      "resolution_status": "unresolved",
+      "blocks_training": true
+    },
+    {
+      "priority": 1,
+      "priority_label": "P1: Cross-gender collision",
+      "group_id": "dup_6e5598dcd0c1",
+      "cross_gender": true,
+      "player_ids": [
+        "ind_m_rashid_patel",
+        "ind_m_vivek_razdan",
+        "ind_w_yastika_bhatia"
+      ],
+      "player_names": [
+        "Rashid Patel",
+        "Vivek Razdan",
+        "Yastika Bhatia"
+      ],
+      "files": [
+        "Rashid Patel/Image_6.jpg",
+        "Vivek Razdan/Image_4.jpg",
+        "Yastika Bhatia/Image_15.jpg"
+      ],
+      "resolution_status": "unresolved",
+      "blocks_training": true
+    }
+  ]
+}

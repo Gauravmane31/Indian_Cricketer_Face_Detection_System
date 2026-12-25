@@ -8,10 +8,11 @@ import numpy as np
 from sklearn.metrics import accuracy_score, f1_score
 from sklearn.svm import SVC
 
-from src.config import CLASS_NAMES, MODELS_DIR, RANDOM_SEED
+from src.config import CLASS_NAMES, FACENET_CACHE_DIR, MODELS_DIR, RANDOM_SEED
 from src.dataset_loader import class_mapping, load_image_arrays
 
 SVM_MODEL_PATH = MODELS_DIR / "face_embedding_svm.joblib"
+_EXPECTED_EMBEDDING_DIM = 512
 
 
 @lru_cache(maxsize=1)
@@ -22,7 +23,14 @@ def _facenet():
         raise RuntimeError(
             "keras-facenet is required for the FaceNet embedding comparison."
         ) from exc
+    if FACENET_CACHE_DIR:
+        return FaceNet(cache_folder=FACENET_CACHE_DIR)
     return FaceNet()
+
+
+def is_facenet_loaded() -> bool:
+    """Return True if the lazy FaceNet embedder has already been initialized."""
+    return _facenet.cache_info().currsize > 0
 
 
 def extract_embeddings(images: np.ndarray) -> np.ndarray:
@@ -32,6 +40,12 @@ def extract_embeddings(images: np.ndarray) -> np.ndarray:
     embeddings = np.asarray(embedder.embeddings(list(images)))
     if embeddings.ndim != 2 or embeddings.shape[0] != len(images):
         raise ValueError(f"FaceNet returned unexpected embeddings shape {embeddings.shape}.")
+    if not np.all(np.isfinite(embeddings)):
+        raise ValueError("FaceNet returned non-finite embedding values.")
+    if embeddings.shape[1] != _EXPECTED_EMBEDDING_DIM:
+        raise ValueError(
+            f"FaceNet returned {embeddings.shape[1]} dimensions; expected {_EXPECTED_EMBEDDING_DIM}."
+        )
     return embeddings
 
 

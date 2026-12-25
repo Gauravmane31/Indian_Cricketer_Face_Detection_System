@@ -1,0 +1,55 @@
+{
+  "model_type": "facenet_svm",
+  "model_architecture": "FaceNet 512-dimensional embeddings plus class-balanced linear SVM",
+  "training_date_utc": "2026-12-10T17:48:58.343697+00:00",
+  "dataset_manifest_sha256": "f24d3e29d62b57da40e43ed7a92d12bbc0679538736d1fc8d20609e4428e2e91",
+  "label_mapping": {
+    "virat_kohli": 0,
+    "rohit_sharma": 1,
+    "jasprit_bumrah": 2,
+    "shubman_gill": 3,
+    "hardik_pandya": 4
+  },
+  "preprocessing": {
+    "face_detector": "OpenCV Haar Cascade frontal-face detector",
+    "face_crop": "Detected bounding box, no alignment",
+    "input_size": [
+      224,
+      224
+    ],
+    "color_order": "RGB",
+    "mobilenetv2_normalization": "MobileNetV2 preprocess_input layer",
+    "facenet_input_range": "RGB pixel values in [0, 255]"
+  },
+  "training_configuration": {
+    "random_seed": 42,
+    "epochs_requested": 20,
+    "epochs_completed": 14,
+    "batch_size": 8,
+    "device": "CPU",
+    "fine_tuning": false
+  },
+  "dependency_versions": {
+    "tensorflow": "2.16.2",
+    "keras": "3.3.3",
+    "numpy": "1.26.4",
+    "opencv": "4.11.0.86",
+    "scikit_learn": "1.10.0",
+    "keras_facenet": "0.3.2"
+  },
+  "rejection_threshold": {
+    "backend": "facenet_svm",
+    "value": 0.490850749562907,
+    "provisional": false,
+    "calibration_known_images": 13,
+    "calibration_unknown_images": 80,
+    "method": "balanced known acceptance and unknown rejection"
+  },
+  "threshold_note": "Set after held-out evaluation calibration.",
+  "held_out_evaluation": {
+    "known_test_images": 13,
+    "unknown_test_images": 81,
+    "unknown_test_identities": 5,
+    "results_are_exploratory": true
+  }
+}

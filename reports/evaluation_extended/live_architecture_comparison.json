@@ -1,0 +1,28 @@
+{
+  "benchmark_type": "LIVE_FACENET_HELD_OUT_COMPARISON",
+  "comparisons": [
+    {
+      "model": "facenet_svm_preserved",
+      "test_top1_accuracy": 1.0,
+      "test_macro_f1": 1.0
+    },
+    {
+      "model": "facenet_prototype_cosine",
+      "val_threshold": 0.7534741163253784,
+      "test_top1_accuracy": 1.0,
+      "test_macro_f1": 1.0,
+      "known_acceptance_rate": 1.0,
+      "unknown_rejection_rate": 1.0,
+      "false_acceptance_rate": 0.0
+    },
+    {
+      "model": "facenet_cosine_nn",
+      "val_threshold": 0.7571796178817749,
+      "test_top1_accuracy": 1.0,
+      "test_macro_f1": 1.0,
+      "known_acceptance_rate": 0.9230769230769231,
+      "unknown_rejection_rate": 1.0,
+      "false_acceptance_rate": 0.0
+    }
+  ]
+}

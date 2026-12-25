@@ -1,0 +1,79 @@
+{
+  "sample_count": 13,
+  "expected_calibration_error": 0.25824345929738024,
+  "multiclass_brier_score": 0.0951055378886023,
+  "bin_count": 10,
+  "bins": [
+    {
+      "lower_bound": 0.0,
+      "upper_bound": 0.1,
+      "count": 0,
+      "mean_confidence": null,
+      "accuracy": null
+    },
+    {
+      "lower_bound": 0.1,
+      "upper_bound": 0.2,
+      "count": 0,
+      "mean_confidence": null,
+      "accuracy": null
+    },
+    {
+      "lower_bound": 0.2,
+      "upper_bound": 0.30000000000000004,
+      "count": 0,
+      "mean_confidence": null,
+      "accuracy": null
+    },
+    {
+      "lower_bound": 0.30000000000000004,
+      "upper_bound": 0.4,
+      "count": 0,
+      "mean_confidence": null,
+      "accuracy": null
+    },
+    {
+      "lower_bound": 0.4,
+      "upper_bound": 0.5,
+      "count": 1,
+      "mean_confidence": 0.490850749562907,
+      "accuracy": 1.0
+    },
+    {
+      "lower_bound": 0.5,
+      "upper_bound": 0.6000000000000001,
+      "count": 0,
+      "mean_confidence": null,
+      "accuracy": null
+    },
+    {
+      "lower_bound": 0.6000000000000001,
+      "upper_bound": 0.7000000000000001,
+      "count": 1,
+      "mean_confidence": 0.6944295978748273,
+      "accuracy": 1.0
+    },
+    {
+      "lower_bound": 0.7000000000000001,
+      "upper_bound": 0.8,
+      "count": 8,
+      "mean_confidence": 0.7496136207881504,
+      "accuracy": 1.0
+    },
+    {
+      "lower_bound": 0.8,
+      "upper_bound": 0.9,
+      "count": 3,
+      "mean_confidence": 0.8202152384637066,
+      "accuracy": 1.0
+    },
+    {
+      "lower_bound": 0.9,
+      "upper_bound": 1.0,
+      "count": 0,
+      "mean_confidence": null,
+      "accuracy": null
+    }
+  ],
+  "method": "Top-class confidence grouped into equal-width bins; ECE and multiclass Brier score are validation diagnostics only. No post-hoc calibration transform was fitted because the validation set has only 13 images."
+}

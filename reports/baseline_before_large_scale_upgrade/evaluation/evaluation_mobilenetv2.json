@@ -1,0 +1,169 @@
+{
+  "test_image_count": 13,
+  "accuracy": 0.46153846153846156,
+  "balanced_accuracy": 0.5,
+  "top_2_accuracy": 0.5384615384615384,
+  "precision_macro": 0.36666666666666664,
+  "precision_weighted": 0.3589743589743589,
+  "recall_macro": 0.5,
+  "recall_weighted": 0.46153846153846156,
+  "f1_macro": 0.4133333333333333,
+  "f1_weighted": 0.39487179487179486,
+  "known_player_acceptance_rate": 0.0,
+  "known_player_accepted_count": 0,
+  "known_player_false_rejection_count": 13,
+  "known_player_false_rejection_rate": 1.0,
+  "correct_known_player_classification_rate": 0.0,
+  "accuracy_when_accepted": null,
+  "unknown_rejection_rate": 0.9876543209876543,
+  "false_acceptance_rate": 0.012345679012345678,
+  "unknown_rejected_count": 80,
+  "unknown_false_acceptance_count": 1,
+  "unknown_test_images": 81,
+  "overall_coverage": 0.010638297872340425,
+  "overall_coverage_count": 1,
+  "overall_sample_count": 94,
+  "accuracy_among_accepted": 0.0,
+  "correct_accepted_known_count": 0,
+  "sample_counts": {
+    "known_test": 13,
+    "known_accepted": 0,
+    "known_false_rejected": 13,
+    "unknown_test": 81,
+    "unknown_rejected": 80,
+    "unknown_false_accepted": 1,
+    "overall": 94,
+    "overall_accepted": 1
+  },
+  "per_class": {
+    "virat_kohli": {
+      "precision": 0.3333333333333333,
+      "recall": 0.5,
+      "f1-score": 0.4,
+      "support": 2.0
+    },
+    "rohit_sharma": {
+      "precision": 0.3333333333333333,
+      "recall": 0.3333333333333333,
+      "f1-score": 0.3333333333333333,
+      "support": 3.0
+    },
+    "jasprit_bumrah": {
+      "precision": 0.6666666666666666,
+      "recall": 0.6666666666666666,
+      "f1-score": 0.6666666666666666,
+      "support": 3.0
+    },
+    "shubman_gill": {
+      "precision": 0.5,
+      "recall": 1.0,
+      "f1-score": 0.6666666666666666,
+      "support": 2.0
+    },
+    "hardik_pandya": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 3.0
+    },
+    "accuracy": 0.46153846153846156,
+    "macro avg": {
+      "precision": 0.36666666666666664,
+      "recall": 0.5,
+      "f1-score": 0.4133333333333333,
+      "support": 13.0
+    },
+    "weighted avg": {
+      "precision": 0.3589743589743589,
+      "recall": 0.46153846153846156,
+      "f1-score": 0.39487179487179486,
+      "support": 13.0
+    }
+  },
+  "validation_image_count": 13,
+  "validation_calibration": {
+    "sample_count": 13,
+    "expected_calibration_error": 0.1692760942073969,
+    "multiclass_brier_score": 0.5655831160535165,
+    "bin_count": 10,
+    "bins": [
+      {
+        "lower_bound": 0.0,
+        "upper_bound": 0.1,
+        "count": 0,
+        "mean_confidence": null,
+        "accuracy": null
+      },
+      {
+        "lower_bound": 0.1,
+        "upper_bound": 0.2,
+        "count": 0,
+        "mean_confidence": null,
+        "accuracy": null
+      },
+      {
+        "lower_bound": 0.2,
+        "upper_bound": 0.30000000000000004,
+        "count": 2,
+        "mean_confidence": 0.2711685970425606,
+        "accuracy": 0.5
+      },
+      {
+        "lower_bound": 0.30000000000000004,
+        "upper_bound": 0.4,
+        "count": 5,
+        "mean_confidence": 0.3587977945804596,
+        "accuracy": 0.4
+      },
+      {
+        "lower_bound": 0.4,
+        "upper_bound": 0.5,
+        "count": 4,
+        "mean_confidence": 0.4554610326886177,
+        "accuracy": 0.75
+      },
+      {
+        "lower_bound": 0.5,
+        "upper_bound": 0.6000000000000001,
+        "count": 0,
+        "mean_confidence": null,
+        "accuracy": null
+      },
+      {
+        "lower_bound": 0.6000000000000001,
+        "upper_bound": 0.7000000000000001,
+        "count": 0,
+        "mean_confidence": null,
+        "accuracy": null
+      },
+      {
+        "lower_bound": 0.7000000000000001,
+        "upper_bound": 0.8,
+        "count": 0,
+        "mean_confidence": null,
+        "accuracy": null
+      },
+      {
+        "lower_bound": 0.8,
+        "upper_bound": 0.9,
+        "count": 2,
+        "mean_confidence": 0.8206202387809753,
+        "accuracy": 1.0
+      },
+      {
+        "lower_bound": 0.9,
+        "upper_bound": 1.0,
+        "count": 0,
+        "mean_confidence": null,
+        "accuracy": null
+      }
+    ],
+    "method": "Top-class confidence grouped into equal-width bins; ECE and multiclass Brier score are validation diagnostics only. No post-hoc calibration transform was fitted because the validation set has only 13 images."
+  },
+  "score_semantics": "Raw MobileNetV2 softmax scores; not independently calibrated.",
+  "unknown_calibration_images": 80,
+  "rejection_threshold": 0.812202513217926,
+  "rejection_threshold_provisional": false,
+  "unknown_calibration_identity_count": 5,
+  "unknown_test_identity_count": 5
+}

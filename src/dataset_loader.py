@@ -35,6 +35,69 @@ def _perceptual_hash(path: Path) -> int:
     return result
 
 
+import re
+
+
+def _source_group_key(path: Path) -> str:
+    """Normalize filename stems so crops/augmentations of the same source group together."""
+    stem = path.stem.casefold()
+    # Strip trailing validation hash suffix (_<8hex>) and common aug/crop markers.
+    stem = re.sub(r"_[0-9a-f]{8,}$", "", stem)
+    stem = re.sub(r"_(crop|aug|flip|rot|blur|norm|face)\d*$", "", stem)
+    return f"{path.parent.name.casefold()}::{stem}"
+
+
+def assert_no_partition_leakage(
+    partition_by_path: dict[Path, str],
+    cross_partition_near_duplicates: list[list[Path]],
+    unknown_identities_by_split: dict[str, set[str]],
+) -> dict:
+    """Verify exact SHA-256, near-duplicate, source-group, and unknown-identity isolation."""
+    hashes_by_partition: dict[str, set[str]] = defaultdict(set)
+    groups_by_partition: dict[str, set[str]] = defaultdict(set)
+    for path, partition in partition_by_path.items():
+        if not path.is_file():
+            continue
+        digest = hashlib.sha256(path.read_bytes()).hexdigest()
+        hashes_by_partition[digest].add(partition)
+        groups_by_partition[_source_group_key(path)].add(partition)
+
+    exact_cross_partition = [
+        digest for digest, parts in hashes_by_partition.items() if len(parts) > 1
+    ]
+    source_group_cross_partition = [
+        key for key, parts in groups_by_partition.items() if len(parts) > 1
+    ]
+    unknown_overlap = sorted(
+        unknown_identities_by_split.get("calibration", set())
+        & unknown_identities_by_split.get("test", set())
+    )
+    if exact_cross_partition:
+        raise ValueError(
+            f"Exact duplicate images cross partitions: {len(exact_cross_partition)} hash(es)."
+        )
+    if cross_partition_near_duplicates:
+        raise ValueError(
+            "Near-duplicate images cross train/validation/test or unknown partitions: "
+            f"{len(cross_partition_near_duplicates)} group(s)."
+        )
+    if unknown_overlap:
+        raise ValueError(
+            f"Unknown identities overlap calibration and test: {unknown_overlap}"
+        )
+    if source_group_cross_partition:
+        raise ValueError(
+            "Source image groups cross partitions: "
+            f"{len(source_group_cross_partition)} group(s)."
+        )
+    return {
+        "exact_cross_partition_duplicates": len(exact_cross_partition),
+        "cross_partition_near_duplicate_groups": len(cross_partition_near_duplicates),
+        "source_group_cross_partition_overlaps": len(source_group_cross_partition),
+        "unknown_identity_overlap": unknown_overlap,
+    }
+
+
 def _group_similar(paths: list[Path], max_distance: int = 4) -> list[list[Path]]:
     hashes = [_perceptual_hash(path) for path in paths]
     parents = list(range(len(paths)))
@@ -338,11 +401,15 @@ def create_splits(seed: int = RANDOM_SEED) -> dict:
         for group in selected_duplicate_groups
         if len({partition_by_path[path] for path in group}) > 1
     ]
-    if cross_partition_duplicate_groups:
-        raise ValueError(
-            "Near-duplicate images cross train/validation/test or unknown partitions: "
-            f"{len(cross_partition_duplicate_groups)} group(s)."
-        )
+    unknown_identities_by_split = {
+        split: {path.parent.name for path in unknown_assignments[split]}
+        for split in unknown_assignments
+    }
+    leakage_audit = assert_no_partition_leakage(
+        partition_by_path=partition_by_path,
+        cross_partition_near_duplicates=cross_partition_duplicate_groups,
+        unknown_identities_by_split=unknown_identities_by_split,
+    )
     report = {
         "seed": seed,
         "ratios": {"train": 0.70, "validation": 0.15, "test": 0.15},
@@ -351,7 +418,7 @@ def create_splits(seed: int = RANDOM_SEED) -> dict:
             split: len(unknown_assignments[split]) for split in unknown_assignments
         },
         "unknown_identity_folders": {
-            split: sorted({path.parent.name for path in unknown_assignments[split]})
+            split: sorted(unknown_identities_by_split[split])
             for split in unknown_assignments
         },
         "known_near_duplicate_groups": len(duplicate_groups),
@@ -361,9 +428,10 @@ def create_splits(seed: int = RANDOM_SEED) -> dict:
         "unknown_near_duplicate_images": sum(
             len(group) for group in unknown_duplicate_groups
         ),
-        "cross_partition_near_duplicate_groups": len(
-            cross_partition_duplicate_groups
-        ),
+        "cross_partition_near_duplicate_groups": leakage_audit[
+            "cross_partition_near_duplicate_groups"
+        ],
+        "leakage_audit": leakage_audit,
     }
     metadata_dir = PROCESSED_DIR.parent / "metadata"
     metadata_dir.mkdir(parents=True, exist_ok=True)
